@@ -1,6 +1,30 @@
 {
-  "generatedAt": "2026-11-28T07:56:36.347Z",
+  "generatedAt": "2026-11-28T17:37:41.586Z",
   "items": [
+    {
+      "id": "82d791fb8b445f86",
+      "title": "Claude Code sabotage: preliminary benchmarking",
+      "url": "https://xinyadu.github.io/blog/claude-code-sabotage.html",
+      "sourceId": "hacker-news",
+      "tool": "hacker-news",
+      "publishedAt": "2026-11-28T10:37:40.000Z",
+      "excerpt": "",
+      "version": null,
+      "category": "overig",
+      "score": 3,
+      "scoreReasons": [
+        "Communitybron (start op 2)",
+        "Hoge community-score, 200+ punten (+1)",
+        "Community blijft maximaal 4, tenzij beveiliging, prijs of breaking change"
+      ],
+      "actionLine": null,
+      "priority": "community",
+      "isPatch": false,
+      "belangrijk": false,
+      "bundleKey": null,
+      "points": 530,
+      "alsoSeenAt": []
+    },
     {
       "id": "9e4ae7f8dcf438b2",
       "title": "datasette-charts 0.4a0",
@@ -4336,30 +4360,6 @@
       "belangrijk": false,
       "bundleKey": "claude-code:2026-10-31",
       "points": null,
-      "alsoSeenAt": []
-    },
-    {
-      "id": "f61d3e32ca006400",
-      "title": "Backdoors in official Claude Code extensions",
-      "url": "https://cyberplace.social/@GossiTheDog/117528831681803563",
-      "sourceId": "hacker-news",
-      "tool": "hacker-news",
-      "publishedAt": "2026-10-30T11:05:53.000Z",
-      "excerpt": "",
-      "version": null,
-      "category": "overig",
-      "score": 3,
-      "scoreReasons": [
-        "Communitybron (start op 2)",
-        "Hoge community-score, 200+ punten (+1)",
-        "Community blijft maximaal 4, tenzij beveiliging, prijs of breaking change"
-      ],
-      "actionLine": null,
-      "priority": "community",
-      "isPatch": false,
-      "belangrijk": false,
-      "bundleKey": null,
-      "points": 662,
       "alsoSeenAt": []
     },
     {
