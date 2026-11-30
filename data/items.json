@@ -1,6 +1,30 @@
 {
-  "generatedAt": "2026-11-30T00:23:41.320Z",
+  "generatedAt": "2026-11-30T13:52:03.747Z",
   "items": [
+    {
+      "id": "4c4466c2a30fcd59",
+      "title": "People report Claude sabotages any ML-related projects/tasks",
+      "url": "https://reddit.com/r/ClaudeCode/comments/1y73h5x/claude_isnt_just_refusing_ml_work_anymore_people",
+      "sourceId": "hacker-news",
+      "tool": "hacker-news",
+      "publishedAt": "2026-11-30T12:09:28.000Z",
+      "excerpt": "",
+      "version": null,
+      "category": "overig",
+      "score": 3,
+      "scoreReasons": [
+        "Communitybron (start op 2)",
+        "Hoge community-score, 200+ punten (+1)",
+        "Community blijft maximaal 4, tenzij beveiliging, prijs of breaking change"
+      ],
+      "actionLine": null,
+      "priority": "community",
+      "isPatch": false,
+      "belangrijk": false,
+      "bundleKey": null,
+      "points": 227,
+      "alsoSeenAt": []
+    },
     {
       "id": "e079ec726cf17149",
       "title": "Lenny's Podcast: Coding is solved—now what do we do? - Simon Willison",
@@ -68,7 +92,7 @@
       "isPatch": false,
       "belangrijk": false,
       "bundleKey": null,
-      "points": 982,
+      "points": 993,
       "alsoSeenAt": []
     },
     {
@@ -4306,30 +4330,6 @@
       "belangrijk": false,
       "bundleKey": null,
       "points": null,
-      "alsoSeenAt": []
-    },
-    {
-      "id": "4ea2bbfbe1de5d96",
-      "title": "ChatGPT and Codex usage limits merging",
-      "url": "https://help.openai.com/en/articles/20001625-understanding-chatgpt-and-codex-usage-limits",
-      "sourceId": "hacker-news",
-      "tool": "hacker-news",
-      "publishedAt": "2026-10-31T21:49:07.000Z",
-      "excerpt": "",
-      "version": null,
-      "category": "overig",
-      "score": 3,
-      "scoreReasons": [
-        "Communitybron (start op 2)",
-        "Hoge community-score, 200+ punten (+1)",
-        "Community blijft maximaal 4, tenzij beveiliging, prijs of breaking change"
-      ],
-      "actionLine": null,
-      "priority": "community",
-      "isPatch": false,
-      "belangrijk": false,
-      "bundleKey": null,
-      "points": 236,
       "alsoSeenAt": []
     },
     {
