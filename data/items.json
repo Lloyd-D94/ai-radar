@@ -1,6 +1,98 @@
 {
-  "generatedAt": "2026-11-30T13:52:03.747Z",
+  "generatedAt": "2026-12-01T05:51:15.100Z",
   "items": [
+    {
+      "id": "97174fffe966ea45",
+      "title": "v2.1.333",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.333",
+      "sourceId": "claude-code",
+      "tool": "claude-code",
+      "publishedAt": "2026-11-30T22:30:49.000Z",
+      "excerpt": "• Added REVIEW.md support to /code-review : local reviews now follow the root REVIEW.md on your repository's default branch • Added the ability for Claude to stop one running agent of a workflow while the others continue • Gateway: Added error.details.error_code: spend_limit_reached to the 429 for a user's reached spend limit • Added CLAUDE_CODE_DISABLE_POWERSHELL_PARSER_OVERLAP=1 to stop a slow PowerShell parser before its retry starts, so the two don't…",
+      "version": "2.1.333",
+      "category": "overig",
+      "score": 2,
+      "scoreReasons": [
+        "Secundaire bron (start op 3)",
+        "Patchrelease (−1)"
+      ],
+      "actionLine": null,
+      "priority": "secundair",
+      "isPatch": true,
+      "belangrijk": false,
+      "bundleKey": "claude-code:2026-11-30",
+      "points": null,
+      "alsoSeenAt": []
+    },
+    {
+      "id": "ca05aa11881f9341",
+      "title": "Claude Opus 4.8 (fast) deprecated on November 30, 2026",
+      "url": "https://github.blog/changelog/2026-11-30-claude-opus-4-8-fast-deprecated-on-november-30-2026",
+      "sourceId": "copilot",
+      "tool": "copilot",
+      "publishedAt": "2026-11-30T21:12:27.000Z",
+      "excerpt": "As of today, November 30, 2026, we have deprecated Claude Opus 4.8 (fast) across all GitHub Copilot experiences (including Copilot Chat, inline edits, ask and agent modes, and code completions). This change follows Anthropic&rsquo;s decision to end access to the model. Claude Opus 4.8 (fast) is no longer available in the Copilot model picker. Please update your workflows and integrations to use a supported model. Under default model enablement, the…",
+      "version": null,
+      "category": "model",
+      "score": 4,
+      "scoreReasons": [
+        "Secundaire bron (start op 3)",
+        "Model in de titel (+1)"
+      ],
+      "actionLine": null,
+      "priority": "secundair",
+      "isPatch": false,
+      "belangrijk": false,
+      "bundleKey": null,
+      "points": null,
+      "alsoSeenAt": []
+    },
+    {
+      "id": "99f1203c621dbf07",
+      "title": "Automation and more in GitHub Copilot for JetBrains",
+      "url": "https://github.blog/changelog/2026-11-30-automation-and-more-in-github-copilot-for-jetbrains",
+      "sourceId": "copilot",
+      "tool": "copilot",
+      "publishedAt": "2026-11-30T19:59:59.000Z",
+      "excerpt": "This update brings automation, more model options, and expanded change review to GitHub Copilot for JetBrains. It also makes settings easier to navigate and chat sessions more reliable. In Copilot for JetBrains, you can now create automated tasks and run them on a regular schedule. You can set up Microsoft Foundry and Azure OpenAI models in Copilot agent and select a thinking effort. Custom agents now automatically use the first available model from…",
+      "version": null,
+      "category": "nieuwe-functie",
+      "score": 4,
+      "scoreReasons": [
+        "Secundaire bron (start op 3)",
+        "Nieuwe functie volgens de brontekst (+1)"
+      ],
+      "actionLine": "De bron: “you can now create automated tasks and run them on a regular schedule.”",
+      "priority": "secundair",
+      "isPatch": false,
+      "belangrijk": false,
+      "bundleKey": null,
+      "points": null,
+      "alsoSeenAt": []
+    },
+    {
+      "id": "dd91bbeb33a53508",
+      "title": "Week Progress",
+      "url": "https://simonwillison.net/2026/Nov/30/week-progress",
+      "sourceId": "simon-willison",
+      "tool": "simon-willison",
+      "publishedAt": "2026-11-30T19:57:27.000Z",
+      "excerpt": "Another extremely specific tool: my Anthropic subscription limits reset every Wednesday at 11am, but Claude Code reports quotas in terms of percentages. I'm currently 72% of the way through my allowance and it's Monday at 2:30pm - so I built this tool to visualize my progress through the week as a percentage that I can compare with my Anthropic allowance.",
+      "version": null,
+      "category": "overig",
+      "score": 2,
+      "scoreReasons": [
+        "Communitybron (start op 2)",
+        "Community blijft maximaal 4, tenzij beveiliging, prijs of breaking change"
+      ],
+      "actionLine": null,
+      "priority": "community",
+      "isPatch": false,
+      "belangrijk": false,
+      "bundleKey": null,
+      "points": null,
+      "alsoSeenAt": []
+    },
     {
       "id": "4c4466c2a30fcd59",
       "title": "People report Claude sabotages any ML-related projects/tasks",
@@ -22,7 +114,75 @@
       "isPatch": false,
       "belangrijk": false,
       "bundleKey": null,
-      "points": 227,
+      "points": 1046,
+      "alsoSeenAt": []
+    },
+    {
+      "id": "c342853d324ffd16",
+      "title": "Netomi unlocks the agentic web for the enterprise",
+      "url": "https://openai.com/business/customer-stories/netomi-2026",
+      "sourceId": "openai-news",
+      "tool": "openai",
+      "publishedAt": "2026-11-30T08:00:00.000Z",
+      "excerpt": "Netomi’s Agentic Digital Experience Studio uses OpenAI’s frontier intelligence to shape a brand’s digital world as each customer explores it.",
+      "version": null,
+      "category": "overig",
+      "score": 3,
+      "scoreReasons": [
+        "Secundaire bron (start op 3)"
+      ],
+      "actionLine": null,
+      "priority": "secundair",
+      "isPatch": false,
+      "belangrijk": false,
+      "bundleKey": null,
+      "points": null,
+      "alsoSeenAt": []
+    },
+    {
+      "id": "00a5a7c322f3906d",
+      "title": "Grok Build 1.0.95",
+      "url": "https://grok.com/product/build/changelog#v1.0.95",
+      "sourceId": "grok-build",
+      "tool": "grok-build",
+      "publishedAt": "2026-11-30T00:00:00.000Z",
+      "excerpt": "• Approval prompts now handle narrow or short terminal windows without letting hidden options be chosen by accident • Quoted grep patterns no longer trigger unnecessary permission prompts • Permission prompts no longer treat a number inside typed text, or Enter right after a number key, as an answer • Approving a plan keeps the permission mode you entered plan from, including Auto-review, instead of switching to ask • Dashboard now shows Esc:back when…",
+      "version": "1.0.95",
+      "category": "overig",
+      "score": 3,
+      "scoreReasons": [
+        "Prioriteitsbron (start op 4)",
+        "Patchrelease (−1)"
+      ],
+      "actionLine": null,
+      "priority": "primair",
+      "isPatch": true,
+      "belangrijk": false,
+      "bundleKey": "grok-build:2026-11-30",
+      "points": null,
+      "alsoSeenAt": []
+    },
+    {
+      "id": "cd945d8a59b3cf18",
+      "title": "Grok Build 1.0.96",
+      "url": "https://grok.com/product/build/changelog#v1.0.96",
+      "sourceId": "grok-build",
+      "tool": "grok-build",
+      "publishedAt": "2026-11-30T00:00:00.000Z",
+      "excerpt": "• Subagent activity labels match the wording shown in the turn status row",
+      "version": "1.0.96",
+      "category": "overig",
+      "score": 3,
+      "scoreReasons": [
+        "Prioriteitsbron (start op 4)",
+        "Patchrelease (−1)"
+      ],
+      "actionLine": null,
+      "priority": "primair",
+      "isPatch": true,
+      "belangrijk": false,
+      "bundleKey": "grok-build:2026-11-30",
+      "points": null,
       "alsoSeenAt": []
     },
     {
@@ -92,7 +252,7 @@
       "isPatch": false,
       "belangrijk": false,
       "bundleKey": null,
-      "points": 993,
+      "points": 997,
       "alsoSeenAt": []
     },
     {
@@ -389,6 +549,29 @@
       "isPatch": true,
       "belangrijk": false,
       "bundleKey": "claude-code:2026-11-25",
+      "points": null,
+      "alsoSeenAt": []
+    },
+    {
+      "id": "d6f70397b130440f",
+      "title": "Grok Build 1.0.94",
+      "url": "https://grok.com/product/build/changelog#v1.0.94",
+      "sourceId": "grok-build",
+      "tool": "grok-build",
+      "publishedAt": "2026-11-25T00:00:00.000Z",
+      "excerpt": "• --image flag lets headless prompts ( -p , --prompt-file , etc.) attach image files • Auto-review failures now show a reason when the permission card is expanded with Ctrl+F • New grok mcp list-tools prints the tools (with argument names) offered by the named MCP server, and grok mcp login lets you sign in through the browser • Permission prompts now ask less often and show clearer options for Bash commands • Copies inside tmux 3.3+ now reach the…",
+      "version": "1.0.94",
+      "category": "overig",
+      "score": 3,
+      "scoreReasons": [
+        "Prioriteitsbron (start op 4)",
+        "Patchrelease (−1)"
+      ],
+      "actionLine": null,
+      "priority": "primair",
+      "isPatch": true,
+      "belangrijk": false,
+      "bundleKey": "grok-build:2026-11-25",
       "points": null,
       "alsoSeenAt": []
     },
@@ -736,6 +919,29 @@
       "alsoSeenAt": []
     },
     {
+      "id": "8a1e43faf94f8f8a",
+      "title": "llm-glm 0.1",
+      "url": "https://simonwillison.net/2026/Nov/23/llm-glm",
+      "sourceId": "simon-willison",
+      "tool": "simon-willison",
+      "publishedAt": "2026-11-23T20:19:15.000Z",
+      "excerpt": "Release: llm-glm 0.1 See my coverage of GLM 5.4 .",
+      "version": null,
+      "category": "overig",
+      "score": 2,
+      "scoreReasons": [
+        "Communitybron (start op 2)",
+        "Community blijft maximaal 4, tenzij beveiliging, prijs of breaking change"
+      ],
+      "actionLine": null,
+      "priority": "community",
+      "isPatch": false,
+      "belangrijk": false,
+      "bundleKey": null,
+      "points": null,
+      "alsoSeenAt": []
+    },
+    {
       "id": "1259b534687dd8b3",
       "title": "Richpanel helps companies automate 50% of support in 30 days",
       "url": "https://openai.com/business/customer-stories/richpanel-ai-customer-support",
@@ -1008,6 +1214,29 @@
       "alsoSeenAt": []
     },
     {
+      "id": "877552ac4e0d7831",
+      "title": "Grok Build 1.0.93",
+      "url": "https://grok.com/product/build/changelog#v1.0.93",
+      "sourceId": "grok-build",
+      "tool": "grok-build",
+      "publishedAt": "2026-11-20T00:00:00.000Z",
+      "excerpt": "• Collapsed shell rows now show links printed by shell commands so you can copy or open them without expanding • Subagent task output no longer shows a duplicate \"Worked for …\" line • Image paste with grok wrap now turns off both paste routes together, including when wrap requirements cannot be read • Pasted xAI API keys now retry on transient timeout errors • Subagent stop failure messages no longer repeat the prefix text",
+      "version": "1.0.93",
+      "category": "overig",
+      "score": 3,
+      "scoreReasons": [
+        "Prioriteitsbron (start op 4)",
+        "Patchrelease (−1)"
+      ],
+      "actionLine": null,
+      "priority": "primair",
+      "isPatch": true,
+      "belangrijk": false,
+      "bundleKey": "grok-build:2026-11-20",
+      "points": null,
+      "alsoSeenAt": []
+    },
+    {
       "id": "f3d370a5121afbf2",
       "title": "v2.1.329",
       "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.329",
@@ -1037,7 +1266,7 @@
       "sourceId": "gemini-cli",
       "tool": "gemini-cli",
       "publishedAt": "2026-11-19T21:08:05.000Z",
-      "excerpt": "• Changelog for v0.69.0-preview.0 by @gemini-cli-robot in #30222 • Changelog for v0.68.0 by @gemini-cli-robot in #30224 • chore(release): bump version to 0.70.0-nightly.20261110.g1603e9bab by @gemini-cli-robot in #30223 • test(cli): remove redundant lowercase restart test in AdminSettingsChangedDialog by @luisfelipe-alt in #30221 • fix(cli): preserve Unicode prompts and strip ANSI fragments in session previews ( #29915 ) by @urielefrenvirtusa in #30220",
+      "excerpt": "* Changelog for v0.69.0-preview.0 by @gemini-cli-robot in https://github.com/google-gemini/gemini-cli/pull/30222 * Changelog for v0.68.0 by @gemini-cli-robot in https://github.com/google-gemini/gemini-cli/pull/30224 * chore(release): bump version to 0.70.0-nightly.20261110.g1603e9bab by @gemini-cli-robot in https://github.com/google-gemini/gemini-cli/pull/30223 * test(cli): remove redundant lowercase restart test in AdminSettingsChangedDialog by…",
       "version": "0.70.0",
       "category": "overig",
       "score": 4,
@@ -1234,7 +1463,13 @@
       "belangrijk": false,
       "bundleKey": "grok-build:2026-11-19",
       "points": null,
-      "alsoSeenAt": []
+      "alsoSeenAt": [
+        {
+          "sourceId": "grok-build",
+          "url": "https://grok.com/product/build/changelog#v1.0.92",
+          "title": "Grok Build 1.0.92"
+        }
+      ]
     },
     {
       "id": "5cfd974f5d1d6fcb",
@@ -1257,7 +1492,13 @@
       "belangrijk": false,
       "bundleKey": "grok-build:2026-11-19",
       "points": null,
-      "alsoSeenAt": []
+      "alsoSeenAt": [
+        {
+          "sourceId": "grok-build",
+          "url": "https://grok.com/product/build/changelog#v1.0.91",
+          "title": "Grok Build 1.0.91"
+        }
+      ]
     },
     {
       "id": "82fe289fe466dcc1",
@@ -1305,36 +1546,6 @@
       "alsoSeenAt": []
     },
     {
-      "id": "8c4432adfe17d06c",
-      "title": "llm-gemini 0.38",
-      "url": "https://simonwillison.net/2026/Nov/18/llm-gemini",
-      "sourceId": "simon-willison",
-      "tool": "simon-willison",
-      "publishedAt": "2026-11-18T23:59:20.000Z",
-      "excerpt": "Today Google introduced Gemini 4 Neon . I wrote recently about how confusing the pricing for the Gemini 4 series was - Neon has somehow made this even worse. Previously the Gemini 4 lineup was Hydrogen, Argon, and Carbon - where Argon and Carbon were the same price , and Hydrogen was 3/4 of that price now but will be 1/4 of that price when the other two double an 1st December once their initial discount pricing expires. The Neon announcement pretends…",
-      "version": null,
-      "category": "model",
-      "score": 3,
-      "scoreReasons": [
-        "Communitybron (start op 2)",
-        "Model in de titel (+1)",
-        "Community blijft maximaal 4, tenzij beveiliging, prijs of breaking change"
-      ],
-      "actionLine": null,
-      "priority": "community",
-      "isPatch": false,
-      "belangrijk": false,
-      "bundleKey": null,
-      "points": null,
-      "alsoSeenAt": [
-        {
-          "sourceId": "simon-willison",
-          "url": "https://simonwillison.net/2026/Nov/20/llm-gemini",
-          "title": "llm-gemini 0.38.1"
-        }
-      ]
-    },
-    {
       "id": "8e2ce054ff040c2d",
       "title": "Connect Supabase, Box, Calendly, and more to Copilot",
       "url": "https://github.blog/changelog/2026-11-18-connect-supabase-box-calendly-and-more-to-copilot",
@@ -1374,29 +1585,6 @@
       ],
       "actionLine": null,
       "priority": "secundair",
-      "isPatch": false,
-      "belangrijk": false,
-      "bundleKey": null,
-      "points": null,
-      "alsoSeenAt": []
-    },
-    {
-      "id": "6b2d356ac9f74f19",
-      "title": "datasette-arrows 0.1a0",
-      "url": "https://simonwillison.net/2026/Nov/18/datasette-arrows",
-      "sourceId": "simon-willison",
-      "tool": "simon-willison",
-      "publishedAt": "2026-11-18T17:09:59.000Z",
-      "excerpt": "Datasette 1.0a43 added the ability for plugins to implement streaming export formats. Datasette core supports streaming CSV and TSV - you can export millions of lines of data from a table without needing to load it all into memory, because those two file formats support streaming data in chunks. The register_output_renderer() plugin hook can now be used to implement the same pattern for other formats. I've learned never to release a new plugin feature…",
-      "version": null,
-      "category": "overig",
-      "score": 2,
-      "scoreReasons": [
-        "Communitybron (start op 2)",
-        "Community blijft maximaal 4, tenzij beveiliging, prijs of breaking change"
-      ],
-      "actionLine": null,
-      "priority": "community",
       "isPatch": false,
       "belangrijk": false,
       "bundleKey": null,
@@ -1514,7 +1702,13 @@
       "belangrijk": false,
       "bundleKey": "grok-build:2026-11-18",
       "points": null,
-      "alsoSeenAt": []
+      "alsoSeenAt": [
+        {
+          "sourceId": "grok-build",
+          "url": "https://grok.com/product/build/changelog#v1.0.90",
+          "title": "Grok Build 1.0.90"
+        }
+      ]
     },
     {
       "id": "8f7a055a1b360233",
@@ -1855,7 +2049,13 @@
       "belangrijk": false,
       "bundleKey": "grok-build:2026-11-17",
       "points": null,
-      "alsoSeenAt": []
+      "alsoSeenAt": [
+        {
+          "sourceId": "grok-build",
+          "url": "https://grok.com/product/build/changelog#v1.0.89",
+          "title": "Grok Build 1.0.89"
+        }
+      ]
     },
     {
       "id": "eb3125817116c9db",
@@ -2193,7 +2393,13 @@
       "belangrijk": false,
       "bundleKey": "grok-build:2026-11-16",
       "points": null,
-      "alsoSeenAt": []
+      "alsoSeenAt": [
+        {
+          "sourceId": "grok-build",
+          "url": "https://grok.com/product/build/changelog#v1.0.88",
+          "title": "Grok Build 1.0.88"
+        }
+      ]
     },
     {
       "id": "ad61f4db9d2a336e",
@@ -2286,7 +2492,13 @@
       "belangrijk": false,
       "bundleKey": "grok-build:2026-11-14",
       "points": null,
-      "alsoSeenAt": []
+      "alsoSeenAt": [
+        {
+          "sourceId": "grok-build",
+          "url": "https://grok.com/product/build/changelog#v1.0.87",
+          "title": "Grok Build 1.0.87"
+        }
+      ]
     },
     {
       "id": "2c7dc8bf95a5e372",
@@ -2309,7 +2521,13 @@
       "belangrijk": false,
       "bundleKey": "grok-build:2026-11-14",
       "points": null,
-      "alsoSeenAt": []
+      "alsoSeenAt": [
+        {
+          "sourceId": "grok-build",
+          "url": "https://grok.com/product/build/changelog#v1.0.86",
+          "title": "Grok Build 1.0.86"
+        }
+      ]
     },
     {
       "id": "995c4a805a2dae47",
@@ -2560,7 +2778,13 @@
       "belangrijk": false,
       "bundleKey": "grok-build:2026-11-13",
       "points": null,
-      "alsoSeenAt": []
+      "alsoSeenAt": [
+        {
+          "sourceId": "grok-build",
+          "url": "https://grok.com/product/build/changelog#v1.0.85",
+          "title": "Grok Build 1.0.85"
+        }
+      ]
     },
     {
       "id": "8427d4fee9a7d1b9",
@@ -2788,7 +3012,13 @@
       "belangrijk": false,
       "bundleKey": "grok-build:2026-11-12",
       "points": null,
-      "alsoSeenAt": []
+      "alsoSeenAt": [
+        {
+          "sourceId": "grok-build",
+          "url": "https://grok.com/product/build/changelog#v1.0.84",
+          "title": "Grok Build 1.0.84"
+        }
+      ]
     },
     {
       "id": "917e81f74d6a6479",
@@ -2906,7 +3136,7 @@
       "alsoSeenAt": [
         {
           "sourceId": "grok-build",
-          "url": "https://x.ai/changelog/build#v1.0.77-2026-11-05",
+          "url": "https://grok.com/product/build/changelog#v1.0.77",
           "title": "Grok Build 1.0.77"
         }
       ]
@@ -2932,7 +3162,13 @@
       "belangrijk": false,
       "bundleKey": "grok-build:2026-11-11",
       "points": null,
-      "alsoSeenAt": []
+      "alsoSeenAt": [
+        {
+          "sourceId": "grok-build",
+          "url": "https://grok.com/product/build/changelog#v1.0.82",
+          "title": "Grok Build 1.0.82"
+        }
+      ]
     },
     {
       "id": "da505c2f8ce64719",
@@ -2955,7 +3191,13 @@
       "belangrijk": false,
       "bundleKey": "grok-build:2026-11-11",
       "points": null,
-      "alsoSeenAt": []
+      "alsoSeenAt": [
+        {
+          "sourceId": "grok-build",
+          "url": "https://grok.com/product/build/changelog#v1.0.81",
+          "title": "Grok Build 1.0.81"
+        }
+      ]
     },
     {
       "id": "e31c17dbbe3f7930",
@@ -3001,7 +3243,13 @@
       "belangrijk": false,
       "bundleKey": "grok-build:2026-11-11",
       "points": null,
-      "alsoSeenAt": []
+      "alsoSeenAt": [
+        {
+          "sourceId": "grok-build",
+          "url": "https://grok.com/product/build/changelog#v1.0.83",
+          "title": "Grok Build 1.0.83"
+        }
+      ]
     },
     {
       "id": "ee2d4da213dcacbe",
@@ -3027,7 +3275,7 @@
       "alsoSeenAt": [
         {
           "sourceId": "grok-build",
-          "url": "https://x.ai/changelog/build#v1.0.74-2026-11-02",
+          "url": "https://grok.com/product/build/changelog#v1.0.74",
           "title": "Grok Build 1.0.74"
         }
       ]
@@ -3154,7 +3402,7 @@
       "sourceId": "claude-code",
       "tool": "claude-code",
       "publishedAt": "2026-11-10T02:29:43.000Z",
-      "excerpt": "• Added fast mode on Vertex in the global, us and eu regions, falling back to standard speed if Vertex refuses it",
+      "excerpt": "- Added fast mode on Vertex in the global, us and eu regions, falling back to standard speed if Vertex refuses it",
       "version": "2.1.322",
       "category": "overig",
       "score": 2,
@@ -3327,7 +3575,13 @@
       "belangrijk": false,
       "bundleKey": "grok-build:2026-11-09",
       "points": null,
-      "alsoSeenAt": []
+      "alsoSeenAt": [
+        {
+          "sourceId": "grok-build",
+          "url": "https://grok.com/product/build/changelog#v1.0.80",
+          "title": "Grok Build 1.0.80"
+        }
+      ]
     },
     {
       "id": "73af65b638452baf",
@@ -3441,7 +3695,13 @@
       "belangrijk": false,
       "bundleKey": "grok-build:2026-11-08",
       "points": null,
-      "alsoSeenAt": []
+      "alsoSeenAt": [
+        {
+          "sourceId": "grok-build",
+          "url": "https://grok.com/product/build/changelog#v1.0.79",
+          "title": "Grok Build 1.0.79"
+        }
+      ]
     },
     {
       "id": "10bdc73097cfd238",
@@ -3713,7 +3973,13 @@
       "belangrijk": false,
       "bundleKey": "grok-build:2026-11-06",
       "points": null,
-      "alsoSeenAt": []
+      "alsoSeenAt": [
+        {
+          "sourceId": "grok-build",
+          "url": "https://grok.com/product/build/changelog#v1.0.78",
+          "title": "Grok Build 1.0.78"
+        }
+      ]
     },
     {
       "id": "c9e260814e66b368",
@@ -3760,28 +4026,6 @@
       "belangrijk": false,
       "bundleKey": null,
       "points": 1616,
-      "alsoSeenAt": []
-    },
-    {
-      "id": "bbd492caba72ca54",
-      "title": "Cult.fit builds operational muscle with Codex",
-      "url": "https://openai.com/index/cultfit-builds-with-codex",
-      "sourceId": "openai-news",
-      "tool": "openai",
-      "publishedAt": "2026-11-05T20:00:00.000Z",
-      "excerpt": "Cult.fit is using Codex to help teams across functions build tools, move faster, and change how work gets done.",
-      "version": null,
-      "category": "overig",
-      "score": 3,
-      "scoreReasons": [
-        "Secundaire bron (start op 3)"
-      ],
-      "actionLine": null,
-      "priority": "secundair",
-      "isPatch": false,
-      "belangrijk": false,
-      "bundleKey": null,
-      "points": null,
       "alsoSeenAt": []
     },
     {
@@ -4078,7 +4322,13 @@
       "belangrijk": false,
       "bundleKey": "grok-build:2026-11-04",
       "points": null,
-      "alsoSeenAt": []
+      "alsoSeenAt": [
+        {
+          "sourceId": "grok-build",
+          "url": "https://grok.com/product/build/changelog#v1.0.76",
+          "title": "Grok Build 1.0.76"
+        }
+      ]
     },
     {
       "id": "d5fe14b7b77af79b",
@@ -4101,7 +4351,13 @@
       "belangrijk": false,
       "bundleKey": "grok-build:2026-11-04",
       "points": null,
-      "alsoSeenAt": []
+      "alsoSeenAt": [
+        {
+          "sourceId": "grok-build",
+          "url": "https://grok.com/product/build/changelog#v1.0.75",
+          "title": "Grok Build 1.0.75"
+        }
+      ]
     },
     {
       "id": "0eec722f11509f67",
@@ -4600,7 +4856,13 @@
       "belangrijk": false,
       "bundleKey": "grok-build:2026-10-28",
       "points": null,
-      "alsoSeenAt": []
+      "alsoSeenAt": [
+        {
+          "sourceId": "grok-build",
+          "url": "https://grok.com/product/build/changelog#v1.0.73",
+          "title": "Grok Build 1.0.73"
+        }
+      ]
     },
     {
       "id": "451b839194f1d8cc",
@@ -4804,7 +5066,13 @@
       "belangrijk": false,
       "bundleKey": "grok-build:2026-10-27",
       "points": null,
-      "alsoSeenAt": []
+      "alsoSeenAt": [
+        {
+          "sourceId": "grok-build",
+          "url": "https://grok.com/product/build/changelog#v1.0.72",
+          "title": "Grok Build 1.0.72"
+        }
+      ]
     },
     {
       "id": "a9c488820a62ac4a",
@@ -4899,7 +5167,7 @@
       "alsoSeenAt": [
         {
           "sourceId": "grok-build",
-          "url": "https://x.ai/changelog/build#v1.0.68-2026-10-22",
+          "url": "https://grok.com/product/build/changelog#v1.0.68",
           "title": "Grok Build 1.0.68"
         }
       ]
@@ -4925,7 +5193,13 @@
       "belangrijk": false,
       "bundleKey": "grok-build:2026-10-26",
       "points": null,
-      "alsoSeenAt": []
+      "alsoSeenAt": [
+        {
+          "sourceId": "grok-build",
+          "url": "https://grok.com/product/build/changelog#v1.0.71",
+          "title": "Grok Build 1.0.71"
+        }
+      ]
     },
     {
       "id": "97c5df49eed3f0cf",
@@ -4971,7 +5245,13 @@
       "belangrijk": false,
       "bundleKey": "grok-build:2026-10-23",
       "points": null,
-      "alsoSeenAt": []
+      "alsoSeenAt": [
+        {
+          "sourceId": "grok-build",
+          "url": "https://grok.com/product/build/changelog#v1.0.70",
+          "title": "Grok Build 1.0.70"
+        }
+      ]
     },
     {
       "id": "f19299fd1a8be18c",
@@ -4994,7 +5274,13 @@
       "belangrijk": false,
       "bundleKey": "grok-build:2026-10-23",
       "points": null,
-      "alsoSeenAt": []
+      "alsoSeenAt": [
+        {
+          "sourceId": "grok-build",
+          "url": "https://grok.com/product/build/changelog#v1.0.69",
+          "title": "Grok Build 1.0.69"
+        }
+      ]
     },
     {
       "id": "0307ec1244417a61",
@@ -5085,7 +5371,13 @@
       "belangrijk": false,
       "bundleKey": null,
       "points": null,
-      "alsoSeenAt": []
+      "alsoSeenAt": [
+        {
+          "sourceId": "xai-news",
+          "url": "https://spacexsi.com/news/partnernetworkannouncement",
+          "title": "Introducing the SpaceX Super Intelligence Partner Network"
+        }
+      ]
     },
     {
       "id": "1f4559e41bf13b35",
@@ -5223,7 +5515,13 @@
       "belangrijk": false,
       "bundleKey": "grok-build:2026-10-21",
       "points": null,
-      "alsoSeenAt": []
+      "alsoSeenAt": [
+        {
+          "sourceId": "grok-build",
+          "url": "https://grok.com/product/build/changelog#v1.0.67",
+          "title": "Grok Build 1.0.67"
+        }
+      ]
     },
     {
       "id": "e9d62472858a055c",
@@ -5339,52 +5637,6 @@
       "alsoSeenAt": []
     },
     {
-      "id": "ec623d89a78e9433",
-      "title": "Grok Build 1.0.65",
-      "url": "https://x.ai/changelog/build#v1.0.65-2026-10-20",
-      "sourceId": "grok-build",
-      "tool": "grok-build",
-      "publishedAt": "2026-10-20T00:00:00.000Z",
-      "excerpt": "• /resume search finds sessions from other folders, tolerates typos, and also matches the commands, file paths, and replies in a session • --permission-mode plan starts the session in plan mode, as documented, instead of the default mode • The dashboard Ctrl+L folder picker lists up to 50 recent folders instead of 10 • grok --help gives each command and option a one-line summary, and grok help -h and grok help --help print help for the help command…",
-      "version": "1.0.65",
-      "category": "overig",
-      "score": 3,
-      "scoreReasons": [
-        "Prioriteitsbron (start op 4)",
-        "Patchrelease (−1)"
-      ],
-      "actionLine": null,
-      "priority": "primair",
-      "isPatch": true,
-      "belangrijk": false,
-      "bundleKey": "grok-build:2026-10-20",
-      "points": null,
-      "alsoSeenAt": []
-    },
-    {
-      "id": "ee532407f08c7eee",
-      "title": "Grok Build 1.0.66",
-      "url": "https://x.ai/changelog/build#v1.0.66-2026-10-20",
-      "sourceId": "grok-build",
-      "tool": "grok-build",
-      "publishedAt": "2026-10-20T00:00:00.000Z",
-      "excerpt": "• /theme restores your previous theme when you leave the picker any way other than Enter , such as Esc , Ctrl+U , Tab then Esc , or opening Settings or the dashboard • Selected and highlighted rows stay readable on every theme because reverse-video text is never dimmed. This fixes faint descriptions in selected menu rows on the terminal theme in terminals such as Kitty • @ file completion shows results faster after you type",
-      "version": "1.0.66",
-      "category": "overig",
-      "score": 3,
-      "scoreReasons": [
-        "Prioriteitsbron (start op 4)",
-        "Patchrelease (−1)"
-      ],
-      "actionLine": null,
-      "priority": "primair",
-      "isPatch": true,
-      "belangrijk": false,
-      "bundleKey": "grok-build:2026-10-20",
-      "points": null,
-      "alsoSeenAt": []
-    },
-    {
       "id": "637ddeb38167e8ce",
       "title": "v2.1.304",
       "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.304",
@@ -5408,29 +5660,6 @@
       "alsoSeenAt": []
     },
     {
-      "id": "b55bb4066370a114",
-      "title": "Grok Build 1.0.64",
-      "url": "https://x.ai/changelog/build#v1.0.64-2026-10-19",
-      "sourceId": "grok-build",
-      "tool": "grok-build",
-      "publishedAt": "2026-10-19T00:00:00.000Z",
-      "excerpt": "• Untrusted folders run only managed hooks from your organization. User, project, plugin, and agent hooks wait until you trust the folder. Headless sessions treat user hooks as trusted • Worktree names typed with Ctrl+W keep Unicode letters such as café , and a name or ref that starts with - is refused • Auto mode runs a shell command without review only when every command in it matches an allowlist entry; anything else asks first. Permission rules read…",
-      "version": "1.0.64",
-      "category": "overig",
-      "score": 3,
-      "scoreReasons": [
-        "Prioriteitsbron (start op 4)",
-        "Patchrelease (−1)"
-      ],
-      "actionLine": null,
-      "priority": "primair",
-      "isPatch": true,
-      "belangrijk": false,
-      "bundleKey": "grok-build:2026-10-19",
-      "points": null,
-      "alsoSeenAt": []
-    },
-    {
       "id": "ed610e0dc54be0b1",
       "title": "v2.1.303",
       "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.303",
@@ -5450,29 +5679,6 @@
       "isPatch": true,
       "belangrijk": false,
       "bundleKey": "claude-code:2026-10-18",
-      "points": null,
-      "alsoSeenAt": []
-    },
-    {
-      "id": "12b5751bb2f995b8",
-      "title": "Grok Build 1.0.63",
-      "url": "https://x.ai/changelog/build#v1.0.63-2026-10-17",
-      "sourceId": "grok-build",
-      "tool": "grok-build",
-      "publishedAt": "2026-10-17T00:00:00.000Z",
-      "excerpt": "• Memory always uses the concise MEMORY.md index of topic titles and paths, and /memory lists topics by how often Grok reads them. The [memory_v2] compact_index_enabled setting no longer has an effect • Rex terminal support reports each open session and each running subagent as its own record, so Rex shows what each one is doing. Set children = false under [ui.notifications.program_status] to report only the main status • grok worktree list and grok…",
-      "version": "1.0.63",
-      "category": "overig",
-      "score": 3,
-      "scoreReasons": [
-        "Prioriteitsbron (start op 4)",
-        "Patchrelease (−1)"
-      ],
-      "actionLine": null,
-      "priority": "primair",
-      "isPatch": true,
-      "belangrijk": false,
-      "bundleKey": "grok-build:2026-10-17",
       "points": null,
       "alsoSeenAt": []
     },
@@ -5554,29 +5760,6 @@
       "publishedAt": "2026-10-14T18:24:25.000Z",
       "excerpt": "- Added `virtualText` to a mod's prompt decorations: text drawn in the prompt box that never enters the draft or the submitted prompt - Added `cache_creation_5m_tokens` and `cache_creation_1h_tokens` to the OpenTelemetry `api_request` event, splitting cache writes by lifetime - Added `$.ui.view({ agentId })` for mods: shows an agent's transcript in the main view when you ask, and `$.ui.view({})` goes back - Added a `dir` prop on a mod's `Text` for…",
       "version": "2.1.300",
-      "category": "overig",
-      "score": 2,
-      "scoreReasons": [
-        "Secundaire bron (start op 3)",
-        "Patchrelease (−1)"
-      ],
-      "actionLine": null,
-      "priority": "secundair",
-      "isPatch": true,
-      "belangrijk": false,
-      "bundleKey": "claude-code:2026-10-14",
-      "points": null,
-      "alsoSeenAt": []
-    },
-    {
-      "id": "fd1cb9e783625459",
-      "title": "v2.1.299",
-      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.299",
-      "sourceId": "claude-code",
-      "tool": "claude-code",
-      "publishedAt": "2026-10-14T02:49:42.000Z",
-      "excerpt": "- Added `CLAUDE_CODE_DISABLE_FILE_MENTIONS` environment variable: Claude gets the paths of `@` file mentions to read with its file tools, not the files' contents - Added idle compaction in the terminal: a 200K+ token conversation left idle for about 54 minutes is compacted before its one-hour prompt cache expires, so your next message doesn't reprocess it all - Added `CLAUDE_CODE_IDLE_COMPACT_MIN_TOKENS` to change idle compaction's 200K-token minimum;…",
-      "version": "2.1.299",
       "category": "overig",
       "score": 2,
       "scoreReasons": [
@@ -5883,7 +6066,13 @@
       "belangrijk": false,
       "bundleKey": null,
       "points": null,
-      "alsoSeenAt": []
+      "alsoSeenAt": [
+        {
+          "sourceId": "xai-news",
+          "url": "https://spacexsi.com/news/grok-4-7",
+          "title": "Introducing Grok 4.7"
+        }
+      ]
     },
     {
       "id": "d31c471182bd9f56",
@@ -6129,7 +6318,13 @@
       "belangrijk": false,
       "bundleKey": null,
       "points": null,
-      "alsoSeenAt": []
+      "alsoSeenAt": [
+        {
+          "sourceId": "xai-news",
+          "url": "https://spacexsi.com/news/biosafety-at-the-frontier",
+          "title": "Biosecurity at the frontier"
+        }
+      ]
     },
     {
       "id": "a39ebb9cbdf1604d",
@@ -6247,7 +6442,13 @@
       "belangrijk": false,
       "bundleKey": null,
       "points": null,
-      "alsoSeenAt": []
+      "alsoSeenAt": [
+        {
+          "sourceId": "xai-news",
+          "url": "https://spacexsi.com/news/grok-4-6-microsoft-foundry",
+          "title": "Grok 4.6 on Microsoft Foundry"
+        }
+      ]
     },
     {
       "id": "f2610a1bfd1fbf1f",
@@ -6270,7 +6471,13 @@
       "belangrijk": false,
       "bundleKey": null,
       "points": null,
-      "alsoSeenAt": []
+      "alsoSeenAt": [
+        {
+          "sourceId": "xai-news",
+          "url": "https://spacexsi.com/news/grok-4-6-vertex-ai",
+          "title": "Grok 4.6 on Gemini Enterprise Agent Platform"
+        }
+      ]
     },
     {
       "id": "3355d4417267671a",
@@ -6316,7 +6523,13 @@
       "belangrijk": false,
       "bundleKey": null,
       "points": null,
-      "alsoSeenAt": []
+      "alsoSeenAt": [
+        {
+          "sourceId": "xai-news",
+          "url": "https://spacexsi.com/news/grok-4-6-amazon-bedrock",
+          "title": "Grok 4.6 on Amazon Bedrock"
+        }
+      ]
     },
     {
       "id": "ce4a7eb28f92bcf6",
@@ -6405,7 +6618,13 @@
       "belangrijk": false,
       "bundleKey": null,
       "points": null,
-      "alsoSeenAt": []
+      "alsoSeenAt": [
+        {
+          "sourceId": "xai-news",
+          "url": "https://spacexsi.com/news/grok-4-6-github-copilot",
+          "title": "Grok 4.6 in GitHub Copilot"
+        }
+      ]
     },
     {
       "id": "6513f392a2d6804b",
@@ -6450,7 +6669,13 @@
       "belangrijk": false,
       "bundleKey": null,
       "points": null,
-      "alsoSeenAt": []
+      "alsoSeenAt": [
+        {
+          "sourceId": "xai-news",
+          "url": "https://spacexsi.com/news/grok-4-6",
+          "title": "Introducing Grok 4.6"
+        }
+      ]
     },
     {
       "id": "6f544b8412fc82df",
@@ -6699,7 +6924,13 @@
       "belangrijk": false,
       "bundleKey": null,
       "points": null,
-      "alsoSeenAt": []
+      "alsoSeenAt": [
+        {
+          "sourceId": "xai-news",
+          "url": "https://spacexsi.com/news/grok-voice-think-fast-2",
+          "title": "Introducing Grok Voice 2.0"
+        }
+      ]
     },
     {
       "id": "b6ed181d2838b244",
@@ -6745,7 +6976,13 @@
       "belangrijk": false,
       "bundleKey": null,
       "points": null,
-      "alsoSeenAt": []
+      "alsoSeenAt": [
+        {
+          "sourceId": "xai-news",
+          "url": "https://spacexsi.com/news/grok-github-copilot",
+          "title": "Grok 4.5 in GitHub Copilot"
+        }
+      ]
     },
     {
       "id": "bdb7d10d11340ac2",
@@ -7037,7 +7274,13 @@
       "belangrijk": false,
       "bundleKey": null,
       "points": null,
-      "alsoSeenAt": []
+      "alsoSeenAt": [
+        {
+          "sourceId": "xai-news",
+          "url": "https://spacexsi.com/news/grok-4-5",
+          "title": "Introducing Grok 4.5"
+        }
+      ]
     },
     {
       "id": "9efc9cea8bbe3188",
@@ -7285,7 +7528,13 @@
       "belangrijk": false,
       "bundleKey": null,
       "points": null,
-      "alsoSeenAt": []
+      "alsoSeenAt": [
+        {
+          "sourceId": "xai-news",
+          "url": "https://spacexsi.com/news/grok-databricks",
+          "title": "Grok on Databricks"
+        }
+      ]
     },
     {
       "id": "fc5d348dcff7dfb8",
@@ -7424,7 +7673,7 @@
     },
     {
       "id": "5187208b4e2e70be",
-      "title": "Priority Processing",
+      "title": "Priority processing",
       "url": "https://docs.x.ai/developers/release-notes#priority-processing",
       "sourceId": "xai-release-notes",
       "tool": "xai-api",
@@ -7760,7 +8009,7 @@
     },
     {
       "id": "546bdb522d53245a",
-      "title": "Smart Turn for Streaming STT",
+      "title": "Smart turn for streaming STT",
       "url": "https://docs.x.ai/developers/release-notes#smart-turn-for-streaming-stt",
       "sourceId": "xai-release-notes",
       "tool": "xai-api",
@@ -7782,7 +8031,7 @@
     },
     {
       "id": "9f2697a9aedb213a",
-      "title": "Context Compaction",
+      "title": "Context compaction",
       "url": "https://docs.x.ai/developers/release-notes#context-compaction",
       "sourceId": "xai-release-notes",
       "tool": "xai-api",
@@ -7850,7 +8099,7 @@
     },
     {
       "id": "667bb5b4f26a5b52",
-      "title": "Image Search in Web Search",
+      "title": "Image search in web search",
       "url": "https://docs.x.ai/developers/release-notes#image-search-in-web-search",
       "sourceId": "xai-release-notes",
       "tool": "xai-api",
