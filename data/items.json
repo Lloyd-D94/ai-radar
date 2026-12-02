@@ -1,6 +1,283 @@
 {
-  "generatedAt": "2026-12-01T05:51:15.100Z",
+  "generatedAt": "2026-12-02T02:48:18.338Z",
   "items": [
+    {
+      "id": "b6b696f15133d869",
+      "title": "0.173.0",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.173.0",
+      "sourceId": "codex",
+      "tool": "codex",
+      "publishedAt": "2026-12-02T02:16:28.000Z",
+      "excerpt": "• Custom status lines can align items left, center, or right, or spread them across the terminal width. ( #62569 , #62637 ) • Terminal Markdown now renders multiline labels on Mermaid flowchart arrows, labeled underbraces in display equations, and \\widetilde over a single character. ( #62550 , #62554 , #62577 ) • Codex shares MCP connections by default and supports older local servers that require initialize as their first request. ( #62552 ) • Supported…",
+      "version": "0.173.0",
+      "category": "overig",
+      "score": 4,
+      "scoreReasons": [
+        "Secundaire bron (start op 3)",
+        "Stabiele release, geen patch (+1)"
+      ],
+      "actionLine": null,
+      "priority": "secundair",
+      "isPatch": false,
+      "belangrijk": false,
+      "bundleKey": null,
+      "points": null,
+      "alsoSeenAt": []
+    },
+    {
+      "id": "62e8e92eeec2c78a",
+      "title": "Large CSV imports in Datasette (Datasette Advent Day 1)",
+      "url": "https://simonwillison.net/2026/Dec/1/large-csv-imports-in-datasette-datasette-advent-day-1",
+      "sourceId": "simon-willison",
+      "tool": "simon-willison",
+      "publishedAt": "2026-12-01T23:59:01.000Z",
+      "excerpt": "Large CSV imports in Datasette (Datasette Advent Day 1) My open source project Datasette has accumulated a lot of new features this year that I haven't done a great job in explaining. I've decided to fix that this December through an advent calendar format: every day up to Christmas I'll be publishing a short video demonstrating a new feature of Datasette or the wider Datasette plugin ecosystem. • Today's covers a feature that I just landed in Datasette…",
+      "version": null,
+      "category": "nieuwe-functie",
+      "score": 3,
+      "scoreReasons": [
+        "Communitybron (start op 2)",
+        "Nieuwe functie volgens de brontekst (+1)",
+        "Community blijft maximaal 4, tenzij beveiliging, prijs of breaking change"
+      ],
+      "actionLine": null,
+      "priority": "community",
+      "isPatch": false,
+      "belangrijk": false,
+      "bundleKey": null,
+      "points": null,
+      "alsoSeenAt": []
+    },
+    {
+      "id": "5e0ab50437b6d30a",
+      "title": "datasette 1.0a46",
+      "url": "https://simonwillison.net/2026/Dec/1/datasette-2",
+      "sourceId": "simon-willison",
+      "tool": "simon-willison",
+      "publishedAt": "2026-12-01T23:08:10.000Z",
+      "excerpt": "The big new feature in this alpha is large CSV imports, which I demonstrate in the first video in a new advent calendar series that I'm planning on running up to Christmas. Also in this release: row pages now list incoming many-to-one foreign key rows, in a similar format to the new many-to-many feature , e.g. at the bottom of this legislators database page for Alexandria Ocasio-Cortez :",
+      "version": null,
+      "category": "nieuwe-functie",
+      "score": 3,
+      "scoreReasons": [
+        "Communitybron (start op 2)",
+        "Nieuwe functie volgens de brontekst (+1)",
+        "Community blijft maximaal 4, tenzij beveiliging, prijs of breaking change"
+      ],
+      "actionLine": null,
+      "priority": "community",
+      "isPatch": false,
+      "belangrijk": false,
+      "bundleKey": null,
+      "points": null,
+      "alsoSeenAt": []
+    },
+    {
+      "id": "9a218bb1562c9590",
+      "title": "v2.1.334",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.334",
+      "sourceId": "claude-code",
+      "tool": "claude-code",
+      "publishedAt": "2026-12-01T22:12:28.000Z",
+      "excerpt": "• Added a search box to /model when the list has more than 25 models, matching names and model IDs; press ↓ for s and number keys ( #99239 ) ( #107237 ) • Windows: Added /desktop and claude --desktop on Arm computers • Added an Auto-compact window row to /config to see and change the size that /autocompact sets • Self-hosted runner: Added --health-host 127.0.0.1 to the orchestrator, for its health and metrics pages • Added placement: \"full\" and Client…",
+      "version": "2.1.334",
+      "category": "overig",
+      "score": 2,
+      "scoreReasons": [
+        "Secundaire bron (start op 3)",
+        "Patchrelease (−1)"
+      ],
+      "actionLine": null,
+      "priority": "secundair",
+      "isPatch": true,
+      "belangrijk": false,
+      "bundleKey": "claude-code:2026-12-01",
+      "points": null,
+      "alsoSeenAt": []
+    },
+    {
+      "id": "03131219414bb036",
+      "title": "Targeted organization model rules are closing down",
+      "url": "https://blog.github.com/changelog/2026-12-01-deprecation-of-org-model-targeting-rules-preview",
+      "sourceId": "copilot",
+      "tool": "copilot",
+      "publishedAt": "2026-12-01T22:10:45.000Z",
+      "excerpt": "We are closing down the preview of targeted organization model rules for Copilot Business and Copilot Enterprise on github.com and GHE.com. Support for Copilot targeted model rules ends on January 12, 2027. • December 1, 2026: Enterprises that do not use targeted model rules cannot start using them. • January 12, 2027: GitHub migrates any remaining rules and removes the feature. We have designed a migration so that your users keep access to the same…",
+      "version": null,
+      "category": "overig",
+      "score": 3,
+      "scoreReasons": [
+        "Secundaire bron (start op 3)"
+      ],
+      "actionLine": null,
+      "priority": "secundair",
+      "isPatch": false,
+      "belangrijk": false,
+      "bundleKey": null,
+      "points": null,
+      "alsoSeenAt": []
+    },
+    {
+      "id": "718642ab8559c4e4",
+      "title": "Upcoming GitHub platform limits protect the customer experience",
+      "url": "https://blog.github.com/changelog/2026-12-01-upcoming-github-platform-updates-to-protect-the-customer-experience",
+      "sourceId": "copilot",
+      "tool": "copilot",
+      "publishedAt": "2026-12-01T21:10:28.000Z",
+      "excerpt": "Starting January 5, 2027 , GitHub will introduce platform limits for key enterprise and organization capabilities. These limits are intended to help maintain platform stability, availability, and performance. GitHub is committed to keeping our platform secure while delivering reliable experiences our customers expect. As platform usage grows, these boundaries help prevent edge cases that can impact platform reliability and scale for all our customers.…",
+      "version": null,
+      "category": "overig",
+      "score": 3,
+      "scoreReasons": [
+        "Secundaire bron (start op 3)"
+      ],
+      "actionLine": null,
+      "priority": "secundair",
+      "isPatch": false,
+      "belangrijk": false,
+      "bundleKey": null,
+      "points": null,
+      "alsoSeenAt": []
+    },
+    {
+      "id": "0d7d2ed84f91dc41",
+      "title": "AT Protocol: The Spaces Public Beta is Now Live",
+      "url": "https://simonwillison.net/2026/Dec/1/at-protocol-spaces",
+      "sourceId": "simon-willison",
+      "tool": "simon-willison",
+      "publishedAt": "2026-12-01T20:48:54.000Z",
+      "excerpt": "AT Protocol: The Spaces Public Beta is Now Live Huge new feature for AT Protocol, the open protocol standard and network used by Bluesky. Up until now everything you publish on AT Protocol has been public (and extensively mirrored across the public network). This new work introduces a model for private and selectively shared data: Spaces expands the open social internet by introducing a way to build applications that let anyone share data with any group…",
+      "version": null,
+      "category": "nieuwe-functie",
+      "score": 3,
+      "scoreReasons": [
+        "Communitybron (start op 2)",
+        "Nieuwe functie volgens de brontekst (+1)",
+        "Community blijft maximaal 4, tenzij beveiliging, prijs of breaking change"
+      ],
+      "actionLine": null,
+      "priority": "community",
+      "isPatch": false,
+      "belangrijk": false,
+      "bundleKey": null,
+      "points": null,
+      "alsoSeenAt": []
+    },
+    {
+      "id": "e1b22ef4770e9260",
+      "title": "The GitHub command palette, rebuilt",
+      "url": "https://blog.github.com/changelog/2026-12-01-a-rebuilt-command-palette-is-now-generally-available",
+      "sourceId": "copilot",
+      "tool": "copilot",
+      "publishedAt": "2026-12-01T20:08:10.000Z",
+      "excerpt": "GitHub's command palette has been rebuilt from the ground up, and it's now generally available. After five years in feature preview, the rebuilt palette brings keyboard-first navigation and search to everyone, along with fixes for long-standing accessibility barriers. If you've relied on repeated clicks through menus to find a repository, issue, or pull request, the command palette gives you a faster, keyboard-driven alternative that keeps your hands on…",
+      "version": null,
+      "category": "nieuwe-functie",
+      "score": 4,
+      "scoreReasons": [
+        "Secundaire bron (start op 3)",
+        "Nieuwe functie volgens de brontekst (+1)"
+      ],
+      "actionLine": null,
+      "priority": "secundair",
+      "isPatch": false,
+      "belangrijk": false,
+      "bundleKey": null,
+      "points": null,
+      "alsoSeenAt": []
+    },
+    {
+      "id": "40767f2242060206",
+      "title": "Quoting Josh Dunsterville",
+      "url": "https://simonwillison.net/2026/Dec/1/josh-dunsterville",
+      "sourceId": "simon-willison",
+      "tool": "simon-willison",
+      "publishedAt": "2026-12-01T16:10:18.000Z",
+      "excerpt": "Grok Build (previously Cursor, not to be confused with the previous Grok Build, now the Grok Build terminal) by SpaceXSI (previously SpaceXAI, previously xAI, aka XAI Corp, owner of X (previously Twitter) by X Corp) by SpaceX &mdash; Josh Dunsterville , responding to Cursor is now Grok Build",
+      "version": null,
+      "category": "overig",
+      "score": 2,
+      "scoreReasons": [
+        "Communitybron (start op 2)",
+        "Community blijft maximaal 4, tenzij beveiliging, prijs of breaking change"
+      ],
+      "actionLine": null,
+      "priority": "community",
+      "isPatch": false,
+      "belangrijk": false,
+      "bundleKey": null,
+      "points": null,
+      "alsoSeenAt": []
+    },
+    {
+      "id": "237a347245eb6605",
+      "title": "datasette 1.0a45",
+      "url": "https://simonwillison.net/2026/Dec/1/datasette",
+      "sourceId": "simon-willison",
+      "tool": "simon-willison",
+      "publishedAt": "2026-12-01T00:04:32.000Z",
+      "excerpt": "This alpha introduces a major new feature: many-to-many relationship display and editing across both tables and row pages. The documentation has details and screenshots, or you can watch a demo video in the PR for the new feature . Here's what it looks like on a table:",
+      "version": null,
+      "category": "nieuwe-functie",
+      "score": 3,
+      "scoreReasons": [
+        "Communitybron (start op 2)",
+        "Nieuwe functie volgens de brontekst (+1)",
+        "Community blijft maximaal 4, tenzij beveiliging, prijs of breaking change"
+      ],
+      "actionLine": null,
+      "priority": "community",
+      "isPatch": false,
+      "belangrijk": false,
+      "bundleKey": null,
+      "points": null,
+      "alsoSeenAt": []
+    },
+    {
+      "id": "b0183b874a3ae641",
+      "title": "Grok Build 2.0.6",
+      "url": "https://grok.com/product/build/changelog#v2.0.6",
+      "sourceId": "grok-build",
+      "tool": "grok-build",
+      "publishedAt": "2026-12-01T00:00:00.000Z",
+      "excerpt": "• Session pickers show which sessions are already open • grok --sandbox enabled starts the workspace sandbox • Headless runs can write a newline-delimited JSON event stream with --output-format stream-json , including workflow agent output • grok plugin marketplace add --git-ref pins a source to a branch, tag, or commit, lists the source's plugins, and refuses a source that has none • grok plugin marketplace update accepts a git URL or path, and list,…",
+      "version": "2.0.6",
+      "category": "overig",
+      "score": 3,
+      "scoreReasons": [
+        "Prioriteitsbron (start op 4)",
+        "Patchrelease (−1)"
+      ],
+      "actionLine": null,
+      "priority": "primair",
+      "isPatch": true,
+      "belangrijk": false,
+      "bundleKey": "grok-build:2026-12-01",
+      "points": null,
+      "alsoSeenAt": []
+    },
+    {
+      "id": "52aa18c6a3d9bd16",
+      "title": "Deprecating redirect URI fragments for OAuth and GitHub Apps",
+      "url": "https://blog.github.com/changelog/2026-11-30-deprecating-redirect-uri-fragments-for-oauth-and-github-apps",
+      "sourceId": "copilot",
+      "tool": "copilot",
+      "publishedAt": "2026-11-30T23:04:03.000Z",
+      "excerpt": "Starting February 1, 2027, GitHub will reject OAuth authorization requests that use a redirect URI containing a URL fragment. If your app’s callback URL includes a fragment, remove it now to avoid disruption. Redirect URIs with fragments aren’t part of the OAuth 2.0 specification ( RFC 6749 section 3.1.2.3 compliance) and introduce a security risk, since a fragment can be used to intercept an authorization code or token during a redirect. If your GitHub…",
+      "version": null,
+      "category": "overig",
+      "score": 3,
+      "scoreReasons": [
+        "Secundaire bron (start op 3)"
+      ],
+      "actionLine": null,
+      "priority": "secundair",
+      "isPatch": false,
+      "belangrijk": false,
+      "bundleKey": null,
+      "points": null,
+      "alsoSeenAt": []
+    },
     {
       "id": "97174fffe966ea45",
       "title": "v2.1.333",
@@ -25,13 +302,13 @@
       "alsoSeenAt": []
     },
     {
-      "id": "ca05aa11881f9341",
+      "id": "bf3a42422129d9e1",
       "title": "Claude Opus 4.8 (fast) deprecated on November 30, 2026",
-      "url": "https://github.blog/changelog/2026-11-30-claude-opus-4-8-fast-deprecated-on-november-30-2026",
+      "url": "https://blog.github.com/changelog/2026-11-30-claude-opus-4-8-fast-deprecated-on-november-30-2026",
       "sourceId": "copilot",
       "tool": "copilot",
       "publishedAt": "2026-11-30T21:12:27.000Z",
-      "excerpt": "As of today, November 30, 2026, we have deprecated Claude Opus 4.8 (fast) across all GitHub Copilot experiences (including Copilot Chat, inline edits, ask and agent modes, and code completions). This change follows Anthropic&rsquo;s decision to end access to the model. Claude Opus 4.8 (fast) is no longer available in the Copilot model picker. Please update your workflows and integrations to use a supported model. Under default model enablement, the…",
+      "excerpt": "As of today, November 30, 2026, we have deprecated Claude Opus 4.8 (fast) across all GitHub Copilot experiences (including Copilot Chat, inline edits, ask and agent modes, and code completions). This change follows Anthropic’s decision to end access to the model. Claude Opus 4.8 (fast) is no longer available in the Copilot model picker. Model Deprecation date Suggested alternative Claude Opus 4.8 (fast) 2026-11-30 Latest Claude Opus model Please update…",
       "version": null,
       "category": "model",
       "score": 4,
@@ -45,7 +322,13 @@
       "belangrijk": false,
       "bundleKey": null,
       "points": null,
-      "alsoSeenAt": []
+      "alsoSeenAt": [
+        {
+          "sourceId": "copilot",
+          "url": "https://github.blog/changelog/2026-11-30-claude-opus-4-8-fast-deprecated-on-november-30-2026",
+          "title": "Claude Opus 4.8 (fast) deprecated on November 30, 2026"
+        }
+      ]
     },
     {
       "id": "99f1203c621dbf07",
@@ -68,7 +351,13 @@
       "belangrijk": false,
       "bundleKey": null,
       "points": null,
-      "alsoSeenAt": []
+      "alsoSeenAt": [
+        {
+          "sourceId": "copilot",
+          "url": "https://blog.github.com/changelog/2026-11-30-automation-and-more-in-github-copilot-for-jetbrains",
+          "title": "Automation and more in GitHub Copilot for JetBrains"
+        }
+      ]
     },
     {
       "id": "dd91bbeb33a53508",
@@ -87,6 +376,50 @@
       ],
       "actionLine": null,
       "priority": "community",
+      "isPatch": false,
+      "belangrijk": false,
+      "bundleKey": null,
+      "points": null,
+      "alsoSeenAt": []
+    },
+    {
+      "id": "2df469a5c36ea149",
+      "title": "GitHub Code Quality enablement and disablement fixes",
+      "url": "https://blog.github.com/changelog/2026-11-30-github-code-quality-enablement-and-disablement-fixes",
+      "sourceId": "copilot",
+      "tool": "copilot",
+      "publishedAt": "2026-11-30T19:41:45.000Z",
+      "excerpt": "We’ve fixed bugs that prevented your organization-level GitHub Code Quality settings from consistently taking effect across repositories. These bugs could leave Code Quality running and incurring charges after you turned it off or prevent it from running where you turned it on. These fixes apply on github.com for organizations on GitHub Team and GitHub Enterprise Cloud, including enterprises with data residency. On September 24th and 29th, 2026, we…",
+      "version": null,
+      "category": "overig",
+      "score": 3,
+      "scoreReasons": [
+        "Secundaire bron (start op 3)"
+      ],
+      "actionLine": null,
+      "priority": "secundair",
+      "isPatch": false,
+      "belangrijk": false,
+      "bundleKey": null,
+      "points": null,
+      "alsoSeenAt": []
+    },
+    {
+      "id": "85cc3f2229a45279",
+      "title": "npm batch approval releases for staged packages",
+      "url": "https://blog.github.com/changelog/2026-11-30-npm-batch-approval-releases-for-staged-packages",
+      "sourceId": "copilot",
+      "tool": "copilot",
+      "publishedAt": "2026-11-30T17:36:51.000Z",
+      "excerpt": "npm’s Staged Publishing Plans let package maintainers bundle multiple staged versions—up to one version per package—into a single grouped batch and release them together under one two-factor authentication (2FA) approval. Instead of approving each version separately, a multi-package monorepo release now requires just one approval, bound to the exact set of packages and versions shown at the time of approval. Previously, staged publishing issued a 2FA…",
+      "version": null,
+      "category": "overig",
+      "score": 3,
+      "scoreReasons": [
+        "Secundaire bron (start op 3)"
+      ],
+      "actionLine": null,
+      "priority": "secundair",
       "isPatch": false,
       "belangrijk": false,
       "bundleKey": null,
@@ -114,7 +447,7 @@
       "isPatch": false,
       "belangrijk": false,
       "bundleKey": null,
-      "points": 1046,
+      "points": 1099,
       "alsoSeenAt": []
     },
     {
@@ -163,6 +496,29 @@
       "alsoSeenAt": []
     },
     {
+      "id": "71c6e9c78c7cbb79",
+      "title": "Grok Build 2.0.5",
+      "url": "https://grok.com/product/build/changelog#v2.0.5",
+      "sourceId": "grok-build",
+      "tool": "grok-build",
+      "publishedAt": "2026-11-30T00:00:00.000Z",
+      "excerpt": "• Grok Build 2.0 unifies the Grok Build terminal interface with Cursor's upgraded agent harness, bringing third-party models, JavaScript workflows, agent messaging, and Remote Control into one CLI • Switch from the legacy Grok CLI with grok update --channel unified or from the legacy Cursor CLI with cursor-agent update --channel grok , keeping your settings, MCP servers, skills, hooks, and sessions, as the Grok Build 2.0 guide explains • Use third-party…",
+      "version": "2.0.5",
+      "category": "overig",
+      "score": 3,
+      "scoreReasons": [
+        "Prioriteitsbron (start op 4)",
+        "Patchrelease (−1)"
+      ],
+      "actionLine": null,
+      "priority": "primair",
+      "isPatch": true,
+      "belangrijk": false,
+      "bundleKey": "grok-build:2026-11-30",
+      "points": null,
+      "alsoSeenAt": []
+    },
+    {
       "id": "cd945d8a59b3cf18",
       "title": "Grok Build 1.0.96",
       "url": "https://grok.com/product/build/changelog#v1.0.96",
@@ -187,12 +543,12 @@
     },
     {
       "id": "e079ec726cf17149",
-      "title": "Lenny's Podcast: Coding is solved—now what do we do? - Simon Willison",
+      "title": "Lenny's Podcast: Coding is solved—now what do we do?",
       "url": "https://simonwillison.net/2026/Nov/29/lennys-podcast",
       "sourceId": "simon-willison",
       "tool": "simon-willison",
       "publishedAt": "2026-11-29T23:58:09.000Z",
-      "excerpt": "Lenny's Podcast: Coding is solved—now what do we do? - Simon Willison I made my second appearance on Lenny Rachitsky's podcast this morning (recorded on the 16th of November), a follow-up to our conversation back in April . We talked about what has changed in software engineering over the past twelve months thanks to widespread adoption of coding agents. At one point Lenny asked me if I think we will continue to need experienced engineers, and I said:…",
+      "excerpt": "I made my second appearance on Lenny Rachitsky's podcast this morning (recorded on the 16th of November), a follow-up to our conversation back in April . We talked about what has changed in software engineering over the past twelve months thanks to widespread adoption of coding agents. At one point Lenny asked me if I think we will continue to need experienced engineers, and I said: There are so many skills here around understanding what's possible to…",
       "version": null,
       "category": "overig",
       "score": 2,
@@ -252,7 +608,7 @@
       "isPatch": false,
       "belangrijk": false,
       "bundleKey": null,
-      "points": 997,
+      "points": 998,
       "alsoSeenAt": []
     },
     {
@@ -415,13 +771,13 @@
       "alsoSeenAt": []
     },
     {
-      "id": "69c0601d70f93f1e",
+      "id": "3bbb672e7b646baf",
       "title": "Copilot code review billing will default to the organization",
-      "url": "https://github.blog/changelog/2026-11-25-copilot-code-review-billing-will-default-to-the-organization",
+      "url": "https://blog.github.com/changelog/2026-11-25-copilot-code-review-billing-will-default-to-the-organization",
       "sourceId": "copilot",
       "tool": "copilot",
       "publishedAt": "2026-11-25T22:18:03.000Z",
-      "excerpt": "If you haven&rsquo;t chosen how to bill Copilot code review for members with a Copilot license, those reviews will be billed to your organization starting December 30, 2026. To keep billing unchanged, select Member before then. This change applies to organizations and enterprises with Copilot Business or Copilot Enterprise. Today, when no billing choice is saved, reviews by members who have a paid Copilot license use the member&rsquo;s Copilot…",
+      "excerpt": "If you haven’t chosen how to bill Copilot code review for members with a Copilot license, those reviews will be billed to your organization starting December 30, 2026. To keep billing unchanged, select Member before then. This change applies to organizations and enterprises with Copilot Business or Copilot Enterprise. Today, when no billing choice is saved, reviews by members who have a paid Copilot license use the member’s Copilot entitlement. Starting…",
       "version": null,
       "category": "overig",
       "score": 3,
@@ -434,7 +790,13 @@
       "belangrijk": false,
       "bundleKey": null,
       "points": null,
-      "alsoSeenAt": []
+      "alsoSeenAt": [
+        {
+          "sourceId": "copilot",
+          "url": "https://github.blog/changelog/2026-11-25-copilot-code-review-billing-will-default-to-the-organization",
+          "title": "Copilot code review billing will default to the organization"
+        }
+      ]
     },
     {
       "id": "1a47d7fab1609a43",
@@ -637,6 +999,28 @@
       ],
       "actionLine": null,
       "priority": "community",
+      "isPatch": false,
+      "belangrijk": false,
+      "bundleKey": null,
+      "points": null,
+      "alsoSeenAt": []
+    },
+    {
+      "id": "cc10ab4f60ab6e6d",
+      "title": "More predictable notifications on GitHub.com",
+      "url": "https://blog.github.com/changelog/2026-11-24-more-predictable-notifications-on-github-com",
+      "sourceId": "copilot",
+      "tool": "copilot",
+      "publishedAt": "2026-11-24T16:40:59.000Z",
+      "excerpt": "Starting December 1, 2026, we’re migrating notifications on GitHub.com over the course of a week to make subscriptions more predictable, correct unexpected behavior, and support the growing scale of activity. During the rollout, notifications may behave differently for different users. No action is required, but the changes below may affect how you manage and filter notifications. This does not apply to GitHub Enterprise Server. • Routine activity won’t…",
+      "version": null,
+      "category": "overig",
+      "score": 3,
+      "scoreReasons": [
+        "Secundaire bron (start op 3)"
+      ],
+      "actionLine": null,
+      "priority": "secundair",
       "isPatch": false,
       "belangrijk": false,
       "bundleKey": null,
@@ -919,29 +1303,6 @@
       "alsoSeenAt": []
     },
     {
-      "id": "8a1e43faf94f8f8a",
-      "title": "llm-glm 0.1",
-      "url": "https://simonwillison.net/2026/Nov/23/llm-glm",
-      "sourceId": "simon-willison",
-      "tool": "simon-willison",
-      "publishedAt": "2026-11-23T20:19:15.000Z",
-      "excerpt": "Release: llm-glm 0.1 See my coverage of GLM 5.4 .",
-      "version": null,
-      "category": "overig",
-      "score": 2,
-      "scoreReasons": [
-        "Communitybron (start op 2)",
-        "Community blijft maximaal 4, tenzij beveiliging, prijs of breaking change"
-      ],
-      "actionLine": null,
-      "priority": "community",
-      "isPatch": false,
-      "belangrijk": false,
-      "bundleKey": null,
-      "points": null,
-      "alsoSeenAt": []
-    },
-    {
       "id": "1259b534687dd8b3",
       "title": "Richpanel helps companies automate 50% of support in 30 days",
       "url": "https://openai.com/business/customer-stories/richpanel-ai-customer-support",
@@ -957,52 +1318,6 @@
       ],
       "actionLine": null,
       "priority": "secundair",
-      "isPatch": false,
-      "belangrijk": false,
-      "bundleKey": null,
-      "points": null,
-      "alsoSeenAt": []
-    },
-    {
-      "id": "8a62ea05f675eb6d",
-      "title": "datasette-charts 0.1a0",
-      "url": "https://simonwillison.net/2026/Nov/23/datasette-charts",
-      "sourceId": "simon-willison",
-      "tool": "simon-willison",
-      "publishedAt": "2026-11-23T00:37:20.000Z",
-      "excerpt": "I've been thinking about this problem for over a year now, but on Sunday I finally fired up Claude Fable 5.2 to build an initial prototype. The prototype went so well that this is now a full plugin. You can try it out in Datasette Lite here . It looks like this: The new charts plugin works against any table or arbitrary SQL query in Datasette. It defines several different chart types (using vendored D3 , Observable Plot , and topojson-client ), each with…",
-      "version": null,
-      "category": "overig",
-      "score": 2,
-      "scoreReasons": [
-        "Communitybron (start op 2)",
-        "Community blijft maximaal 4, tenzij beveiliging, prijs of breaking change"
-      ],
-      "actionLine": null,
-      "priority": "community",
-      "isPatch": false,
-      "belangrijk": false,
-      "bundleKey": null,
-      "points": null,
-      "alsoSeenAt": []
-    },
-    {
-      "id": "71ff2ee8bf23be9b",
-      "title": "Select Styling Specimens",
-      "url": "https://simonwillison.net/2026/Nov/22/select-styling",
-      "sourceId": "simon-willison",
-      "tool": "simon-willison",
-      "publishedAt": "2026-11-22T19:45:06.000Z",
-      "excerpt": "I got frustrated at how HTML boxes default to looking different in different browsers, and are (I think) quite ugly in Chrome: So I had Claude Fable 5.2 build me this page showing all of the ways they can be styled: Build an HTML page that shows all of the ways a select box can be styled, I plan to take screenshots in every desktop and mobile browser After some experimentation I've decided my favorite CSS for select boxes is this: padding : 0.5 em 2.25…",
-      "version": null,
-      "category": "overig",
-      "score": 2,
-      "scoreReasons": [
-        "Communitybron (start op 2)",
-        "Community blijft maximaal 4, tenzij beveiliging, prijs of breaking change"
-      ],
-      "actionLine": null,
-      "priority": "community",
       "isPatch": false,
       "belangrijk": false,
       "bundleKey": null,
@@ -1100,29 +1415,6 @@
       "alsoSeenAt": []
     },
     {
-      "id": "7220e54bdf8a93f9",
-      "title": "Quoting Levent Alpöge",
-      "url": "https://simonwillison.net/2026/Nov/20/levent-alpoge",
-      "sourceId": "simon-willison",
-      "tool": "simon-willison",
-      "publishedAt": "2026-11-20T16:30:48.000Z",
-      "excerpt": "I believe I have, working with Claude, discovered a proof of the Riemann Hypothesis. In fact, the method easily extends much further, resolving the so-called Generalized Riemann Hypothesis, and I expect, with more time, the Extended Riemann Hypothesis too. Claude and I have also formalized the arguments without assumptions. It is natural to feel that this is an end, in my case a loss of a principal guiding light, but what I saw during the course of…",
-      "version": null,
-      "category": "overig",
-      "score": 2,
-      "scoreReasons": [
-        "Communitybron (start op 2)",
-        "Community blijft maximaal 4, tenzij beveiliging, prijs of breaking change"
-      ],
-      "actionLine": null,
-      "priority": "community",
-      "isPatch": false,
-      "belangrijk": false,
-      "bundleKey": null,
-      "points": null,
-      "alsoSeenAt": []
-    },
-    {
       "id": "4eb85862b82f65b8",
       "title": "Lovable keeps working while you answer its questions",
       "url": "https://docs.lovable.dev/changelog#nov-19-2026",
@@ -1161,29 +1453,6 @@
       ],
       "actionLine": null,
       "priority": "secundair",
-      "isPatch": false,
-      "belangrijk": false,
-      "bundleKey": null,
-      "points": null,
-      "alsoSeenAt": []
-    },
-    {
-      "id": "3f7f7cffebe4ba59",
-      "title": "Token fraud is here and it’s BAD (YouTube)",
-      "url": "https://simonwillison.net/2026/Nov/20/token-fraud-is-here-and-its-bad",
-      "sourceId": "simon-willison",
-      "tool": "simon-willison",
-      "publishedAt": "2026-11-20T02:49:57.000Z",
-      "excerpt": "Token fraud is here and it’s BAD (YouTube) Claire Vo runs ChatPRD , an AI platform that helps product managers \"turn an idea into a spec\". The product has been live since the GPT-4 era, and Claire has been building it in public for much of that time. In this YouTube video (see also the accompanying Twitter post ) Claire describes the flood of token fraud she has seen from groups abusing the product's free trial, sometimes just to get free AI usage but…",
-      "version": null,
-      "category": "overig",
-      "score": 2,
-      "scoreReasons": [
-        "Communitybron (start op 2)",
-        "Community blijft maximaal 4, tenzij beveiliging, prijs of breaking change"
-      ],
-      "actionLine": null,
-      "priority": "community",
       "isPatch": false,
       "belangrijk": false,
       "bundleKey": null,
@@ -2793,7 +3062,7 @@
       "sourceId": "claude-code",
       "tool": "claude-code",
       "publishedAt": "2026-11-12T22:12:13.000Z",
-      "excerpt": "• Added Code Mode, an experimental opt-in in which Claude writes JavaScript to call its tools; see https://code.claude.com/docs/en/code-mode to turn it on, or to turn it off for an organization • Added engines[\"claude-code\"] to plugin.json : plugins outside their stated Claude Code version range are not installed, updated or loaded, and install and update pick the newest version that fits • Added type checking of a plugin's TypeScript hooks module to…",
+      "excerpt": "- Added Code Mode, an experimental opt-in in which Claude writes JavaScript to call its tools; see https://code.claude.com/docs/en/code-mode to turn it on, or to turn it off for an organization - Added `engines[\"claude-code\"]` to `plugin.json`: plugins outside their stated Claude Code version range are not installed, updated or loaded, and install and update pick the newest version that fits - Added type checking of a plugin's TypeScript hooks module to…",
       "version": "2.1.323",
       "category": "overig",
       "score": 2,
@@ -3887,50 +4156,6 @@
       "alsoSeenAt": []
     },
     {
-      "id": "525555dfe497cbaa",
-      "title": "Usage metrics API adds code review details and addressed rate",
-      "url": "https://github.blog/changelog/2026-11-05-usage-metrics-api-adds-code-review-details-and-addressed-rate",
-      "sourceId": "copilot",
-      "tool": "copilot",
-      "publishedAt": "2026-11-06T00:19:07.000Z",
-      "excerpt": "The enterprise and organization repository-level Copilot usage metrics reports now show what happens to Copilot code review feedback. A new copilot_code_review object on each repos-1-day row reports how many Copilot-reviewed pull requests merged without a later change request from a person and how many Copilot code review comments developers acted on. With these you can track an addressed rate per repository. • total_comments_evaluated : The number of…",
-      "version": null,
-      "category": "overig",
-      "score": 3,
-      "scoreReasons": [
-        "Secundaire bron (start op 3)"
-      ],
-      "actionLine": null,
-      "priority": "secundair",
-      "isPatch": false,
-      "belangrijk": false,
-      "bundleKey": null,
-      "points": null,
-      "alsoSeenAt": []
-    },
-    {
-      "id": "0778fb85d9153ba6",
-      "title": "Usage metrics API flags telemetry and version gaps",
-      "url": "https://github.blog/changelog/2026-11-05-usage-metrics-api-flags-telemetry-and-version-gaps",
-      "sourceId": "copilot",
-      "tool": "copilot",
-      "publishedAt": "2026-11-06T00:08:31.000Z",
-      "excerpt": "The Copilot usage metrics API now shows which users are missing client telemetry or are running IDE or extension versions below the usage metrics minimums. New per-user fields appear in enterprise and organization user reports, and daily affected-user counts appear in enterprise and organization reports. • client_telemetry_present : Whether client telemetry was received for the user that day. false means Copilot saw the user&rsquo;s activity, but no…",
-      "version": null,
-      "category": "overig",
-      "score": 3,
-      "scoreReasons": [
-        "Secundaire bron (start op 3)"
-      ],
-      "actionLine": null,
-      "priority": "secundair",
-      "isPatch": false,
-      "belangrijk": false,
-      "bundleKey": null,
-      "points": null,
-      "alsoSeenAt": []
-    },
-    {
       "id": "5f721228af3682c2",
       "title": "Measuring how AI agents handle everyday wet-lab science",
       "url": "https://openai.com/index/measuring-how-ai-agents-handle-wet-lab-science",
@@ -4231,28 +4456,6 @@
       "belangrijk": false,
       "bundleKey": null,
       "points": 737,
-      "alsoSeenAt": []
-    },
-    {
-      "id": "3120cb53fbc5954e",
-      "title": "BYOK and enterprise custom models in the Copilot usage API",
-      "url": "https://github.blog/changelog/2026-11-03-byok-and-enterprise-custom-models-in-the-copilot-usage-api",
-      "sourceId": "copilot",
-      "tool": "copilot",
-      "publishedAt": "2026-11-04T00:32:19.000Z",
-      "excerpt": "The Copilot usage metrics API now shows bring your own key (BYOK) usage across GitHub Copilot, so you can separate it from Copilot-hosted model usage. Reports cover two kinds of BYOK: • Local BYOK is configured by developers in their client. Requests go from Copilot CLI or the GitHub Copilot app directly to the developer&rsquo;s provider key or local model. Find it in used_local_byok , totals_by_local_byok , and active local BYOK user counts. •…",
-      "version": null,
-      "category": "overig",
-      "score": 3,
-      "scoreReasons": [
-        "Secundaire bron (start op 3)"
-      ],
-      "actionLine": null,
-      "priority": "secundair",
-      "isPatch": false,
-      "belangrijk": false,
-      "bundleKey": null,
-      "points": null,
       "alsoSeenAt": []
     },
     {
@@ -4747,50 +4950,6 @@
       "alsoSeenAt": []
     },
     {
-      "id": "515b472922216f51",
-      "title": "GitHub Copilot app, Universe releases",
-      "url": "https://github.blog/changelog/2026-10-28-github-copilot-app-universe-releases",
-      "sourceId": "copilot",
-      "tool": "copilot",
-      "publishedAt": "2026-10-28T15:55:00.000Z",
-      "excerpt": "Work doesn&rsquo;t always fit in a single repository or session. A feature can span several repositories. A launch plan can pull in specs, designs, and assets without touching a repository at all. Projects in the GitHub Copilot app give that work one home, with its context, agents, and results together. Copilot coordinates the work in the background and checks in when it needs you. Start a project, describe what you want to get done, and add the context…",
-      "version": null,
-      "category": "overig",
-      "score": 3,
-      "scoreReasons": [
-        "Secundaire bron (start op 3)"
-      ],
-      "actionLine": null,
-      "priority": "secundair",
-      "isPatch": false,
-      "belangrijk": false,
-      "bundleKey": null,
-      "points": null,
-      "alsoSeenAt": []
-    },
-    {
-      "id": "9084abaaec71303f",
-      "title": "GitHub Enterprise now includes access to GitHub Copilot",
-      "url": "https://github.blog/changelog/2026-10-28-github-enterprise-now-includes-access-to-github-copilot",
-      "sourceId": "copilot",
-      "tool": "copilot",
-      "publishedAt": "2026-10-28T15:50:00.000Z",
-      "excerpt": "Enterprises working with a GitHub or Microsoft account team can now get Copilot included with GitHub Enterprise for every licensed user. Previously, you had to manage two things: how many Copilot seats you were paying for and how much AI usage those users consumed. With Copilot included in the platform, usage against your enterprise budget is the primary thing to manage. Self-serve availability is coming in stages, and current self-serve subscriptions…",
-      "version": null,
-      "category": "overig",
-      "score": 3,
-      "scoreReasons": [
-        "Secundaire bron (start op 3)"
-      ],
-      "actionLine": null,
-      "priority": "secundair",
-      "isPatch": false,
-      "belangrijk": false,
-      "bundleKey": null,
-      "points": null,
-      "alsoSeenAt": []
-    },
-    {
       "id": "532ef9d141d93574",
       "title": "Security extension for the GitHub Copilot app",
       "url": "https://github.blog/changelog/2026-10-28-security-extension-for-the-github-copilot-app",
@@ -4806,28 +4965,6 @@
         "Nieuwe functie volgens de brontekst (+1)"
       ],
       "actionLine": "De bron: “you can now work through your repository&rsquo;s GitHub code scanning alerts without leaving the GitHub Copilot app.”",
-      "priority": "secundair",
-      "isPatch": false,
-      "belangrijk": false,
-      "bundleKey": null,
-      "points": null,
-      "alsoSeenAt": []
-    },
-    {
-      "id": "6e5ebe8af36db950",
-      "title": "GitHub intelligence puts your code, context, and history to work",
-      "url": "https://github.blog/changelog/2026-10-28-github-intelligence-puts-your-code-context-and-history-to-work",
-      "sourceId": "copilot",
-      "tool": "copilot",
-      "publishedAt": "2026-10-28T15:40:00.000Z",
-      "excerpt": "Agents should understand more than your codebase&mdash;they should understand how your team works. Your preferences, repository conventions, skills, and custom instructions guide how changes should be made, while code in related repositories can show how the pieces fit together. Without that context, agents spend time rediscovering knowledge and can miss your team&rsquo;s conventions. GitHub intelligence is the context and learning layer sourced from the…",
-      "version": null,
-      "category": "overig",
-      "score": 3,
-      "scoreReasons": [
-        "Secundaire bron (start op 3)"
-      ],
-      "actionLine": null,
       "priority": "secundair",
       "isPatch": false,
       "belangrijk": false,
@@ -5254,35 +5391,6 @@
       ]
     },
     {
-      "id": "f19299fd1a8be18c",
-      "title": "Grok Build 1.0.69",
-      "url": "https://x.ai/changelog/build#v1.0.69-2026-10-23",
-      "sourceId": "grok-build",
-      "tool": "grok-build",
-      "publishedAt": "2026-10-23T00:00:00.000Z",
-      "excerpt": "• Dashboard directory grouping now shows a header with the folder path and agent count above each folder of agents • Dashboard location (branch and folder) now sits on the dispatch box top border instead of its own header row • /resume on the dashboard now lists sessions from every folder, with the current folder and its checkouts first • Welcome menu now lists Resume session ( Ctrl+R ) above New worktree ( Ctrl+W ) • [ui] simple_mode is retired and no…",
-      "version": "1.0.69",
-      "category": "overig",
-      "score": 3,
-      "scoreReasons": [
-        "Prioriteitsbron (start op 4)",
-        "Patchrelease (−1)"
-      ],
-      "actionLine": null,
-      "priority": "primair",
-      "isPatch": true,
-      "belangrijk": false,
-      "bundleKey": "grok-build:2026-10-23",
-      "points": null,
-      "alsoSeenAt": [
-        {
-          "sourceId": "grok-build",
-          "url": "https://grok.com/product/build/changelog#v1.0.69",
-          "title": "Grok Build 1.0.69"
-        }
-      ]
-    },
-    {
       "id": "0307ec1244417a61",
       "title": "v2.1.309",
       "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.309",
@@ -5371,13 +5479,7 @@
       "belangrijk": false,
       "bundleKey": null,
       "points": null,
-      "alsoSeenAt": [
-        {
-          "sourceId": "xai-news",
-          "url": "https://spacexsi.com/news/partnernetworkannouncement",
-          "title": "Introducing the SpaceX Super Intelligence Partner Network"
-        }
-      ]
+      "alsoSeenAt": []
     },
     {
       "id": "1f4559e41bf13b35",
@@ -5493,35 +5595,6 @@
       "bundleKey": null,
       "points": null,
       "alsoSeenAt": []
-    },
-    {
-      "id": "cd05beb7f59981ea",
-      "title": "Grok Build 1.0.67",
-      "url": "https://x.ai/changelog/build#v1.0.67-2026-10-21",
-      "sourceId": "grok-build",
-      "tool": "grok-build",
-      "publishedAt": "2026-10-21T00:00:00.000Z",
-      "excerpt": "• Worktrees also use saved \"always allow\" answers from the main checkout, so you are not asked again for a tool you already allowed there. Set [features] worktree_inherits_main_approvals = false to turn this off; the main checkout \"never allow\" answers apply either way • Prompt suggestions follow vim mode: with [ui].vim_mode on, Tab moves focus to the scrollback instead of accepting the suggestion. → or Ctrl+→ accepts a suggestion, and Esc dismisses it •…",
-      "version": "1.0.67",
-      "category": "overig",
-      "score": 3,
-      "scoreReasons": [
-        "Prioriteitsbron (start op 4)",
-        "Patchrelease (−1)"
-      ],
-      "actionLine": null,
-      "priority": "primair",
-      "isPatch": true,
-      "belangrijk": false,
-      "bundleKey": "grok-build:2026-10-21",
-      "points": null,
-      "alsoSeenAt": [
-        {
-          "sourceId": "grok-build",
-          "url": "https://grok.com/product/build/changelog#v1.0.67",
-          "title": "Grok Build 1.0.67"
-        }
-      ]
     },
     {
       "id": "e9d62472858a055c",
@@ -5748,29 +5821,6 @@
       "isPatch": true,
       "belangrijk": false,
       "bundleKey": "claude-code:2026-10-15",
-      "points": null,
-      "alsoSeenAt": []
-    },
-    {
-      "id": "5dc7e9d03eb17a01",
-      "title": "v2.1.300",
-      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.300",
-      "sourceId": "claude-code",
-      "tool": "claude-code",
-      "publishedAt": "2026-10-14T18:24:25.000Z",
-      "excerpt": "- Added `virtualText` to a mod's prompt decorations: text drawn in the prompt box that never enters the draft or the submitted prompt - Added `cache_creation_5m_tokens` and `cache_creation_1h_tokens` to the OpenTelemetry `api_request` event, splitting cache writes by lifetime - Added `$.ui.view({ agentId })` for mods: shows an agent's transcript in the main view when you ask, and `$.ui.view({})` goes back - Added a `dir` prop on a mod's `Text` for…",
-      "version": "2.1.300",
-      "category": "overig",
-      "score": 2,
-      "scoreReasons": [
-        "Secundaire bron (start op 3)",
-        "Patchrelease (−1)"
-      ],
-      "actionLine": null,
-      "priority": "secundair",
-      "isPatch": true,
-      "belangrijk": false,
-      "bundleKey": "claude-code:2026-10-14",
       "points": null,
       "alsoSeenAt": []
     },
@@ -6066,13 +6116,7 @@
       "belangrijk": false,
       "bundleKey": null,
       "points": null,
-      "alsoSeenAt": [
-        {
-          "sourceId": "xai-news",
-          "url": "https://spacexsi.com/news/grok-4-7",
-          "title": "Introducing Grok 4.7"
-        }
-      ]
+      "alsoSeenAt": []
     },
     {
       "id": "d31c471182bd9f56",
@@ -6318,13 +6362,7 @@
       "belangrijk": false,
       "bundleKey": null,
       "points": null,
-      "alsoSeenAt": [
-        {
-          "sourceId": "xai-news",
-          "url": "https://spacexsi.com/news/biosafety-at-the-frontier",
-          "title": "Biosecurity at the frontier"
-        }
-      ]
+      "alsoSeenAt": []
     },
     {
       "id": "a39ebb9cbdf1604d",
@@ -6442,13 +6480,7 @@
       "belangrijk": false,
       "bundleKey": null,
       "points": null,
-      "alsoSeenAt": [
-        {
-          "sourceId": "xai-news",
-          "url": "https://spacexsi.com/news/grok-4-6-microsoft-foundry",
-          "title": "Grok 4.6 on Microsoft Foundry"
-        }
-      ]
+      "alsoSeenAt": []
     },
     {
       "id": "f2610a1bfd1fbf1f",
@@ -6471,13 +6503,7 @@
       "belangrijk": false,
       "bundleKey": null,
       "points": null,
-      "alsoSeenAt": [
-        {
-          "sourceId": "xai-news",
-          "url": "https://spacexsi.com/news/grok-4-6-vertex-ai",
-          "title": "Grok 4.6 on Gemini Enterprise Agent Platform"
-        }
-      ]
+      "alsoSeenAt": []
     },
     {
       "id": "3355d4417267671a",
@@ -6523,13 +6549,7 @@
       "belangrijk": false,
       "bundleKey": null,
       "points": null,
-      "alsoSeenAt": [
-        {
-          "sourceId": "xai-news",
-          "url": "https://spacexsi.com/news/grok-4-6-amazon-bedrock",
-          "title": "Grok 4.6 on Amazon Bedrock"
-        }
-      ]
+      "alsoSeenAt": []
     },
     {
       "id": "ce4a7eb28f92bcf6",
@@ -6618,13 +6638,7 @@
       "belangrijk": false,
       "bundleKey": null,
       "points": null,
-      "alsoSeenAt": [
-        {
-          "sourceId": "xai-news",
-          "url": "https://spacexsi.com/news/grok-4-6-github-copilot",
-          "title": "Grok 4.6 in GitHub Copilot"
-        }
-      ]
+      "alsoSeenAt": []
     },
     {
       "id": "6513f392a2d6804b",
@@ -6669,13 +6683,7 @@
       "belangrijk": false,
       "bundleKey": null,
       "points": null,
-      "alsoSeenAt": [
-        {
-          "sourceId": "xai-news",
-          "url": "https://spacexsi.com/news/grok-4-6",
-          "title": "Introducing Grok 4.6"
-        }
-      ]
+      "alsoSeenAt": []
     },
     {
       "id": "6f544b8412fc82df",
@@ -6924,13 +6932,7 @@
       "belangrijk": false,
       "bundleKey": null,
       "points": null,
-      "alsoSeenAt": [
-        {
-          "sourceId": "xai-news",
-          "url": "https://spacexsi.com/news/grok-voice-think-fast-2",
-          "title": "Introducing Grok Voice 2.0"
-        }
-      ]
+      "alsoSeenAt": []
     },
     {
       "id": "b6ed181d2838b244",
@@ -6976,13 +6978,7 @@
       "belangrijk": false,
       "bundleKey": null,
       "points": null,
-      "alsoSeenAt": [
-        {
-          "sourceId": "xai-news",
-          "url": "https://spacexsi.com/news/grok-github-copilot",
-          "title": "Grok 4.5 in GitHub Copilot"
-        }
-      ]
+      "alsoSeenAt": []
     },
     {
       "id": "bdb7d10d11340ac2",
@@ -7274,13 +7270,7 @@
       "belangrijk": false,
       "bundleKey": null,
       "points": null,
-      "alsoSeenAt": [
-        {
-          "sourceId": "xai-news",
-          "url": "https://spacexsi.com/news/grok-4-5",
-          "title": "Introducing Grok 4.5"
-        }
-      ]
+      "alsoSeenAt": []
     },
     {
       "id": "9efc9cea8bbe3188",
@@ -7528,13 +7518,7 @@
       "belangrijk": false,
       "bundleKey": null,
       "points": null,
-      "alsoSeenAt": [
-        {
-          "sourceId": "xai-news",
-          "url": "https://spacexsi.com/news/grok-databricks",
-          "title": "Grok on Databricks"
-        }
-      ]
+      "alsoSeenAt": []
     },
     {
       "id": "fc5d348dcff7dfb8",
@@ -7580,7 +7564,13 @@
       "belangrijk": false,
       "bundleKey": null,
       "points": null,
-      "alsoSeenAt": []
+      "alsoSeenAt": [
+        {
+          "sourceId": "xai-news",
+          "url": "https://spacexsi.com/news/grok-amazon-bedrock",
+          "title": "Grok on Amazon Bedrock"
+        }
+      ]
     },
     {
       "id": "ac3775dd2129414c",
@@ -8375,7 +8365,13 @@
       "belangrijk": false,
       "bundleKey": null,
       "points": null,
-      "alsoSeenAt": []
+      "alsoSeenAt": [
+        {
+          "sourceId": "xai-news",
+          "url": "https://spacexsi.com/news/anthropic-compute-partnership",
+          "title": "New Compute Partnership with Anthropic"
+        }
+      ]
     },
     {
       "id": "483a54f98a258f64",
@@ -8466,7 +8462,13 @@
       "belangrijk": false,
       "bundleKey": null,
       "points": null,
-      "alsoSeenAt": []
+      "alsoSeenAt": [
+        {
+          "sourceId": "xai-news",
+          "url": "https://spacexsi.com/news/grok-voice-think-fast-1",
+          "title": "Grok Voice 1.0"
+        }
+      ]
     },
     {
       "id": "d6bba1636e560159",
@@ -8533,7 +8535,13 @@
       "belangrijk": false,
       "bundleKey": null,
       "points": null,
-      "alsoSeenAt": []
+      "alsoSeenAt": [
+        {
+          "sourceId": "xai-news",
+          "url": "https://spacexsi.com/news/xai-joins-spacex",
+          "title": "xAI joins SpaceX"
+        }
+      ]
     },
     {
       "id": "f7239ef1fc007337",
@@ -8601,7 +8609,13 @@
       "belangrijk": false,
       "bundleKey": null,
       "points": null,
-      "alsoSeenAt": []
+      "alsoSeenAt": [
+        {
+          "sourceId": "xai-news",
+          "url": "https://spacexsi.com/news/grok-4-1-fast",
+          "title": "Grok 4.1 Fast and Agent Tools API"
+        }
+      ]
     },
     {
       "id": "3ba15a3903f44c86",
@@ -8624,7 +8638,13 @@
       "belangrijk": false,
       "bundleKey": null,
       "points": null,
-      "alsoSeenAt": []
+      "alsoSeenAt": [
+        {
+          "sourceId": "xai-news",
+          "url": "https://spacexsi.com/news/grok-4-1",
+          "title": "Grok 4.1"
+        }
+      ]
     },
     {
       "id": "0c4dec44a25e0aad",
@@ -8647,7 +8667,13 @@
       "belangrijk": false,
       "bundleKey": null,
       "points": null,
-      "alsoSeenAt": []
+      "alsoSeenAt": [
+        {
+          "sourceId": "xai-news",
+          "url": "https://spacexsi.com/news/grok-4-fast",
+          "title": "Grok 4 Fast"
+        }
+      ]
     },
     {
       "id": "c6d3e7bfa462aef2",
