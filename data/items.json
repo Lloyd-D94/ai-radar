@@ -1,6 +1,303 @@
 {
-  "generatedAt": "2026-12-02T02:48:18.338Z",
+  "generatedAt": "2026-12-03T02:30:13.597Z",
   "items": [
+    {
+      "id": "97276f5c115fb4da",
+      "title": "v2.1.335",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.335",
+      "sourceId": "claude-code",
+      "tool": "claude-code",
+      "publishedAt": "2026-12-03T00:17:36.000Z",
+      "excerpt": "• Added claude mcp add --web to add a remote MCP server as a claude.ai connector from your terminal, on paid plans • Added Tab completion for /model , /effort , /mcp , /advisor , /tui and /color arguments; in these and the /plugin and /config menus, Enter runs what you typed unless you arrow to a row • Added click to view: in fullscreen outside VS Code, in a git repository and a window 110 columns or wider, click a file path in a reply or tool row to see…",
+      "version": "2.1.335",
+      "category": "overig",
+      "score": 2,
+      "scoreReasons": [
+        "Secundaire bron (start op 3)",
+        "Patchrelease (−1)"
+      ],
+      "actionLine": null,
+      "priority": "secundair",
+      "isPatch": true,
+      "belangrijk": false,
+      "bundleKey": "claude-code:2026-12-03",
+      "points": null,
+      "alsoSeenAt": []
+    },
+    {
+      "id": "675c26ded30521bf",
+      "title": "Datasette Charts: Datasette Advent Day 2",
+      "url": "https://simonwillison.net/2026/Dec/2/datasette-charts",
+      "sourceId": "simon-willison",
+      "tool": "simon-willison",
+      "publishedAt": "2026-12-02T23:59:03.000Z",
+      "excerpt": "Datasette Charts is a brand new plugin for Datasette, which suggests charts automatically based on the shape of your data. I recorded a new video demo where I take iNaturalist sightings of brown pelicans and explore them using maps, line charts, bar charts, calendar heatmaps and box charts. •",
+      "version": null,
+      "category": "overig",
+      "score": 2,
+      "scoreReasons": [
+        "Communitybron (start op 2)",
+        "Community blijft maximaal 4, tenzij beveiliging, prijs of breaking change"
+      ],
+      "actionLine": null,
+      "priority": "community",
+      "isPatch": false,
+      "belangrijk": false,
+      "bundleKey": null,
+      "points": null,
+      "alsoSeenAt": []
+    },
+    {
+      "id": "9fcc5748ec26c1b3",
+      "title": "datasette 1.0a47",
+      "url": "https://simonwillison.net/2026/Dec/2/datasette",
+      "sourceId": "simon-willison",
+      "tool": "simon-willison",
+      "publishedAt": "2026-12-02T20:09:05.000Z",
+      "excerpt": "Several neat new features in today's Datasette alpha: • Incoming many-to-one rows are now represented on the table page in the same way as many-to-many rows in Datasette 1.046 . • You can now re-arrange the order in which columns are shown on the table in a way that mixes the relationship columns with the regular table content. Previously the relationships always came at the end. • On desktop, table columns can be dragged relative to each other, rather…",
+      "version": null,
+      "category": "nieuwe-functie",
+      "score": 3,
+      "scoreReasons": [
+        "Communitybron (start op 2)",
+        "Nieuwe functie volgens de brontekst (+1)",
+        "Community blijft maximaal 4, tenzij beveiliging, prijs of breaking change"
+      ],
+      "actionLine": "De bron: “you can now re-arrange the order in which columns are shown on the table in a way that mixes the relationship columns with the regular table content.”",
+      "priority": "community",
+      "isPatch": false,
+      "belangrijk": false,
+      "bundleKey": null,
+      "points": null,
+      "alsoSeenAt": []
+    },
+    {
+      "id": "49abbdc1c6e300e0",
+      "title": "Per-model token breakdown in the AI usage REST API",
+      "url": "https://blog.github.com/changelog/2026-12-02-per-model-token-breakdown-in-the-ai-usage-rest-api",
+      "sourceId": "copilot",
+      "tool": "copilot",
+      "publishedAt": "2026-12-02T18:22:05.000Z",
+      "excerpt": "You can now get a per-model breakdown of the tokens behind your AI credits from the GitHub REST API. The following AI credit usage endpoints return token counts: • Enterprise: GET /enterprises/{enterprise}/settings/billing/ai_credit/usage • Organization: GET /organizations/{org}/settings/billing/ai_credit/usage • User: GET /users/{username}/settings/billing/ai_credit/usage Each usage item includes six raw token counts, without pricing or discount…",
+      "version": null,
+      "category": "nieuwe-functie",
+      "score": 4,
+      "scoreReasons": [
+        "Secundaire bron (start op 3)",
+        "Nieuwe functie volgens de brontekst (+1)"
+      ],
+      "actionLine": "De bron: “you can now get a per-model breakdown of the tokens behind your AI credits from the GitHub REST API.”",
+      "priority": "secundair",
+      "isPatch": false,
+      "belangrijk": false,
+      "bundleKey": null,
+      "points": null,
+      "alsoSeenAt": []
+    },
+    {
+      "id": "34f14c66dbc883c1",
+      "title": "Set a monthly credit limit on an automation",
+      "url": "https://docs.lovable.dev/changelog#dec-2-2026",
+      "sourceId": "lovable",
+      "tool": "lovable",
+      "publishedAt": "2026-12-02T17:31:13.000Z",
+      "excerpt": "Set a monthly credit limit on an automation You can now set a monthly credit limit on an automation you created. The automation's row on the Automations page shows how many credits it has used this month. When the automation reaches its limit, Lovable skips its runs until the next month starts or you raise or remove the limit. The automation stays active and keeps its schedule. Lovable checks in before your credits run out On Pro and Business plans,…",
+      "version": null,
+      "category": "nieuwe-functie",
+      "score": 4,
+      "scoreReasons": [
+        "Secundaire bron (start op 3)",
+        "Nieuwe functie volgens de brontekst (+1)"
+      ],
+      "actionLine": "De bron: “you can now set a monthly credit limit on an automation you created.”",
+      "priority": "secundair",
+      "isPatch": false,
+      "belangrijk": false,
+      "bundleKey": null,
+      "points": null,
+      "alsoSeenAt": []
+    },
+    {
+      "id": "8914fd3ef0b5b92c",
+      "title": "Gemini 4 Live and Gemini 4 Live Translate",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate",
+      "sourceId": "hacker-news",
+      "tool": "hacker-news",
+      "publishedAt": "2026-12-02T17:13:01.000Z",
+      "excerpt": "",
+      "version": null,
+      "category": "model",
+      "score": 3,
+      "scoreReasons": [
+        "Communitybron (start op 2)",
+        "Model in de titel (+1)",
+        "Community blijft maximaal 4, tenzij beveiliging, prijs of breaking change"
+      ],
+      "actionLine": null,
+      "priority": "community",
+      "isPatch": false,
+      "belangrijk": false,
+      "bundleKey": null,
+      "points": 124,
+      "alsoSeenAt": []
+    },
+    {
+      "id": "d9bef26ad861bf04",
+      "title": "Billing usage report API limited to the past 24 months",
+      "url": "https://blog.github.com/changelog/2026-12-02-billing-usage-report-api-limited-to-the-past-24-months",
+      "sourceId": "copilot",
+      "tool": "copilot",
+      "publishedAt": "2026-12-02T16:31:54.000Z",
+      "excerpt": "Starting January 1, 2027, the Get billing usage report REST API endpoints return only data from the past 24 months. This matches the retention of the other billing usage report endpoints, such as the AI credit and premium request usage reports. This affects users and organizations on all plans, and enterprises on GitHub Enterprise Cloud, including those with data residency. If you need usage data older than 24 months, export it from these endpoints…",
+      "version": null,
+      "category": "overig",
+      "score": 3,
+      "scoreReasons": [
+        "Secundaire bron (start op 3)"
+      ],
+      "actionLine": null,
+      "priority": "secundair",
+      "isPatch": false,
+      "belangrijk": false,
+      "bundleKey": null,
+      "points": null,
+      "alsoSeenAt": []
+    },
+    {
+      "id": "33604c7d1eb2ca62",
+      "title": "Usage reports now include a user ID column",
+      "url": "https://blog.github.com/changelog/2026-12-02-usage-reports-now-include-a-user-id-column",
+      "sourceId": "copilot",
+      "tool": "copilot",
+      "publishedAt": "2026-12-02T16:07:21.000Z",
+      "excerpt": "Usage reports that include a username column now include a user_id column next to it. The column contains the ID of the account that generated the usage, including bot accounts, and it's empty for usage that isn't tied to an account. You can use it to: • Identify usage from deleted accounts, which have an empty username . • Follow a user's usage after they change their username. • Match report rows to events in your audit log. This change applies to the…",
+      "version": null,
+      "category": "overig",
+      "score": 3,
+      "scoreReasons": [
+        "Secundaire bron (start op 3)"
+      ],
+      "actionLine": null,
+      "priority": "secundair",
+      "isPatch": false,
+      "belangrijk": false,
+      "bundleKey": null,
+      "points": null,
+      "alsoSeenAt": []
+    },
+    {
+      "id": "8325e822218fbe95",
+      "title": "pull_request_target enforcement begins December 2",
+      "url": "https://blog.github.com/changelog/2026-12-02-github-actions-will-block-pull-request-target-by-default-in-affected-public-repo",
+      "sourceId": "copilot",
+      "tool": "copilot",
+      "publishedAt": "2026-12-02T13:44:10.000Z",
+      "excerpt": "Starting Wednesday, December 2, 2026, GitHub Actions will block pull_request_target workflows by default in affected public repositories unless an applicable GitHub Actions event policy explicitly allows them. This is a reminder of the change we announced on November 2 . The enforcement date hasn't changed. Workflows triggered by pull_request_target run in the base repository's context and can access its secrets. Running untrusted code from a fork in…",
+      "version": null,
+      "category": "overig",
+      "score": 3,
+      "scoreReasons": [
+        "Secundaire bron (start op 3)"
+      ],
+      "actionLine": null,
+      "priority": "secundair",
+      "isPatch": false,
+      "belangrijk": false,
+      "bundleKey": null,
+      "points": null,
+      "alsoSeenAt": []
+    },
+    {
+      "id": "2b1610d95d54a528",
+      "title": "Connect your app to Kustom",
+      "url": "https://docs.lovable.dev/changelog#dec-1-2026",
+      "sourceId": "lovable",
+      "tool": "lovable",
+      "publishedAt": "2026-12-02T10:28:14.000Z",
+      "excerpt": "You can now connect your Lovable app to Kustom , formerly Klarna Checkout. Your app can send customers to a hosted payment page, collect the amount approved at checkout, issue refunds, cancel orders, and read payouts. It fits checkout pages for existing orders, refund tools, and payout dashboards. Add it from Connectors , or ask Lovable in a project to connect it. Let your app's users connect their own Cal.com account The Cal.com connector , for…",
+      "version": null,
+      "category": "nieuwe-functie",
+      "score": 4,
+      "scoreReasons": [
+        "Secundaire bron (start op 3)",
+        "Nieuwe functie volgens de brontekst (+1)"
+      ],
+      "actionLine": "De bron: “you can now connect your Lovable app to Kustom , formerly Klarna Checkout.”",
+      "priority": "secundair",
+      "isPatch": false,
+      "belangrijk": false,
+      "bundleKey": null,
+      "points": null,
+      "alsoSeenAt": []
+    },
+    {
+      "id": "6f1a491a7b482d8e",
+      "title": "Link connectors from a project's Connectors view",
+      "url": "https://docs.lovable.dev/changelog#nov-30-2026",
+      "sourceId": "lovable",
+      "tool": "lovable",
+      "publishedAt": "2026-12-02T10:28:14.000Z",
+      "excerpt": "Link connectors from a project's Connectors view If you can edit a project, you can now link a connection to it from the project's Connectors view, without writing a prompt. Select a connector, then link one of your connections, or create a new one and Lovable links it to the project. Linking a connection this way doesn't consume credits. In the Chats sidebar, a chat that Lovable starts from another chat now appears nested under the chat it came from .…",
+      "version": null,
+      "category": "nieuwe-functie",
+      "score": 4,
+      "scoreReasons": [
+        "Secundaire bron (start op 3)",
+        "Nieuwe functie volgens de brontekst (+1)"
+      ],
+      "actionLine": "De bron: “you can now link a connection to it from the project's Connectors view, without writing a prompt.”",
+      "priority": "secundair",
+      "isPatch": false,
+      "belangrijk": false,
+      "bundleKey": null,
+      "points": null,
+      "alsoSeenAt": []
+    },
+    {
+      "id": "b366e1f4fd537255",
+      "title": "Share a remix link for your project",
+      "url": "https://docs.lovable.dev/changelog#nov-28-2026",
+      "sourceId": "lovable",
+      "tool": "lovable",
+      "publishedAt": "2026-12-02T10:28:14.000Z",
+      "excerpt": "When you enable Public remixing for a project, Lovable now shows a remix link to copy and share. People who open it go straight to making their own copy of your project, without the app preview. People who are not logged in to Lovable log in first. Public remixing is not available in Enterprise workspaces. Gemini 4 Neon, Carbon, and Hydrogen for your app's AI features Your app's AI features can now use three new Google models: • Gemini 4 Neon (…",
+      "version": null,
+      "category": "overig",
+      "score": 3,
+      "scoreReasons": [
+        "Secundaire bron (start op 3)"
+      ],
+      "actionLine": null,
+      "priority": "secundair",
+      "isPatch": false,
+      "belangrijk": false,
+      "bundleKey": null,
+      "points": null,
+      "alsoSeenAt": []
+    },
+    {
+      "id": "ba19447e30550a3f",
+      "title": "Release v0.72.0",
+      "url": "https://github.com/google-gemini/gemini-cli/releases/tag/v0.72.0",
+      "sourceId": "gemini-cli",
+      "tool": "gemini-cli",
+      "publishedAt": "2026-12-02T05:40:47.000Z",
+      "excerpt": "• Changelog for v0.70.0 by @gemini-cli-robot in #30380 • fix(core): handle nested .gitignore negations under dir/** patterns by @urielefrenvirtusa in #30370 • fix(cli): expand Windows home-relative paths using tilde and backslash by @urielefrenvirtusa in #30376 • fix(cli): resume most recently active session instead of most recently started by @urielefrenvirtusa in #30389 • fix(a2a-server): enforce bearer token authentication and request input validation…",
+      "version": "0.72.0",
+      "category": "overig",
+      "score": 4,
+      "scoreReasons": [
+        "Secundaire bron (start op 3)",
+        "Stabiele release, geen patch (+1)"
+      ],
+      "actionLine": null,
+      "priority": "secundair",
+      "isPatch": false,
+      "belangrijk": false,
+      "bundleKey": null,
+      "points": null,
+      "alsoSeenAt": []
+    },
     {
       "id": "b6b696f15133d869",
       "title": "0.173.0",
@@ -8,13 +305,80 @@
       "sourceId": "codex",
       "tool": "codex",
       "publishedAt": "2026-12-02T02:16:28.000Z",
-      "excerpt": "• Custom status lines can align items left, center, or right, or spread them across the terminal width. ( #62569 , #62637 ) • Terminal Markdown now renders multiline labels on Mermaid flowchart arrows, labeled underbraces in display equations, and \\widetilde over a single character. ( #62550 , #62554 , #62577 ) • Codex shares MCP connections by default and supports older local servers that require initialize as their first request. ( #62552 ) • Supported…",
+      "excerpt": "- Custom status lines can align items left, center, or right, or spread them across the terminal width. (#62569, #62637) - Terminal Markdown now renders multiline labels on Mermaid flowchart arrows, labeled underbraces in display equations, and `\\widetilde` over a single character. (#62550, #62554, #62577) - Codex shares MCP connections by default and supports older local servers that require `initialize` as their first request. (#62552) - Supported…",
       "version": "0.173.0",
       "category": "overig",
       "score": 4,
       "scoreReasons": [
         "Secundaire bron (start op 3)",
         "Stabiele release, geen patch (+1)"
+      ],
+      "actionLine": null,
+      "priority": "secundair",
+      "isPatch": false,
+      "belangrijk": false,
+      "bundleKey": null,
+      "points": null,
+      "alsoSeenAt": []
+    },
+    {
+      "id": "1e64b36b869d8d72",
+      "title": "OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots",
+      "url": "https://openai.com/index/expanding-our-salesforce-partnership",
+      "sourceId": "openai-news",
+      "tool": "openai",
+      "publishedAt": "2026-12-02T01:05:00.000Z",
+      "excerpt": "OpenAI and Salesforce expand their partnership to bring sales, marketing, and revenue operations workflows to ChatGPT and dots through the updated plugin.",
+      "version": null,
+      "category": "overig",
+      "score": 3,
+      "scoreReasons": [
+        "Secundaire bron (start op 3)"
+      ],
+      "actionLine": null,
+      "priority": "secundair",
+      "isPatch": false,
+      "belangrijk": false,
+      "bundleKey": null,
+      "points": null,
+      "alsoSeenAt": []
+    },
+    {
+      "id": "83a7324024361ac7",
+      "title": "Grok Build 2.0.7",
+      "url": "https://grok.com/product/build/changelog#v2.0.7",
+      "sourceId": "grok-build",
+      "tool": "grok-build",
+      "publishedAt": "2026-12-02T00:00:00.000Z",
+      "excerpt": "• Headless mode starts faster by listing MCP servers without waiting for connections • MCP sign-in URLs are easier to copy over SSH or inside tmux • grok plugin marketplace list --format json includes gitUrl, gitRef, and scope • Repeated flags are accepted: switches turn on, a single-value flag keeps the last value, and tool lists join • --stream-partial-output fails early in text and json headless runs with a clear error",
+      "version": "2.0.7",
+      "category": "overig",
+      "score": 3,
+      "scoreReasons": [
+        "Prioriteitsbron (start op 4)",
+        "Patchrelease (−1)"
+      ],
+      "actionLine": null,
+      "priority": "primair",
+      "isPatch": true,
+      "belangrijk": false,
+      "bundleKey": "grok-build:2026-12-02",
+      "points": null,
+      "alsoSeenAt": []
+    },
+    {
+      "id": "b0b0d8a03e09294c",
+      "title": "Momentic builds software tests that adapt as products change",
+      "url": "https://openai.com/business/customer-stories/momentic",
+      "sourceId": "openai-news",
+      "tool": "openai",
+      "publishedAt": "2026-12-02T00:00:00.000Z",
+      "excerpt": "Using GPT-6.2 Sol and GPT-6 Luna, Momentic’s agents test workflows, bug-bash apps, diagnose failures, and more, freeing engineers to build.",
+      "version": null,
+      "category": "overig",
+      "score": 3,
+      "scoreReasons": [
+        "Secundaire bron (start op 3)"
       ],
       "actionLine": null,
       "priority": "secundair",
@@ -322,13 +686,7 @@
       "belangrijk": false,
       "bundleKey": null,
       "points": null,
-      "alsoSeenAt": [
-        {
-          "sourceId": "copilot",
-          "url": "https://github.blog/changelog/2026-11-30-claude-opus-4-8-fast-deprecated-on-november-30-2026",
-          "title": "Claude Opus 4.8 (fast) deprecated on November 30, 2026"
-        }
-      ]
+      "alsoSeenAt": []
     },
     {
       "id": "99f1203c621dbf07",
@@ -447,7 +805,7 @@
       "isPatch": false,
       "belangrijk": false,
       "bundleKey": null,
-      "points": 1099,
+      "points": 1112,
       "alsoSeenAt": []
     },
     {
@@ -790,13 +1148,7 @@
       "belangrijk": false,
       "bundleKey": null,
       "points": null,
-      "alsoSeenAt": [
-        {
-          "sourceId": "copilot",
-          "url": "https://github.blog/changelog/2026-11-25-copilot-code-review-billing-will-default-to-the-organization",
-          "title": "Copilot code review billing will default to the organization"
-        }
-      ]
+      "alsoSeenAt": []
     },
     {
       "id": "1a47d7fab1609a43",
@@ -1143,29 +1495,6 @@
       "alsoSeenAt": []
     },
     {
-      "id": "3d5981388f51900a",
-      "title": "datasette-agent 0.7a1",
-      "url": "https://simonwillison.net/2026/Nov/24/datasette-agent",
-      "sourceId": "simon-willison",
-      "tool": "simon-willison",
-      "publishedAt": "2026-11-24T03:45:57.000Z",
-      "excerpt": "A small improvement to Datasette Agent : chat sessions could already open an iframe side panel that could then navigate to different pages. This version improves navigation by fragment hashes, for deeper integration with other Datasette plugins that update fragment hashes when the user interacts with the plugin in a way that changes state. I built this in order to fix some bugs with the much more exciting datasette-charts 0.2a0 release .",
-      "version": null,
-      "category": "overig",
-      "score": 2,
-      "scoreReasons": [
-        "Communitybron (start op 2)",
-        "Community blijft maximaal 4, tenzij beveiliging, prijs of breaking change"
-      ],
-      "actionLine": null,
-      "priority": "community",
-      "isPatch": false,
-      "belangrijk": false,
-      "bundleKey": null,
-      "points": null,
-      "alsoSeenAt": []
-    },
-    {
       "id": "45a96695d7c0e997",
       "title": "Release v0.71.0",
       "url": "https://github.com/google-gemini/gemini-cli/releases/tag/v0.71.0",
@@ -1249,30 +1578,6 @@
       ],
       "actionLine": null,
       "priority": "secundair",
-      "isPatch": false,
-      "belangrijk": false,
-      "bundleKey": null,
-      "points": null,
-      "alsoSeenAt": []
-    },
-    {
-      "id": "105d2dd6f5d647be",
-      "title": "GLM-5.4: Toward Generalized Coding with Our First Loop Transformer",
-      "url": "https://simonwillison.net/2026/Nov/23/glm-54",
-      "sourceId": "simon-willison",
-      "tool": "simon-willison",
-      "publishedAt": "2026-11-23T23:40:49.000Z",
-      "excerpt": "GLM-5.4: Toward Generalized Coding with Our First Loop Transformer GLM 5.4 is now available from Chinese AI lab Z.ai. It's their first model to use a looped transformer architecture, which they describe like this: In a standard Transformer, each layer runs once per forward pass. In a Loop Transformer, a group of weight-shared layers runs for multiple iterations, refining the hidden states from the previous pass. This gives us a deeper network without…",
-      "version": null,
-      "category": "nieuwe-functie",
-      "score": 3,
-      "scoreReasons": [
-        "Communitybron (start op 2)",
-        "Nieuwe functie volgens de brontekst (+1)",
-        "Community blijft maximaal 4, tenzij beveiliging, prijs of breaking change"
-      ],
-      "actionLine": "De bron meldt dat dit nu beschikbaar is.",
-      "priority": "community",
       "isPatch": false,
       "belangrijk": false,
       "bundleKey": null,
@@ -2827,7 +3132,7 @@
       "sourceId": "claude-code",
       "tool": "claude-code",
       "publishedAt": "2026-11-13T20:40:01.000Z",
-      "excerpt": "• Fixed a security issue in how zstd-compressed responses are decoded • Added a spinner tip in VS Code and similar integrated terminals about re-running a notebook cell, shown once Claude has read or edited a Jupyter notebook • Added a line under the error shown when your organization's policy blocks a request, saying how to continue: run /rewind and change the message, or run /clear • Added a note for Claude when a sandboxed git checkout , git stash or…",
+      "excerpt": "- Fixed a security issue in how zstd-compressed responses are decoded - Added a spinner tip in VS Code and similar integrated terminals about re-running a notebook cell, shown once Claude has read or edited a Jupyter notebook - Added a line under the error shown when your organization's policy blocks a request, saying how to continue: run `/rewind` and change the message, or run `/clear` - Added a note for Claude when a sandboxed `git checkout`, `git…",
       "version": "2.1.325",
       "category": "overig",
       "score": 2,
@@ -3643,28 +3948,6 @@
       "alsoSeenAt": []
     },
     {
-      "id": "ce169ea5d1f169f1",
-      "title": "C++ language server now auto-configures MSBuild builds",
-      "url": "https://github.blog/changelog/2026-11-10-c-language-server-now-auto-configures-msbuild-builds",
-      "sourceId": "copilot",
-      "tool": "copilot",
-      "publishedAt": "2026-11-10T17:04:10.000Z",
-      "excerpt": "The Microsoft C++ Language Server for GitHub Copilot CLI now bundles its MSBuild compile commands extractor and invokes it automatically. An agent no longer needs to discover and run a separate configuration skill before it can get precise code intelligence for your project. For more information, including the installation instructions, see the main repository page . Previously, setting up go-to-definition, find references, and other language server…",
-      "version": null,
-      "category": "overig",
-      "score": 3,
-      "scoreReasons": [
-        "Secundaire bron (start op 3)"
-      ],
-      "actionLine": null,
-      "priority": "secundair",
-      "isPatch": false,
-      "belangrijk": false,
-      "bundleKey": null,
-      "points": null,
-      "alsoSeenAt": []
-    },
-    {
       "id": "dbc58eacee5d52ba",
       "title": "v2.1.322",
       "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.322",
@@ -3787,28 +4070,6 @@
       "tool": "lovable",
       "publishedAt": "2026-11-09T13:52:36.000Z",
       "excerpt": "Jira lets apps search, create, and update issues on your Jira Cloud site and read its projects, boards, and sprints. Use it for sprint dashboards, bug and feedback intake forms, and triage views. Mailjet lets apps send transactional email from a sender or domain you validated in Mailjet, add contacts to your contact lists, and read delivery status, such as sent, opened, clicked, or bounced. Use it for order confirmations, newsletter signups, and delivery…",
-      "version": null,
-      "category": "overig",
-      "score": 3,
-      "scoreReasons": [
-        "Secundaire bron (start op 3)"
-      ],
-      "actionLine": null,
-      "priority": "secundair",
-      "isPatch": false,
-      "belangrijk": false,
-      "bundleKey": null,
-      "points": null,
-      "alsoSeenAt": []
-    },
-    {
-      "id": "02e9abf47eaf3fa0",
-      "title": "CodeRabbit scales agentic software development and ships 20x more",
-      "url": "https://openai.com/index/coderabbit-codex-daybreak",
-      "sourceId": "openai-news",
-      "tool": "openai",
-      "publishedAt": "2026-11-09T08:00:00.000Z",
-      "excerpt": "CodeRabbit uses OpenAI models to govern and trust AI-generated code and Codex to ship 20 times more software with the same engineering team.",
       "version": null,
       "category": "overig",
       "score": 3,
@@ -4043,50 +4304,6 @@
       "alsoSeenAt": []
     },
     {
-      "id": "a5fcc1255202f357",
-      "title": "Copilot impact dashboard adds chat and VS Code agent usage",
-      "url": "https://github.blog/changelog/2026-11-06-copilot-impact-dashboard-adds-chat-and-vs-code-agent-usage",
-      "sourceId": "copilot",
-      "tool": "copilot",
-      "publishedAt": "2026-11-06T22:17:28.000Z",
-      "excerpt": "The Agent adoption chart in the Copilot impact dashboard now includes Copilot Chat and the VS Code Agents window, so you can see engagement across nine Copilot experiences. The adoption cohort called &ldquo;Passive users&rdquo; is now &ldquo;Chat-first users&rdquo;, which better describes who is in it. The enterprise and organization 28-day usage metrics reports include the same two features. This builds on feature engagement in the Copilot impact…",
-      "version": null,
-      "category": "overig",
-      "score": 3,
-      "scoreReasons": [
-        "Secundaire bron (start op 3)"
-      ],
-      "actionLine": null,
-      "priority": "secundair",
-      "isPatch": false,
-      "belangrijk": false,
-      "bundleKey": null,
-      "points": null,
-      "alsoSeenAt": []
-    },
-    {
-      "id": "353c4d26111c8c91",
-      "title": "GitHub Copilot weekly releases — November 2",
-      "url": "https://github.blog/changelog/2026-11-06-github-copilot-weekly-releases-november-2",
-      "sourceId": "copilot",
-      "tool": "copilot",
-      "publishedAt": "2026-11-06T21:00:26.000Z",
-      "excerpt": "This week, Copilot comes to JetBrains Air and Xcode&rsquo;s coding assistant, with updates to help you manage pull requests, settings, and agent sessions. • Set up Agent Merge directly from a pull request to have Copilot merge it when it&rsquo;s ready. It now stays enabled while required checks or rules are pending. You can also check reviewer status, request additional reviews, and select comment text to quote it or discuss it with Copilot. • Keep…",
-      "version": null,
-      "category": "overig",
-      "score": 3,
-      "scoreReasons": [
-        "Secundaire bron (start op 3)"
-      ],
-      "actionLine": null,
-      "priority": "secundair",
-      "isPatch": false,
-      "belangrijk": false,
-      "bundleKey": null,
-      "points": null,
-      "alsoSeenAt": []
-    },
-    {
       "id": "2b1caf305a698efd",
       "title": "@GitHub in Slack and Teams is generally available and more",
       "url": "https://github.blog/changelog/2026-11-06-github-copilot-in-slack-and-teams-is-generally-available",
@@ -4146,28 +4363,6 @@
       "scoreReasons": [
         "Secundaire bron (start op 3)",
         "Stabiele release, geen patch (+1)"
-      ],
-      "actionLine": null,
-      "priority": "secundair",
-      "isPatch": false,
-      "belangrijk": false,
-      "bundleKey": null,
-      "points": null,
-      "alsoSeenAt": []
-    },
-    {
-      "id": "5f721228af3682c2",
-      "title": "Measuring how AI agents handle everyday wet-lab science",
-      "url": "https://openai.com/index/measuring-how-ai-agents-handle-wet-lab-science",
-      "sourceId": "openai-news",
-      "tool": "openai",
-      "publishedAt": "2026-11-06T00:00:00.000Z",
-      "excerpt": "OpenAI introduces BioBasicsBench, a 100-task benchmark measuring how well AI agents interpret raw experimental data and handle everyday wet-lab science.",
-      "version": null,
-      "category": "overig",
-      "score": 3,
-      "scoreReasons": [
-        "Secundaire bron (start op 3)"
       ],
       "actionLine": null,
       "priority": "secundair",
@@ -4607,30 +4802,6 @@
       "belangrijk": false,
       "bundleKey": null,
       "points": null,
-      "alsoSeenAt": []
-    },
-    {
-      "id": "31229f01153710fb",
-      "title": "OpenAI seems to be silently re-enabling model training on Codex chats",
-      "url": "https://news.ycombinator.com/item?id=50352757",
-      "sourceId": "hacker-news",
-      "tool": "hacker-news",
-      "publishedAt": "2026-11-03T14:53:41.000Z",
-      "excerpt": "",
-      "version": null,
-      "category": "overig",
-      "score": 3,
-      "scoreReasons": [
-        "Communitybron (start op 2)",
-        "Hoge community-score, 200+ punten (+1)",
-        "Community blijft maximaal 4, tenzij beveiliging, prijs of breaking change"
-      ],
-      "actionLine": null,
-      "priority": "community",
-      "isPatch": false,
-      "belangrijk": false,
-      "bundleKey": null,
-      "points": 536,
       "alsoSeenAt": []
     },
     {
@@ -5116,28 +5287,6 @@
       "alsoSeenAt": []
     },
     {
-      "id": "4ff27276e9033e6c",
-      "title": "Manage IdP group mappings in one place",
-      "url": "https://docs.lovable.dev/changelog#oct-26-2026",
-      "sourceId": "lovable",
-      "tool": "lovable",
-      "publishedAt": "2026-10-27T15:08:24.000Z",
-      "excerpt": "Workspace admins and owners on Business and Enterprise plans now map IdP groups to workspace roles in the Provisioning groups section of the workspace's Identity settings. On Enterprise plans, SCIM provisioning uses the same mappings. Workspace owners can also map a group to the Owner role. Each connector's page now has a Connect button that creates the first connection type the connector supports. More options lists the other types. The connector's…",
-      "version": null,
-      "category": "overig",
-      "score": 3,
-      "scoreReasons": [
-        "Secundaire bron (start op 3)"
-      ],
-      "actionLine": null,
-      "priority": "secundair",
-      "isPatch": false,
-      "belangrijk": false,
-      "bundleKey": null,
-      "points": null,
-      "alsoSeenAt": []
-    },
-    {
       "id": "2cf69418651c9e4a",
       "title": "Your next sales teammate should be a Grok Bot",
       "url": "https://x.ai/news/grok-bot-sales",
@@ -5360,35 +5509,6 @@
       "bundleKey": "claude-code:2026-10-23",
       "points": null,
       "alsoSeenAt": []
-    },
-    {
-      "id": "c34d0a1fd0e988af",
-      "title": "Grok Build 1.0.70",
-      "url": "https://x.ai/changelog/build#v1.0.70-2026-10-23",
-      "sourceId": "grok-build",
-      "tool": "grok-build",
-      "publishedAt": "2026-10-23T00:00:00.000Z",
-      "excerpt": "• Answered questions now have a blank line between them, except in compact mode ( /compact-mode ) • /plugins now counts only the plugin skills that load, and says how many were skipped because they link outside the plugin folder",
-      "version": "1.0.70",
-      "category": "overig",
-      "score": 3,
-      "scoreReasons": [
-        "Prioriteitsbron (start op 4)",
-        "Patchrelease (−1)"
-      ],
-      "actionLine": null,
-      "priority": "primair",
-      "isPatch": true,
-      "belangrijk": false,
-      "bundleKey": "grok-build:2026-10-23",
-      "points": null,
-      "alsoSeenAt": [
-        {
-          "sourceId": "grok-build",
-          "url": "https://grok.com/product/build/changelog#v1.0.70",
-          "title": "Grok Build 1.0.70"
-        }
-      ]
     },
     {
       "id": "0307ec1244417a61",
@@ -5798,29 +5918,6 @@
       "isPatch": false,
       "belangrijk": false,
       "bundleKey": null,
-      "points": null,
-      "alsoSeenAt": []
-    },
-    {
-      "id": "dca7cce8dcd1782c",
-      "title": "v2.1.301",
-      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.301",
-      "sourceId": "claude-code",
-      "tool": "claude-code",
-      "publishedAt": "2026-10-15T19:22:06.000Z",
-      "excerpt": "- Added `CLAUDE_CODE_RETRY_WATCHDOG_MAX_USAGE_LIMIT_WAIT_MS` so unattended retry mode (`CLAUDE_CODE_RETRY_WATCHDOG`) ends a request at a usage limit that resets too far away instead of waiting - Added OpenTelemetry tracing guidance to the `claude-api` skill, including setting up trace destinations with the `ant` CLI - Added the `%` motion to vim mode: jump to the matching bracket, alone or with d/c/y - Added `rows` to a mod's `Input`: a text field of…",
-      "version": "2.1.301",
-      "category": "overig",
-      "score": 2,
-      "scoreReasons": [
-        "Secundaire bron (start op 3)",
-        "Patchrelease (−1)"
-      ],
-      "actionLine": null,
-      "priority": "secundair",
-      "isPatch": true,
-      "belangrijk": false,
-      "bundleKey": "claude-code:2026-10-15",
       "points": null,
       "alsoSeenAt": []
     },
@@ -7564,13 +7661,7 @@
       "belangrijk": false,
       "bundleKey": null,
       "points": null,
-      "alsoSeenAt": [
-        {
-          "sourceId": "xai-news",
-          "url": "https://spacexsi.com/news/grok-amazon-bedrock",
-          "title": "Grok on Amazon Bedrock"
-        }
-      ]
+      "alsoSeenAt": []
     },
     {
       "id": "ac3775dd2129414c",
@@ -8365,13 +8456,7 @@
       "belangrijk": false,
       "bundleKey": null,
       "points": null,
-      "alsoSeenAt": [
-        {
-          "sourceId": "xai-news",
-          "url": "https://spacexsi.com/news/anthropic-compute-partnership",
-          "title": "New Compute Partnership with Anthropic"
-        }
-      ]
+      "alsoSeenAt": []
     },
     {
       "id": "483a54f98a258f64",
@@ -8462,13 +8547,7 @@
       "belangrijk": false,
       "bundleKey": null,
       "points": null,
-      "alsoSeenAt": [
-        {
-          "sourceId": "xai-news",
-          "url": "https://spacexsi.com/news/grok-voice-think-fast-1",
-          "title": "Grok Voice 1.0"
-        }
-      ]
+      "alsoSeenAt": []
     },
     {
       "id": "d6bba1636e560159",
@@ -8535,13 +8614,7 @@
       "belangrijk": false,
       "bundleKey": null,
       "points": null,
-      "alsoSeenAt": [
-        {
-          "sourceId": "xai-news",
-          "url": "https://spacexsi.com/news/xai-joins-spacex",
-          "title": "xAI joins SpaceX"
-        }
-      ]
+      "alsoSeenAt": []
     },
     {
       "id": "f7239ef1fc007337",
@@ -8609,13 +8682,7 @@
       "belangrijk": false,
       "bundleKey": null,
       "points": null,
-      "alsoSeenAt": [
-        {
-          "sourceId": "xai-news",
-          "url": "https://spacexsi.com/news/grok-4-1-fast",
-          "title": "Grok 4.1 Fast and Agent Tools API"
-        }
-      ]
+      "alsoSeenAt": []
     },
     {
       "id": "3ba15a3903f44c86",
@@ -8638,13 +8705,7 @@
       "belangrijk": false,
       "bundleKey": null,
       "points": null,
-      "alsoSeenAt": [
-        {
-          "sourceId": "xai-news",
-          "url": "https://spacexsi.com/news/grok-4-1",
-          "title": "Grok 4.1"
-        }
-      ]
+      "alsoSeenAt": []
     },
     {
       "id": "0c4dec44a25e0aad",
@@ -8667,13 +8728,7 @@
       "belangrijk": false,
       "bundleKey": null,
       "points": null,
-      "alsoSeenAt": [
-        {
-          "sourceId": "xai-news",
-          "url": "https://spacexsi.com/news/grok-4-fast",
-          "title": "Grok 4 Fast"
-        }
-      ]
+      "alsoSeenAt": []
     },
     {
       "id": "c6d3e7bfa462aef2",
