@@ -1,6 +1,30 @@
 {
-  "generatedAt": "2026-12-04T04:27:00.253Z",
+  "generatedAt": "2026-12-04T14:57:50.646Z",
   "items": [
+    {
+      "id": "db63e77c8ea363f4",
+      "title": "CodeQL 2.27.5/6 improves precision and updates bundled JDK",
+      "url": "https://blog.github.com/changelog/2026-12-04-codeql-2-27-5-6-improves-precision-and-updates-bundled-jdk",
+      "sourceId": "copilot",
+      "tool": "copilot",
+      "publishedAt": "2026-12-04T09:57:29.000Z",
+      "excerpt": "CodeQL is the static analysis engine behind GitHub code scanning , which finds and remediates security issues in your code. We've recently released CodeQL 2.27.5 and 2.27.6. CodeQL 2.27.5 brings detection for unsafe deserialization in Rust and tracks input to Model Context Protocol (MCP) servers in JavaScript, TypeScript, and Python. CodeQL 2.27.6 updates the bundled JDK to Temurin jdk-25.0.5.1+2 to mitigate Java4Shell ( CVE-2026-114938 ). The Java…",
+      "version": "2.27.5",
+      "category": "beveiliging",
+      "score": 5,
+      "scoreReasons": [
+        "Secundaire bron (start op 3)",
+        "Beveiliging, prijs of breaking change (+2, minimaal 5)",
+        "Stabiele release, geen patch (+1)"
+      ],
+      "actionLine": "De bron meldt een beveiligingswijziging voor GitHub Copilot.",
+      "priority": "secundair",
+      "isPatch": false,
+      "belangrijk": true,
+      "bundleKey": null,
+      "points": null,
+      "alsoSeenAt": []
+    },
     {
       "id": "50a7e58e42437096",
       "title": "0.174.0",
@@ -229,13 +253,7 @@
       "belangrijk": false,
       "bundleKey": "grok-build:2026-12-03",
       "points": null,
-      "alsoSeenAt": [
-        {
-          "sourceId": "grok-build",
-          "url": "https://grok.com/product/build/changelog#v1.0.94",
-          "title": "Grok Build 1.0.94"
-        }
-      ]
+      "alsoSeenAt": []
     },
     {
       "id": "fd35e68fa451ce90",
@@ -258,13 +276,7 @@
       "belangrijk": false,
       "bundleKey": "grok-build:2026-12-03",
       "points": null,
-      "alsoSeenAt": [
-        {
-          "sourceId": "grok-build",
-          "url": "https://grok.com/product/build/changelog#v1.0.93",
-          "title": "Grok Build 1.0.93"
-        }
-      ]
+      "alsoSeenAt": []
     },
     {
       "id": "675c26ded30521bf",
@@ -1041,7 +1053,7 @@
       "isPatch": false,
       "belangrijk": false,
       "bundleKey": null,
-      "points": 1118,
+      "points": 1121,
       "alsoSeenAt": []
     },
     {
@@ -1087,13 +1099,7 @@
       "belangrijk": false,
       "bundleKey": "grok-build:2026-11-30",
       "points": null,
-      "alsoSeenAt": [
-        {
-          "sourceId": "releasebot-xai",
-          "url": "https://releasebot.io/updates/xai#grok-build-1-0-95",
-          "title": "Grok Build 1.0.95"
-        }
-      ]
+      "alsoSeenAt": []
     },
     {
       "id": "71c6e9c78c7cbb79",
@@ -1116,13 +1122,7 @@
       "belangrijk": false,
       "bundleKey": "grok-build:2026-11-30",
       "points": null,
-      "alsoSeenAt": [
-        {
-          "sourceId": "releasebot-xai",
-          "url": "https://releasebot.io/updates/xai#grok-build-2-0-5",
-          "title": "Grok Build 2.0.5"
-        }
-      ]
+      "alsoSeenAt": []
     },
     {
       "id": "cd945d8a59b3cf18",
@@ -1145,13 +1145,7 @@
       "belangrijk": false,
       "bundleKey": "grok-build:2026-11-30",
       "points": null,
-      "alsoSeenAt": [
-        {
-          "sourceId": "releasebot-xai",
-          "url": "https://releasebot.io/updates/xai#grok-build-1-0-96",
-          "title": "Grok Build 1.0.96"
-        }
-      ]
+      "alsoSeenAt": []
     },
     {
       "id": "e079ec726cf17149",
@@ -1403,13 +1397,7 @@
       "belangrijk": false,
       "bundleKey": "grok-build:2026-11-26",
       "points": null,
-      "alsoSeenAt": [
-        {
-          "sourceId": "grok-build",
-          "url": "https://x.ai/changelog/build#v1.0.90-2026-11-18",
-          "title": "Grok Build 1.0.90"
-        }
-      ]
+      "alsoSeenAt": []
     },
     {
       "id": "3bbb672e7b646baf",
@@ -1570,13 +1558,7 @@
       "belangrijk": false,
       "bundleKey": "grok-build:2026-11-25",
       "points": null,
-      "alsoSeenAt": [
-        {
-          "sourceId": "grok-build",
-          "url": "https://x.ai/changelog/build#v1.0.91-2026-11-19",
-          "title": "Grok Build 1.0.91"
-        }
-      ]
+      "alsoSeenAt": []
     },
     {
       "id": "8e6e6b07208cb309",
@@ -1599,13 +1581,7 @@
       "belangrijk": false,
       "bundleKey": "grok-build:2026-11-25",
       "points": null,
-      "alsoSeenAt": [
-        {
-          "sourceId": "grok-build",
-          "url": "https://x.ai/changelog/build#v1.0.92-2026-11-19",
-          "title": "Grok Build 1.0.92"
-        }
-      ]
+      "alsoSeenAt": []
     },
     {
       "id": "5e8eba5b15ac6044",
@@ -1943,13 +1919,7 @@
       "belangrijk": false,
       "bundleKey": "grok-build:2026-11-22",
       "points": null,
-      "alsoSeenAt": [
-        {
-          "sourceId": "grok-build",
-          "url": "https://x.ai/changelog/build#v1.0.88-2026-11-16",
-          "title": "Grok Build 1.0.88"
-        }
-      ]
+      "alsoSeenAt": []
     },
     {
       "id": "2ff577efb5c630ab",
@@ -1972,13 +1942,7 @@
       "belangrijk": false,
       "bundleKey": "grok-build:2026-11-21",
       "points": null,
-      "alsoSeenAt": [
-        {
-          "sourceId": "grok-build",
-          "url": "https://x.ai/changelog/build#v1.0.89-2026-11-17",
-          "title": "Grok Build 1.0.89"
-        }
-      ]
+      "alsoSeenAt": []
     },
     {
       "id": "fdc4cffb6fa79465",
@@ -2524,13 +2488,7 @@
       "belangrijk": false,
       "bundleKey": "grok-build:2026-11-18",
       "points": null,
-      "alsoSeenAt": [
-        {
-          "sourceId": "grok-build",
-          "url": "https://x.ai/changelog/build#v1.0.86-2026-11-14",
-          "title": "Grok Build 1.0.86"
-        }
-      ]
+      "alsoSeenAt": []
     },
     {
       "id": "a0bc540afecc5b6f",
@@ -2553,13 +2511,7 @@
       "belangrijk": false,
       "bundleKey": "grok-build:2026-11-18",
       "points": null,
-      "alsoSeenAt": [
-        {
-          "sourceId": "grok-build",
-          "url": "https://x.ai/changelog/build#v1.0.87-2026-11-14",
-          "title": "Grok Build 1.0.87"
-        }
-      ]
+      "alsoSeenAt": []
     },
     {
       "id": "8f7a055a1b360233",
@@ -8793,7 +8745,13 @@
       "belangrijk": false,
       "bundleKey": null,
       "points": null,
-      "alsoSeenAt": []
+      "alsoSeenAt": [
+        {
+          "sourceId": "xai-news",
+          "url": "https://spacexsi.com/news/grok-4",
+          "title": "Grok 4"
+        }
+      ]
     },
     {
       "id": "9e8c6430d83420da",
@@ -8816,7 +8774,13 @@
       "belangrijk": false,
       "bundleKey": null,
       "points": null,
-      "alsoSeenAt": []
+      "alsoSeenAt": [
+        {
+          "sourceId": "xai-news",
+          "url": "https://spacexsi.com/news/grok-3",
+          "title": "Grok 3 Beta — The Age of Reasoning Agents"
+        }
+      ]
     },
     {
       "id": "1572648d0de93018",
@@ -8839,7 +8803,13 @@
       "belangrijk": false,
       "bundleKey": null,
       "points": null,
-      "alsoSeenAt": []
+      "alsoSeenAt": [
+        {
+          "sourceId": "xai-news",
+          "url": "https://spacexsi.com/news/grok-2",
+          "title": "Grok-2 Beta Release"
+        }
+      ]
     },
     {
       "id": "70816c1ecd157fc9",
@@ -8862,7 +8832,13 @@
       "belangrijk": false,
       "bundleKey": null,
       "points": null,
-      "alsoSeenAt": []
+      "alsoSeenAt": [
+        {
+          "sourceId": "xai-news",
+          "url": "https://spacexsi.com/news/grok-1.5",
+          "title": "Announcing Grok-1.5"
+        }
+      ]
     },
     {
       "id": "1172c5dd004f8651",
@@ -8885,7 +8861,13 @@
       "belangrijk": false,
       "bundleKey": null,
       "points": null,
-      "alsoSeenAt": []
+      "alsoSeenAt": [
+        {
+          "sourceId": "xai-news",
+          "url": "https://spacexsi.com/news/grok-os",
+          "title": "Open Release of Grok-1"
+        }
+      ]
     }
   ]
 }

@@ -3,12 +3,161 @@
   "sitemaps": {
     "xai-news": {
       "etag": null,
-      "urls": []
+      "urls": [
+        {
+          "loc": "https://spacexsi.com/news/grok-4-7",
+          "lastmod": "2026-09-21T00:00:00.000Z"
+        },
+        {
+          "loc": "https://spacexsi.com/news/partnernetworkannouncement",
+          "lastmod": "2026-10-22T00:00:00.000Z"
+        },
+        {
+          "loc": "https://spacexsi.com/news/biosafety-at-the-frontier",
+          "lastmod": "2026-09-01T00:00:00.000Z"
+        },
+        {
+          "loc": "https://spacexsi.com/news/grok-4-6-microsoft-foundry",
+          "lastmod": "2026-08-26T00:00:00.000Z"
+        },
+        {
+          "loc": "https://spacexsi.com/news/grok-4-6-vertex-ai",
+          "lastmod": "2026-08-21T00:00:00.000Z"
+        },
+        {
+          "loc": "https://spacexsi.com/news/grok-4-6-amazon-bedrock",
+          "lastmod": "2026-08-19T00:00:00.000Z"
+        },
+        {
+          "loc": "https://spacexsi.com/news/grok-4-6-github-copilot",
+          "lastmod": "2026-08-14T00:00:00.000Z"
+        },
+        {
+          "loc": "https://spacexsi.com/news/grok-4-6",
+          "lastmod": "2026-08-12T00:00:00.000Z"
+        },
+        {
+          "loc": "https://spacexsi.com/news/grok-voice-think-fast-2",
+          "lastmod": "2026-07-29T00:00:00.000Z"
+        },
+        {
+          "loc": "https://spacexsi.com/news/grok-github-copilot",
+          "lastmod": "2026-07-28T00:00:00.000Z"
+        },
+        {
+          "loc": "https://spacexsi.com/news/grok-4-5",
+          "lastmod": "2026-07-16T00:00:00.000Z"
+        },
+        {
+          "loc": "https://spacexsi.com/news/grok-databricks",
+          "lastmod": "2026-06-18T00:00:00.000Z"
+        },
+        {
+          "loc": "https://spacexsi.com/news/grok-amazon-bedrock",
+          "lastmod": "2026-06-17T00:00:00.000Z"
+        },
+        {
+          "loc": "https://spacexsi.com/news/anthropic-compute-partnership",
+          "lastmod": "2026-05-06T00:00:00.000Z"
+        },
+        {
+          "loc": "https://spacexsi.com/news/grok-voice-think-fast-1",
+          "lastmod": "2026-04-23T00:00:00.000Z"
+        },
+        {
+          "loc": "https://spacexsi.com/news/xai-joins-spacex",
+          "lastmod": "2026-02-02T00:00:00.000Z"
+        },
+        {
+          "loc": "https://spacexsi.com/news/series-e",
+          "lastmod": "2026-01-06T00:00:00.000Z"
+        },
+        {
+          "loc": "https://spacexsi.com/news/us-gov-dept-of-war",
+          "lastmod": "2025-12-22T00:00:00.000Z"
+        },
+        {
+          "loc": "https://spacexsi.com/news/el-salvador-partnership",
+          "lastmod": "2025-12-11T00:00:00.000Z"
+        },
+        {
+          "loc": "https://spacexsi.com/news/grok-4-1-fast",
+          "lastmod": "2025-11-19T00:00:00.000Z"
+        },
+        {
+          "loc": "https://spacexsi.com/news/grok-goes-global",
+          "lastmod": "2025-11-19T00:00:00.000Z"
+        },
+        {
+          "loc": "https://spacexsi.com/news/grok-4-1",
+          "lastmod": "2025-11-17T00:00:00.000Z"
+        },
+        {
+          "loc": "https://spacexsi.com/news/onegov",
+          "lastmod": "2025-09-25T00:00:00.000Z"
+        },
+        {
+          "loc": "https://spacexsi.com/news/grok-4-fast",
+          "lastmod": "2025-09-19T00:00:00.000Z"
+        },
+        {
+          "loc": "https://spacexsi.com/news/grok-code-fast-1",
+          "lastmod": "2025-08-28T00:00:00.000Z"
+        },
+        {
+          "loc": "https://spacexsi.com/news/government",
+          "lastmod": "2025-07-14T00:00:00.000Z"
+        },
+        {
+          "loc": "https://spacexsi.com/news/grok-4",
+          "lastmod": "2025-07-09T00:00:00.000Z"
+        },
+        {
+          "loc": "https://spacexsi.com/news/grok-3",
+          "lastmod": "2025-02-19T00:00:00.000Z"
+        },
+        {
+          "loc": "https://spacexsi.com/news/series-c",
+          "lastmod": "2024-12-23T00:00:00.000Z"
+        },
+        {
+          "loc": "https://spacexsi.com/news/api",
+          "lastmod": "2024-11-04T00:00:00.000Z"
+        },
+        {
+          "loc": "https://spacexsi.com/news/grok-2",
+          "lastmod": "2024-08-13T00:00:00.000Z"
+        },
+        {
+          "loc": "https://spacexsi.com/news/series-b",
+          "lastmod": "2024-05-26T00:00:00.000Z"
+        },
+        {
+          "loc": "https://spacexsi.com/news/grok-1.5v",
+          "lastmod": "2024-04-12T00:00:00.000Z"
+        },
+        {
+          "loc": "https://spacexsi.com/news/grok-1.5",
+          "lastmod": "2024-03-28T00:00:00.000Z"
+        },
+        {
+          "loc": "https://spacexsi.com/news/grok-os",
+          "lastmod": "2024-03-17T00:00:00.000Z"
+        },
+        {
+          "loc": "https://spacexsi.com/news/prompt-ide",
+          "lastmod": "2023-11-06T00:00:00.000Z"
+        },
+        {
+          "loc": "https://spacexsi.com/news/grok",
+          "lastmod": "2023-11-03T00:00:00.000Z"
+        }
+      ]
     }
   },
   "pages": {
     "https://docs.x.ai/docs/release-notes": {
-      "hash": "ab5696d7eec03d228121d31967c9072ea640d1612e25ed771d4f720e1b70a456",
+      "hash": "2e5a1692a28cf94a73c574fe8dc7da5a7cf9a8b2739f8609edc6264068b41188",
       "etag": null
     }
   },
@@ -480,6 +629,54 @@
     "https://spacexsi.com/news/grok-4-fast": {
       "lastmod": "2025-09-19T00:00:00.000Z",
       "fetchedAt": "2026-12-02T02:48:21.135Z"
+    },
+    "https://spacexsi.com/news/grok-code-fast-1": {
+      "lastmod": "2025-08-28T00:00:00.000Z",
+      "fetchedAt": "2026-12-04T14:57:51.707Z"
+    },
+    "https://spacexsi.com/news/government": {
+      "lastmod": "2025-07-14T00:00:00.000Z",
+      "fetchedAt": "2026-12-04T14:57:51.788Z"
+    },
+    "https://spacexsi.com/news/grok-4": {
+      "lastmod": "2025-07-09T00:00:00.000Z",
+      "fetchedAt": "2026-12-04T14:57:51.885Z"
+    },
+    "https://spacexsi.com/news/grok-3": {
+      "lastmod": "2025-02-19T00:00:00.000Z",
+      "fetchedAt": "2026-12-04T14:57:52.003Z"
+    },
+    "https://spacexsi.com/news/series-c": {
+      "lastmod": "2024-12-23T00:00:00.000Z",
+      "fetchedAt": "2026-12-04T14:57:52.103Z"
+    },
+    "https://spacexsi.com/news/api": {
+      "lastmod": "2024-11-04T00:00:00.000Z",
+      "fetchedAt": "2026-12-04T14:57:52.184Z"
+    },
+    "https://spacexsi.com/news/grok-2": {
+      "lastmod": "2024-08-13T00:00:00.000Z",
+      "fetchedAt": "2026-12-04T14:57:52.284Z"
+    },
+    "https://spacexsi.com/news/series-b": {
+      "lastmod": "2024-05-26T00:00:00.000Z",
+      "fetchedAt": "2026-12-04T14:57:52.371Z"
+    },
+    "https://spacexsi.com/news/grok-1.5v": {
+      "lastmod": "2024-04-12T00:00:00.000Z",
+      "fetchedAt": "2026-12-04T14:57:52.445Z"
+    },
+    "https://spacexsi.com/news/grok-1.5": {
+      "lastmod": "2024-03-28T00:00:00.000Z",
+      "fetchedAt": "2026-12-04T14:57:52.527Z"
+    },
+    "https://spacexsi.com/news/grok-os": {
+      "lastmod": "2024-03-17T00:00:00.000Z",
+      "fetchedAt": "2026-12-04T14:57:52.602Z"
+    },
+    "https://spacexsi.com/news/prompt-ide": {
+      "lastmod": "2023-11-06T00:00:00.000Z",
+      "fetchedAt": "2026-12-04T14:57:52.673Z"
     }
   }
 }
