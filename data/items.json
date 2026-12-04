@@ -1,6 +1,190 @@
 {
-  "generatedAt": "2026-12-03T02:30:13.597Z",
+  "generatedAt": "2026-12-04T04:27:00.253Z",
   "items": [
+    {
+      "id": "50a7e58e42437096",
+      "title": "0.174.0",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.174.0",
+      "sourceId": "codex",
+      "tool": "codex",
+      "publishedAt": "2026-12-04T02:05:06.000Z",
+      "excerpt": "• Start a Cloud chat with codex --cloud , or reopen one with codex resume --cloud . Use --env to choose an environment for a new chat. The terminal also remembers the environment you select for each project. ( #65063 , #65033 ) • Browse local and connected Cloud tasks together in the Agent Command Center. With features.tui_workspace enabled, you can dock and resize the task list beside a full-screen conversation on wide terminals. ( #64930 , #62986 ,…",
+      "version": "0.174.0",
+      "category": "overig",
+      "score": 4,
+      "scoreReasons": [
+        "Secundaire bron (start op 3)",
+        "Stabiele release, geen patch (+1)"
+      ],
+      "actionLine": null,
+      "priority": "secundair",
+      "isPatch": false,
+      "belangrijk": false,
+      "bundleKey": null,
+      "points": null,
+      "alsoSeenAt": []
+    },
+    {
+      "id": "e3cd574894733487",
+      "title": "GitHub Copilot server-to-server authentication is now generally available",
+      "url": "https://blog.github.com/changelog/2026-12-03-github-copilot-server-to-server-authentication-is-now-generally-available",
+      "sourceId": "copilot",
+      "tool": "copilot",
+      "publishedAt": "2026-12-04T01:29:34.000Z",
+      "excerpt": "Server-to-server authentication for GitHub Copilot is now generally available. Introduced in public preview in October , this capability lets services and agents built with the Copilot SDK use short-lived GitHub App installation tokens to make requests on behalf of an organization without relying on a signed-in user’s credentials. Usage is attributed and billed to the organization where the app is installed. Your organization’s model policies, budgets,…",
+      "version": null,
+      "category": "nieuwe-functie",
+      "score": 4,
+      "scoreReasons": [
+        "Secundaire bron (start op 3)",
+        "Nieuwe functie volgens de brontekst (+1)"
+      ],
+      "actionLine": null,
+      "priority": "secundair",
+      "isPatch": false,
+      "belangrijk": false,
+      "bundleKey": null,
+      "points": null,
+      "alsoSeenAt": []
+    },
+    {
+      "id": "e6d5218c07b62cba",
+      "title": "Pull request Overview updates for comments and reviews",
+      "url": "https://blog.github.com/changelog/2026-12-03-pull-request-overview-page-improvements-nov-16-30-public-preview",
+      "sourceId": "copilot",
+      "tool": "copilot",
+      "publishedAt": "2026-12-04T00:30:02.000Z",
+      "excerpt": "You can now update branches, manage the merge queue, and scan comments and reviews more easily on the pull request Overview page . 🔀 Update your branch and manage the merge queue • Update an out-of-date branch from the pull request header. • Click the Queued badge at the top left, then select Remove from queue . • Preview comment replies and mentions by hovering over the comments section in the pull request readiness summary.",
+      "version": null,
+      "category": "nieuwe-functie",
+      "score": 4,
+      "scoreReasons": [
+        "Secundaire bron (start op 3)",
+        "Nieuwe functie volgens de brontekst (+1)"
+      ],
+      "actionLine": "De bron: “you can now update branches, manage the merge queue, and scan comments and reviews more easily on the pull request Overview page.”",
+      "priority": "secundair",
+      "isPatch": false,
+      "belangrijk": false,
+      "bundleKey": null,
+      "points": null,
+      "alsoSeenAt": []
+    },
+    {
+      "id": "46277a20dae0ff0a",
+      "title": "Creating tables and data entry in Datasette (Datasette Advent Day 3)",
+      "url": "https://simonwillison.net/2026/Dec/3/creating-tables-and-data-entry",
+      "sourceId": "simon-willison",
+      "tool": "simon-willison",
+      "publishedAt": "2026-12-03T23:59:21.000Z",
+      "excerpt": "Creating tables and data entry in Datasette (Datasette Advent Day 3) Today's video covers creating tables in Datasette, inserting and updating data, altering tables, and setting up foreign key and many-to-many relationships. It also features the new ability to set the \"label column\" for a table ( added in Datasette 1.0a47 ), so that when that table is included in a relationship Datasette knows which columns to use to summarize it. • In this video I used…",
+      "version": null,
+      "category": "overig",
+      "score": 2,
+      "scoreReasons": [
+        "Communitybron (start op 2)",
+        "Community blijft maximaal 4, tenzij beveiliging, prijs of breaking change"
+      ],
+      "actionLine": null,
+      "priority": "community",
+      "isPatch": false,
+      "belangrijk": false,
+      "bundleKey": null,
+      "points": null,
+      "alsoSeenAt": []
+    },
+    {
+      "id": "7e809406becf35b2",
+      "title": "Copilot code review: Dependency vulnerability and license compliance scans",
+      "url": "https://blog.github.com/changelog/2026-12-03-copilot-code-review-dependency-scans",
+      "sourceId": "copilot",
+      "tool": "copilot",
+      "publishedAt": "2026-12-03T23:47:58.000Z",
+      "excerpt": "Copilot code review can now flag a risky dependency in the pull request that adds it, so you can fix it before you merge. Both scans are in public preview and subject to change. They're available to Copilot Pro, Pro+, Max, Business, and Enterprise plans, and add to the AI credits a review uses. When a pull request adds or updates a package, Copilot checks it against advisories GitHub has reviewed in the GitHub Advisory Database. Each comment names the…",
+      "version": null,
+      "category": "beveiliging",
+      "score": 5,
+      "scoreReasons": [
+        "Secundaire bron (start op 3)",
+        "Beveiliging, prijs of breaking change (+2, minimaal 5)"
+      ],
+      "actionLine": "De bron meldt een beveiligingswijziging voor GitHub Copilot.",
+      "priority": "secundair",
+      "isPatch": false,
+      "belangrijk": true,
+      "bundleKey": null,
+      "points": null,
+      "alsoSeenAt": []
+    },
+    {
+      "id": "56d181441129aabe",
+      "title": "v2.1.336",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.336",
+      "sourceId": "claude-code",
+      "tool": "claude-code",
+      "publishedAt": "2026-12-03T20:16:11.000Z",
+      "excerpt": "• Added hooks and a status line to the settings that Claude Code applies from an organization managed in Anthropic's Enterprise Admin Console, including hooks already saved in the console • Added support for a base URL on Amazon Bedrock, Mantle, Google Cloud's Agent Platform and Microsoft Foundry connections in organizations managed in Anthropic's Enterprise Admin Console • Added identity provider sign-in for an Amazon Bedrock proxy in Enterprise Admin…",
+      "version": "2.1.336",
+      "category": "overig",
+      "score": 2,
+      "scoreReasons": [
+        "Secundaire bron (start op 3)",
+        "Patchrelease (−1)"
+      ],
+      "actionLine": null,
+      "priority": "secundair",
+      "isPatch": true,
+      "belangrijk": false,
+      "bundleKey": "claude-code:2026-12-03",
+      "points": null,
+      "alsoSeenAt": []
+    },
+    {
+      "id": "b3750d9742861c19",
+      "title": "Connect Azure DevOps, Trello, Cypress, and more to Copilot",
+      "url": "https://blog.github.com/changelog/2026-12-03-connect-azure-devops-trello-cypress-and-more-to-copilot",
+      "sourceId": "copilot",
+      "tool": "copilot",
+      "publishedAt": "2026-12-03T20:05:47.000Z",
+      "excerpt": "You can now connect 17 more services to GitHub Copilot using connectors, which are GitHub-verified MCP servers. The new connectors are available in public preview and join more than 30 services you can already connect, like Slack, Figma, and Sentry. To see the full list, open Customize in the Copilot app or browse the Copilot customization page . • Algolia : Search and analyze your indices. • Attio : Work with CRM records, tasks, and notes. • Azure…",
+      "version": null,
+      "category": "nieuwe-functie",
+      "score": 4,
+      "scoreReasons": [
+        "Secundaire bron (start op 3)",
+        "Nieuwe functie volgens de brontekst (+1)"
+      ],
+      "actionLine": "De bron: “you can now connect 17 more services to GitHub Copilot using connectors, which are GitHub-verified MCP servers.”",
+      "priority": "secundair",
+      "isPatch": false,
+      "belangrijk": false,
+      "bundleKey": null,
+      "points": null,
+      "alsoSeenAt": []
+    },
+    {
+      "id": "656acef1de1c10b2",
+      "title": "datasette-graphql 3.1a0",
+      "url": "https://simonwillison.net/2026/Dec/3/datasette-graphql",
+      "sourceId": "simon-willison",
+      "tool": "simon-willison",
+      "publishedAt": "2026-12-03T19:04:57.000Z",
+      "excerpt": "The most notable features in this release for the Datasette GraphQL API endpoint plugin: • GraphQL queries now run as the signed-in actor, so they work on instances and tables that require authentication - whether the actor signed in with a cookie or an API token. #97 • Upgraded the bundled GraphiQL from 1.5.1 to 4.1.2. #106 • GraphiQL now sends queries to the correct endpoint when Datasette is running with a base_url , including in Datasette Lite . #106…",
+      "version": null,
+      "category": "overig",
+      "score": 2,
+      "scoreReasons": [
+        "Communitybron (start op 2)",
+        "Community blijft maximaal 4, tenzij beveiliging, prijs of breaking change"
+      ],
+      "actionLine": null,
+      "priority": "community",
+      "isPatch": false,
+      "belangrijk": false,
+      "bundleKey": null,
+      "points": null,
+      "alsoSeenAt": []
+    },
     {
       "id": "97276f5c115fb4da",
       "title": "v2.1.335",
@@ -23,6 +207,64 @@
       "bundleKey": "claude-code:2026-12-03",
       "points": null,
       "alsoSeenAt": []
+    },
+    {
+      "id": "1deceed74c391fa0",
+      "title": "Grok Build 1.0.94",
+      "url": "https://releasebot.io/updates/xai#grok-build-1-0-94",
+      "sourceId": "releasebot-xai",
+      "tool": "grok-build",
+      "publishedAt": "2026-12-03T00:00:00.000Z",
+      "excerpt": "• --image flag lets headless prompts ( -p , --prompt-file , etc.) attach image files • Auto-review failures now show a reason when the permission card is expanded with Ctrl+F • New grok mcp list-tools prints the tools (with argument names) offered by the named MCP server, and grok mcp login lets you sign in through the browser • Permission prompts now ask less often and show clearer options for Bash commands • Copies inside tmux 3.3+ now reach the…",
+      "version": "1.0.94",
+      "category": "overig",
+      "score": 3,
+      "scoreReasons": [
+        "Prioriteitsbron (start op 4)",
+        "Patchrelease (−1)"
+      ],
+      "actionLine": null,
+      "priority": "primair",
+      "isPatch": true,
+      "belangrijk": false,
+      "bundleKey": "grok-build:2026-12-03",
+      "points": null,
+      "alsoSeenAt": [
+        {
+          "sourceId": "grok-build",
+          "url": "https://grok.com/product/build/changelog#v1.0.94",
+          "title": "Grok Build 1.0.94"
+        }
+      ]
+    },
+    {
+      "id": "fd35e68fa451ce90",
+      "title": "Grok Build 1.0.93",
+      "url": "https://releasebot.io/updates/xai#grok-build-1-0-93",
+      "sourceId": "releasebot-xai",
+      "tool": "grok-build",
+      "publishedAt": "2026-12-03T00:00:00.000Z",
+      "excerpt": "• Collapsed shell rows now show links printed by shell commands so you can copy or open them without expanding • Subagent task output no longer shows a duplicate \"Worked for …\" line • Image paste with grok wrap now turns off both paste routes together, including when wrap requirements cannot be read • Pasted xAI API keys now retry on transient timeout errors • Subagent stop failure messages no longer repeat the prefix text",
+      "version": "1.0.93",
+      "category": "overig",
+      "score": 3,
+      "scoreReasons": [
+        "Prioriteitsbron (start op 4)",
+        "Patchrelease (−1)"
+      ],
+      "actionLine": null,
+      "priority": "primair",
+      "isPatch": true,
+      "belangrijk": false,
+      "bundleKey": "grok-build:2026-12-03",
+      "points": null,
+      "alsoSeenAt": [
+        {
+          "sourceId": "grok-build",
+          "url": "https://grok.com/product/build/changelog#v1.0.93",
+          "title": "Grok Build 1.0.93"
+        }
+      ]
     },
     {
       "id": "675c26ded30521bf",
@@ -138,7 +380,7 @@
       "isPatch": false,
       "belangrijk": false,
       "bundleKey": null,
-      "points": 124,
+      "points": 132,
       "alsoSeenAt": []
     },
     {
@@ -709,13 +951,7 @@
       "belangrijk": false,
       "bundleKey": null,
       "points": null,
-      "alsoSeenAt": [
-        {
-          "sourceId": "copilot",
-          "url": "https://blog.github.com/changelog/2026-11-30-automation-and-more-in-github-copilot-for-jetbrains",
-          "title": "Automation and more in GitHub Copilot for JetBrains"
-        }
-      ]
+      "alsoSeenAt": []
     },
     {
       "id": "dd91bbeb33a53508",
@@ -805,7 +1041,7 @@
       "isPatch": false,
       "belangrijk": false,
       "bundleKey": null,
-      "points": 1112,
+      "points": 1118,
       "alsoSeenAt": []
     },
     {
@@ -851,7 +1087,13 @@
       "belangrijk": false,
       "bundleKey": "grok-build:2026-11-30",
       "points": null,
-      "alsoSeenAt": []
+      "alsoSeenAt": [
+        {
+          "sourceId": "releasebot-xai",
+          "url": "https://releasebot.io/updates/xai#grok-build-1-0-95",
+          "title": "Grok Build 1.0.95"
+        }
+      ]
     },
     {
       "id": "71c6e9c78c7cbb79",
@@ -874,7 +1116,13 @@
       "belangrijk": false,
       "bundleKey": "grok-build:2026-11-30",
       "points": null,
-      "alsoSeenAt": []
+      "alsoSeenAt": [
+        {
+          "sourceId": "releasebot-xai",
+          "url": "https://releasebot.io/updates/xai#grok-build-2-0-5",
+          "title": "Grok Build 2.0.5"
+        }
+      ]
     },
     {
       "id": "cd945d8a59b3cf18",
@@ -897,7 +1145,13 @@
       "belangrijk": false,
       "bundleKey": "grok-build:2026-11-30",
       "points": null,
-      "alsoSeenAt": []
+      "alsoSeenAt": [
+        {
+          "sourceId": "releasebot-xai",
+          "url": "https://releasebot.io/updates/xai#grok-build-1-0-96",
+          "title": "Grok Build 1.0.96"
+        }
+      ]
     },
     {
       "id": "e079ec726cf17149",
@@ -1129,6 +1383,35 @@
       "alsoSeenAt": []
     },
     {
+      "id": "b0927775f359ced2",
+      "title": "Grok Build 1.0.90",
+      "url": "https://releasebot.io/updates/xai#grok-build-1-0-90",
+      "sourceId": "releasebot-xai",
+      "tool": "grok-build",
+      "publishedAt": "2026-11-26T00:00:00.000Z",
+      "excerpt": "• /mcps now shows the hosted connectors section even before any have been added, and lets you re-authenticate a hosted connector with i then y to choose fresh permissions • Answering No with text on a subagent card shows the subagent reply in the main chat • Sessions switch models when their model is removed from the available list • Queued subagent messages no longer show the queued label or surrounding quotes; the marker reads read-only • Caret no…",
+      "version": "1.0.90",
+      "category": "overig",
+      "score": 3,
+      "scoreReasons": [
+        "Prioriteitsbron (start op 4)",
+        "Patchrelease (−1)"
+      ],
+      "actionLine": null,
+      "priority": "primair",
+      "isPatch": true,
+      "belangrijk": false,
+      "bundleKey": "grok-build:2026-11-26",
+      "points": null,
+      "alsoSeenAt": [
+        {
+          "sourceId": "grok-build",
+          "url": "https://x.ai/changelog/build#v1.0.90-2026-11-18",
+          "title": "Grok Build 1.0.90"
+        }
+      ]
+    },
+    {
       "id": "3bbb672e7b646baf",
       "title": "Copilot code review billing will default to the organization",
       "url": "https://blog.github.com/changelog/2026-11-25-copilot-code-review-billing-will-default-to-the-organization",
@@ -1267,14 +1550,14 @@
       "alsoSeenAt": []
     },
     {
-      "id": "d6f70397b130440f",
-      "title": "Grok Build 1.0.94",
-      "url": "https://grok.com/product/build/changelog#v1.0.94",
-      "sourceId": "grok-build",
+      "id": "759a1bd0f1e7f623",
+      "title": "Grok Build 1.0.91",
+      "url": "https://releasebot.io/updates/xai#grok-build-1-0-91",
+      "sourceId": "releasebot-xai",
       "tool": "grok-build",
       "publishedAt": "2026-11-25T00:00:00.000Z",
-      "excerpt": "• --image flag lets headless prompts ( -p , --prompt-file , etc.) attach image files • Auto-review failures now show a reason when the permission card is expanded with Ctrl+F • New grok mcp list-tools prints the tools (with argument names) offered by the named MCP server, and grok mcp login lets you sign in through the browser • Permission prompts now ask less often and show clearer options for Bash commands • Copies inside tmux 3.3+ now reach the…",
-      "version": "1.0.94",
+      "excerpt": "• Arrow keys on the welcome screen now move through the menu directly from the prompt • Ctrl+F or /fork now offers to fork a session that another Grok window has open, shown as a notice instead of a turn-failed error • --system-prompt-file lets you load a system prompt override from a file • -p now accepts flags after it and joins any extra words into the prompt; bare -p reads from stdin • Ctrl+[ and Ctrl+] now switch between all open sessions, including…",
+      "version": "1.0.91",
       "category": "overig",
       "score": 3,
       "scoreReasons": [
@@ -1287,7 +1570,42 @@
       "belangrijk": false,
       "bundleKey": "grok-build:2026-11-25",
       "points": null,
-      "alsoSeenAt": []
+      "alsoSeenAt": [
+        {
+          "sourceId": "grok-build",
+          "url": "https://x.ai/changelog/build#v1.0.91-2026-11-19",
+          "title": "Grok Build 1.0.91"
+        }
+      ]
+    },
+    {
+      "id": "8e6e6b07208cb309",
+      "title": "Grok Build 1.0.92",
+      "url": "https://releasebot.io/updates/xai#grok-build-1-0-92",
+      "sourceId": "releasebot-xai",
+      "tool": "grok-build",
+      "publishedAt": "2026-11-25T00:00:00.000Z",
+      "excerpt": "• MCP tool results that contain images now include those images in headless streaming and JSON output • Clickable file:// links to local files now open the file the same way bare paths do • Question cards in minimal mode now keep the first option visible instead of scrolling it off-screen • Session resume errors now give the same helpful instruction on every route instead of suggesting the TUI picker • grok inspect now shows the hooks a headless run…",
+      "version": "1.0.92",
+      "category": "overig",
+      "score": 3,
+      "scoreReasons": [
+        "Prioriteitsbron (start op 4)",
+        "Patchrelease (−1)"
+      ],
+      "actionLine": null,
+      "priority": "primair",
+      "isPatch": true,
+      "belangrijk": false,
+      "bundleKey": "grok-build:2026-11-25",
+      "points": null,
+      "alsoSeenAt": [
+        {
+          "sourceId": "grok-build",
+          "url": "https://x.ai/changelog/build#v1.0.92-2026-11-19",
+          "title": "Grok Build 1.0.92"
+        }
+      ]
     },
     {
       "id": "5e8eba5b15ac6044",
@@ -1425,53 +1743,6 @@
       "alsoSeenAt": []
     },
     {
-      "id": "e22d419cf18743cb",
-      "title": "datasette-charts 0.2a1",
-      "url": "https://simonwillison.net/2026/Nov/24/datasette-charts-2",
-      "sourceId": "simon-willison",
-      "tool": "simon-willison",
-      "publishedAt": "2026-11-24T06:07:19.000Z",
-      "excerpt": "• Collapsing the suggested charts section now leaves the chart visible. • Following a link to a chart opens it with the suggestions collapsed for that visit. • On table pages the panel now sits below the \"4,235 rows where country = CHN\" line. • The \"Data\" table under each chart has been replaced by Copy TSV and Copy CSV buttons. • Removed the \"Chart this data\" item from the table, view and query action menus.",
-      "version": null,
-      "category": "overig",
-      "score": 2,
-      "scoreReasons": [
-        "Communitybron (start op 2)",
-        "Community blijft maximaal 4, tenzij beveiliging, prijs of breaking change"
-      ],
-      "actionLine": null,
-      "priority": "community",
-      "isPatch": false,
-      "belangrijk": false,
-      "bundleKey": null,
-      "points": null,
-      "alsoSeenAt": []
-    },
-    {
-      "id": "07fffdf07c77b17b",
-      "title": "datasette-charts 0.2a0",
-      "url": "https://simonwillison.net/2026/Nov/24/datasette-charts",
-      "sourceId": "simon-willison",
-      "tool": "simon-willison",
-      "publishedAt": "2026-11-24T04:24:29.000Z",
-      "excerpt": "I introduced this new charting plugin for Datasette yesterday . Today it's gained integration with Datasette Agent , so now you can ask chat for a chart and it will create one for you using the same underlying chart suggestion and generation tools. Here's a demo video, recorded on agent.datasette.io where you can sign in with GitHub to try the plugin yourself: I prompt Datasette Agent to \"Use #stats to show sqlite-utils downloads over time as a chart\" -…",
-      "version": null,
-      "category": "nieuwe-functie",
-      "score": 3,
-      "scoreReasons": [
-        "Communitybron (start op 2)",
-        "Nieuwe functie volgens de brontekst (+1)",
-        "Community blijft maximaal 4, tenzij beveiliging, prijs of breaking change"
-      ],
-      "actionLine": null,
-      "priority": "community",
-      "isPatch": false,
-      "belangrijk": false,
-      "bundleKey": null,
-      "points": null,
-      "alsoSeenAt": []
-    },
-    {
       "id": "20e80028cf9841fc",
       "title": "Release v0.71.1",
       "url": "https://github.com/google-gemini/gemini-cli/releases/tag/v0.71.1",
@@ -1501,7 +1772,7 @@
       "sourceId": "gemini-cli",
       "tool": "gemini-cli",
       "publishedAt": "2026-11-24T01:16:44.000Z",
-      "excerpt": "• Changelog for v0.70.0-preview.0 by @gemini-cli-robot in #30361 • chore(release): bump version to 0.71.0-nightly.20261118.g615d6bc8c by @gemini-cli-robot in #30366 • Changelog for v0.69.0 by @gemini-cli-robot in #30365 • fix(core,cli): parse PowerShell commands asynchronously to prevent UI spinner freeze by @tadipavan in #30334 • chore(gcp): push development worker to private artifact registry by @DavidAPierce in #30319",
+      "excerpt": "* Changelog for v0.70.0-preview.0 by @gemini-cli-robot in https://github.com/google-gemini/gemini-cli/pull/30361 * chore(release): bump version to 0.71.0-nightly.20261118.g615d6bc8c by @gemini-cli-robot in https://github.com/google-gemini/gemini-cli/pull/30366 * Changelog for v0.69.0 by @gemini-cli-robot in https://github.com/google-gemini/gemini-cli/pull/30365 * fix(core,cli): parse PowerShell commands asynchronously to prevent UI spinner freeze by…",
       "version": "0.71.0",
       "category": "overig",
       "score": 4,
@@ -1652,6 +1923,64 @@
       "alsoSeenAt": []
     },
     {
+      "id": "8c0e965b8d787300",
+      "title": "Grok Build 1.0.88",
+      "url": "https://releasebot.io/updates/xai#grok-build-1-0-88",
+      "sourceId": "releasebot-xai",
+      "tool": "grok-build",
+      "publishedAt": "2026-11-22T00:00:00.000Z",
+      "excerpt": "• /release-notes , /docs and /help now open when the dashboard is active • MCP servers can now specify a headers_helper command to provide dynamic request headers • Links keep showing the hand pointer when Cmd is pressed or released while the pointer rests on them • The dashboard peek now highlights the selected permission or question option with the same caret and band used elsewhere • Prompt border and mode banner now truncate long model or mode names…",
+      "version": "1.0.88",
+      "category": "overig",
+      "score": 3,
+      "scoreReasons": [
+        "Prioriteitsbron (start op 4)",
+        "Patchrelease (−1)"
+      ],
+      "actionLine": null,
+      "priority": "primair",
+      "isPatch": true,
+      "belangrijk": false,
+      "bundleKey": "grok-build:2026-11-22",
+      "points": null,
+      "alsoSeenAt": [
+        {
+          "sourceId": "grok-build",
+          "url": "https://x.ai/changelog/build#v1.0.88-2026-11-16",
+          "title": "Grok Build 1.0.88"
+        }
+      ]
+    },
+    {
+      "id": "2ff577efb5c630ab",
+      "title": "Grok Build 1.0.89",
+      "url": "https://releasebot.io/updates/xai#grok-build-1-0-89",
+      "sourceId": "releasebot-xai",
+      "tool": "grok-build",
+      "publishedAt": "2026-11-21T00:00:00.000Z",
+      "excerpt": "• New /rename command on the dashboard renames the selected session without opening it • New /models command refreshes the available model list from the server • /hooks rows now show the hook file name and list settings in readable fields instead of dumping raw commands • /mcps now shows hosted sections expanded by default unless they contain more than ten servers • Enter on a workflow in the /workflows list now opens its file for viewing and searching",
+      "version": "1.0.89",
+      "category": "overig",
+      "score": 3,
+      "scoreReasons": [
+        "Prioriteitsbron (start op 4)",
+        "Patchrelease (−1)"
+      ],
+      "actionLine": null,
+      "priority": "primair",
+      "isPatch": true,
+      "belangrijk": false,
+      "bundleKey": "grok-build:2026-11-21",
+      "points": null,
+      "alsoSeenAt": [
+        {
+          "sourceId": "grok-build",
+          "url": "https://x.ai/changelog/build#v1.0.89-2026-11-17",
+          "title": "Grok Build 1.0.89"
+        }
+      ]
+    },
+    {
       "id": "fdc4cffb6fa79465",
       "title": "v2.1.330",
       "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.330",
@@ -1784,29 +2113,6 @@
       "isPatch": false,
       "belangrijk": false,
       "bundleKey": null,
-      "points": null,
-      "alsoSeenAt": []
-    },
-    {
-      "id": "877552ac4e0d7831",
-      "title": "Grok Build 1.0.93",
-      "url": "https://grok.com/product/build/changelog#v1.0.93",
-      "sourceId": "grok-build",
-      "tool": "grok-build",
-      "publishedAt": "2026-11-20T00:00:00.000Z",
-      "excerpt": "• Collapsed shell rows now show links printed by shell commands so you can copy or open them without expanding • Subagent task output no longer shows a duplicate \"Worked for …\" line • Image paste with grok wrap now turns off both paste routes together, including when wrap requirements cannot be read • Pasted xAI API keys now retry on transient timeout errors • Subagent stop failure messages no longer repeat the prefix text",
-      "version": "1.0.93",
-      "category": "overig",
-      "score": 3,
-      "scoreReasons": [
-        "Prioriteitsbron (start op 4)",
-        "Patchrelease (−1)"
-      ],
-      "actionLine": null,
-      "priority": "primair",
-      "isPatch": true,
-      "belangrijk": false,
-      "bundleKey": "grok-build:2026-11-20",
       "points": null,
       "alsoSeenAt": []
     },
@@ -2017,64 +2323,6 @@
       "alsoSeenAt": []
     },
     {
-      "id": "3ce89d130fb5a45e",
-      "title": "Grok Build 1.0.92",
-      "url": "https://x.ai/changelog/build#v1.0.92-2026-11-19",
-      "sourceId": "grok-build",
-      "tool": "grok-build",
-      "publishedAt": "2026-11-19T00:00:00.000Z",
-      "excerpt": "• MCP tool results that contain images now include those images in headless streaming and JSON output • Clickable file:// links to local files now open the file the same way bare paths do • Question cards in minimal mode now keep the first option visible instead of scrolling it off-screen • Session resume errors now give the same helpful instruction on every route instead of suggesting the TUI picker • grok inspect now shows the hooks a headless run…",
-      "version": "1.0.92",
-      "category": "overig",
-      "score": 3,
-      "scoreReasons": [
-        "Prioriteitsbron (start op 4)",
-        "Patchrelease (−1)"
-      ],
-      "actionLine": null,
-      "priority": "primair",
-      "isPatch": true,
-      "belangrijk": false,
-      "bundleKey": "grok-build:2026-11-19",
-      "points": null,
-      "alsoSeenAt": [
-        {
-          "sourceId": "grok-build",
-          "url": "https://grok.com/product/build/changelog#v1.0.92",
-          "title": "Grok Build 1.0.92"
-        }
-      ]
-    },
-    {
-      "id": "5cfd974f5d1d6fcb",
-      "title": "Grok Build 1.0.91",
-      "url": "https://x.ai/changelog/build#v1.0.91-2026-11-19",
-      "sourceId": "grok-build",
-      "tool": "grok-build",
-      "publishedAt": "2026-11-19T00:00:00.000Z",
-      "excerpt": "• Arrow keys on the welcome screen now move through the menu directly from the prompt • Ctrl+F or /fork now offers to fork a session that another Grok window has open, shown as a notice instead of a turn-failed error • --system-prompt-file lets you load a system prompt override from a file • -p now accepts flags after it and joins any extra words into the prompt; bare -p reads from stdin • Ctrl+[ and Ctrl+] now switch between all open sessions, including…",
-      "version": "1.0.91",
-      "category": "overig",
-      "score": 3,
-      "scoreReasons": [
-        "Prioriteitsbron (start op 4)",
-        "Patchrelease (−1)"
-      ],
-      "actionLine": null,
-      "priority": "primair",
-      "isPatch": true,
-      "belangrijk": false,
-      "bundleKey": "grok-build:2026-11-19",
-      "points": null,
-      "alsoSeenAt": [
-        {
-          "sourceId": "grok-build",
-          "url": "https://grok.com/product/build/changelog#v1.0.91",
-          "title": "Grok Build 1.0.91"
-        }
-      ]
-    },
-    {
       "id": "82fe289fe466dcc1",
       "title": "Explore the Codex Security Plugin",
       "url": "https://openai.com/business/learn/codex-security-plugin-demo",
@@ -2256,14 +2504,14 @@
       "alsoSeenAt": []
     },
     {
-      "id": "2f099c17ef2d475f",
-      "title": "Grok Build 1.0.90",
-      "url": "https://x.ai/changelog/build#v1.0.90-2026-11-18",
-      "sourceId": "grok-build",
+      "id": "2c050f3406c774f0",
+      "title": "Grok Build 1.0.86",
+      "url": "https://releasebot.io/updates/xai#grok-build-1-0-86",
+      "sourceId": "releasebot-xai",
       "tool": "grok-build",
       "publishedAt": "2026-11-18T00:00:00.000Z",
-      "excerpt": "• /mcps now shows the hosted connectors section even before any have been added, and lets you re-authenticate a hosted connector with i then y to choose fresh permissions • Answering No with text on a subagent card shows the subagent reply in the main chat • Sessions switch models when their model is removed from the available list • Queued subagent messages no longer show the queued label or surrounding quotes; the marker reads read-only • Caret no…",
-      "version": "1.0.90",
+      "excerpt": "• Pretty mode shows reference-style links the same as inline links • Loading messages and input placeholders use a consistent Unicode ellipsis character • Resume session cards keep long text and their ellipsis on a single line • Auth token box on the welcome screen has rounded corners • Long file paths shown in narrow columns stay recognizable",
+      "version": "1.0.86",
       "category": "overig",
       "score": 3,
       "scoreReasons": [
@@ -2279,8 +2527,37 @@
       "alsoSeenAt": [
         {
           "sourceId": "grok-build",
-          "url": "https://grok.com/product/build/changelog#v1.0.90",
-          "title": "Grok Build 1.0.90"
+          "url": "https://x.ai/changelog/build#v1.0.86-2026-11-14",
+          "title": "Grok Build 1.0.86"
+        }
+      ]
+    },
+    {
+      "id": "a0bc540afecc5b6f",
+      "title": "Grok Build 1.0.87",
+      "url": "https://releasebot.io/updates/xai#grok-build-1-0-87",
+      "sourceId": "releasebot-xai",
+      "tool": "grok-build",
+      "publishedAt": "2026-11-18T00:00:00.000Z",
+      "excerpt": "• Key hints in fullscreen dialogs now appear with consistent capitalization • Persona names and descriptions in the agents modal no longer overflow the window when they contain wide characters • The /mcps panel in minimal mode now shows the same loading, error and layout style as the full view, plus a search bar and the full set of action hints, and opens forms when their keys are pressed • Dragging to select text now skips collapsed tool calls and the…",
+      "version": "1.0.87",
+      "category": "overig",
+      "score": 3,
+      "scoreReasons": [
+        "Prioriteitsbron (start op 4)",
+        "Patchrelease (−1)"
+      ],
+      "actionLine": null,
+      "priority": "primair",
+      "isPatch": true,
+      "belangrijk": false,
+      "bundleKey": "grok-build:2026-11-18",
+      "points": null,
+      "alsoSeenAt": [
+        {
+          "sourceId": "grok-build",
+          "url": "https://x.ai/changelog/build#v1.0.87-2026-11-14",
+          "title": "Grok Build 1.0.87"
         }
       ]
     },
@@ -2603,35 +2880,6 @@
       "alsoSeenAt": []
     },
     {
-      "id": "66aba47836d0a1cc",
-      "title": "Grok Build 1.0.89",
-      "url": "https://x.ai/changelog/build#v1.0.89-2026-11-17",
-      "sourceId": "grok-build",
-      "tool": "grok-build",
-      "publishedAt": "2026-11-17T00:00:00.000Z",
-      "excerpt": "• New /rename command on the dashboard renames the selected session without opening it • New /models command refreshes the available model list from the server • /hooks rows now show the hook file name and list settings in readable fields instead of dumping raw commands • /mcps now shows hosted sections expanded by default unless they contain more than ten servers • Enter on a workflow in the /workflows list now opens its file for viewing and searching",
-      "version": "1.0.89",
-      "category": "overig",
-      "score": 3,
-      "scoreReasons": [
-        "Prioriteitsbron (start op 4)",
-        "Patchrelease (−1)"
-      ],
-      "actionLine": null,
-      "priority": "primair",
-      "isPatch": true,
-      "belangrijk": false,
-      "bundleKey": "grok-build:2026-11-17",
-      "points": null,
-      "alsoSeenAt": [
-        {
-          "sourceId": "grok-build",
-          "url": "https://grok.com/product/build/changelog#v1.0.89",
-          "title": "Grok Build 1.0.89"
-        }
-      ]
-    },
-    {
       "id": "eb3125817116c9db",
       "title": "llm 0.37.3",
       "url": "https://simonwillison.net/2026/Nov/16/llm",
@@ -2662,7 +2910,7 @@
       "sourceId": "claude-code",
       "tool": "claude-code",
       "publishedAt": "2026-11-16T22:11:05.000Z",
-      "excerpt": "• Added support for turning on Code Mode while agent teams are enabled; if you already turned it on, sessions with teams on now start in Code Mode • Added a startup warning when an --allowedTools , --disallowedTools or --tools value has an entry that doesn't look like a complete rule • Added a message explaining why MCP servers stop loading when an administrator adds managed-mcp.json during a session • Added a row to /status that says when your provider…",
+      "excerpt": "- Added support for turning on Code Mode while agent teams are enabled; if you already turned it on, sessions with teams on now start in Code Mode - Added a startup warning when an `--allowedTools`, `--disallowedTools` or `--tools` value has an entry that doesn't look like a complete rule - Added a message explaining why MCP servers stop loading when an administrator adds `managed-mcp.json` during a session - Added a row to `/status` that says when your…",
       "version": "2.1.326",
       "category": "overig",
       "score": 2,
@@ -2947,35 +3195,6 @@
       "alsoSeenAt": []
     },
     {
-      "id": "1680aebdcd0e9c5f",
-      "title": "Grok Build 1.0.88",
-      "url": "https://x.ai/changelog/build#v1.0.88-2026-11-16",
-      "sourceId": "grok-build",
-      "tool": "grok-build",
-      "publishedAt": "2026-11-16T00:00:00.000Z",
-      "excerpt": "• /release-notes , /docs and /help now open when the dashboard is active • MCP servers can now specify a headers_helper command to provide dynamic request headers • Links keep showing the hand pointer when Cmd is pressed or released while the pointer rests on them • The dashboard peek now highlights the selected permission or question option with the same caret and band used elsewhere • Prompt border and mode banner now truncate long model or mode names…",
-      "version": "1.0.88",
-      "category": "overig",
-      "score": 3,
-      "scoreReasons": [
-        "Prioriteitsbron (start op 4)",
-        "Patchrelease (−1)"
-      ],
-      "actionLine": null,
-      "priority": "primair",
-      "isPatch": true,
-      "belangrijk": false,
-      "bundleKey": "grok-build:2026-11-16",
-      "points": null,
-      "alsoSeenAt": [
-        {
-          "sourceId": "grok-build",
-          "url": "https://grok.com/product/build/changelog#v1.0.88",
-          "title": "Grok Build 1.0.88"
-        }
-      ]
-    },
-    {
       "id": "ad61f4db9d2a336e",
       "title": "datasette 0.65.6",
       "url": "https://simonwillison.net/2026/Nov/15/datasette-2",
@@ -3044,64 +3263,6 @@
       "bundleKey": null,
       "points": 101,
       "alsoSeenAt": []
-    },
-    {
-      "id": "0809cd770c57c37f",
-      "title": "Grok Build 1.0.87",
-      "url": "https://x.ai/changelog/build#v1.0.87-2026-11-14",
-      "sourceId": "grok-build",
-      "tool": "grok-build",
-      "publishedAt": "2026-11-14T00:00:00.000Z",
-      "excerpt": "• Key hints in fullscreen dialogs now appear with consistent capitalization • Persona names and descriptions in the agents modal no longer overflow the window when they contain wide characters • The /mcps panel in minimal mode now shows the same loading, error and layout style as the full view, plus a search bar and the full set of action hints, and opens forms when their keys are pressed • Dragging to select text now skips collapsed tool calls and the…",
-      "version": "1.0.87",
-      "category": "overig",
-      "score": 3,
-      "scoreReasons": [
-        "Prioriteitsbron (start op 4)",
-        "Patchrelease (−1)"
-      ],
-      "actionLine": null,
-      "priority": "primair",
-      "isPatch": true,
-      "belangrijk": false,
-      "bundleKey": "grok-build:2026-11-14",
-      "points": null,
-      "alsoSeenAt": [
-        {
-          "sourceId": "grok-build",
-          "url": "https://grok.com/product/build/changelog#v1.0.87",
-          "title": "Grok Build 1.0.87"
-        }
-      ]
-    },
-    {
-      "id": "2c7dc8bf95a5e372",
-      "title": "Grok Build 1.0.86",
-      "url": "https://x.ai/changelog/build#v1.0.86-2026-11-14",
-      "sourceId": "grok-build",
-      "tool": "grok-build",
-      "publishedAt": "2026-11-14T00:00:00.000Z",
-      "excerpt": "• Pretty mode shows reference-style links the same as inline links • Loading messages and input placeholders use a consistent Unicode ellipsis character • Resume session cards keep long text and their ellipsis on a single line • Auth token box on the welcome screen has rounded corners • Long file paths shown in narrow columns stay recognizable",
-      "version": "1.0.86",
-      "category": "overig",
-      "score": 3,
-      "scoreReasons": [
-        "Prioriteitsbron (start op 4)",
-        "Patchrelease (−1)"
-      ],
-      "actionLine": null,
-      "priority": "primair",
-      "isPatch": true,
-      "belangrijk": false,
-      "bundleKey": "grok-build:2026-11-14",
-      "points": null,
-      "alsoSeenAt": [
-        {
-          "sourceId": "grok-build",
-          "url": "https://grok.com/product/build/changelog#v1.0.86",
-          "title": "Grok Build 1.0.86"
-        }
-      ]
     },
     {
       "id": "995c4a805a2dae47",
@@ -3352,13 +3513,7 @@
       "belangrijk": false,
       "bundleKey": "grok-build:2026-11-13",
       "points": null,
-      "alsoSeenAt": [
-        {
-          "sourceId": "grok-build",
-          "url": "https://grok.com/product/build/changelog#v1.0.85",
-          "title": "Grok Build 1.0.85"
-        }
-      ]
+      "alsoSeenAt": []
     },
     {
       "id": "8427d4fee9a7d1b9",
@@ -3586,13 +3741,7 @@
       "belangrijk": false,
       "bundleKey": "grok-build:2026-11-12",
       "points": null,
-      "alsoSeenAt": [
-        {
-          "sourceId": "grok-build",
-          "url": "https://grok.com/product/build/changelog#v1.0.84",
-          "title": "Grok Build 1.0.84"
-        }
-      ]
+      "alsoSeenAt": []
     },
     {
       "id": "917e81f74d6a6479",
@@ -3707,13 +3856,7 @@
       "belangrijk": false,
       "bundleKey": "grok-build:2026-11-11",
       "points": null,
-      "alsoSeenAt": [
-        {
-          "sourceId": "grok-build",
-          "url": "https://grok.com/product/build/changelog#v1.0.77",
-          "title": "Grok Build 1.0.77"
-        }
-      ]
+      "alsoSeenAt": []
     },
     {
       "id": "8605b9f00a5a12cb",
@@ -3736,13 +3879,7 @@
       "belangrijk": false,
       "bundleKey": "grok-build:2026-11-11",
       "points": null,
-      "alsoSeenAt": [
-        {
-          "sourceId": "grok-build",
-          "url": "https://grok.com/product/build/changelog#v1.0.82",
-          "title": "Grok Build 1.0.82"
-        }
-      ]
+      "alsoSeenAt": []
     },
     {
       "id": "da505c2f8ce64719",
@@ -3765,13 +3902,7 @@
       "belangrijk": false,
       "bundleKey": "grok-build:2026-11-11",
       "points": null,
-      "alsoSeenAt": [
-        {
-          "sourceId": "grok-build",
-          "url": "https://grok.com/product/build/changelog#v1.0.81",
-          "title": "Grok Build 1.0.81"
-        }
-      ]
+      "alsoSeenAt": []
     },
     {
       "id": "e31c17dbbe3f7930",
@@ -3817,13 +3948,7 @@
       "belangrijk": false,
       "bundleKey": "grok-build:2026-11-11",
       "points": null,
-      "alsoSeenAt": [
-        {
-          "sourceId": "grok-build",
-          "url": "https://grok.com/product/build/changelog#v1.0.83",
-          "title": "Grok Build 1.0.83"
-        }
-      ]
+      "alsoSeenAt": []
     },
     {
       "id": "ee2d4da213dcacbe",
@@ -3846,13 +3971,7 @@
       "belangrijk": false,
       "bundleKey": "grok-build:2026-11-11",
       "points": null,
-      "alsoSeenAt": [
-        {
-          "sourceId": "grok-build",
-          "url": "https://grok.com/product/build/changelog#v1.0.74",
-          "title": "Grok Build 1.0.74"
-        }
-      ]
+      "alsoSeenAt": []
     },
     {
       "id": "3d3fe24ae54746b9",
@@ -4105,13 +4224,7 @@
       "belangrijk": false,
       "bundleKey": "grok-build:2026-11-09",
       "points": null,
-      "alsoSeenAt": [
-        {
-          "sourceId": "grok-build",
-          "url": "https://grok.com/product/build/changelog#v1.0.80",
-          "title": "Grok Build 1.0.80"
-        }
-      ]
+      "alsoSeenAt": []
     },
     {
       "id": "73af65b638452baf",
@@ -4225,13 +4338,7 @@
       "belangrijk": false,
       "bundleKey": "grok-build:2026-11-08",
       "points": null,
-      "alsoSeenAt": [
-        {
-          "sourceId": "grok-build",
-          "url": "https://grok.com/product/build/changelog#v1.0.79",
-          "title": "Grok Build 1.0.79"
-        }
-      ]
+      "alsoSeenAt": []
     },
     {
       "id": "10bdc73097cfd238",
@@ -4393,13 +4500,7 @@
       "belangrijk": false,
       "bundleKey": "grok-build:2026-11-06",
       "points": null,
-      "alsoSeenAt": [
-        {
-          "sourceId": "grok-build",
-          "url": "https://grok.com/product/build/changelog#v1.0.78",
-          "title": "Grok Build 1.0.78"
-        }
-      ]
+      "alsoSeenAt": []
     },
     {
       "id": "c9e260814e66b368",
@@ -4720,13 +4821,7 @@
       "belangrijk": false,
       "bundleKey": "grok-build:2026-11-04",
       "points": null,
-      "alsoSeenAt": [
-        {
-          "sourceId": "grok-build",
-          "url": "https://grok.com/product/build/changelog#v1.0.76",
-          "title": "Grok Build 1.0.76"
-        }
-      ]
+      "alsoSeenAt": []
     },
     {
       "id": "d5fe14b7b77af79b",
@@ -4749,13 +4844,7 @@
       "belangrijk": false,
       "bundleKey": "grok-build:2026-11-04",
       "points": null,
-      "alsoSeenAt": [
-        {
-          "sourceId": "grok-build",
-          "url": "https://grok.com/product/build/changelog#v1.0.75",
-          "title": "Grok Build 1.0.75"
-        }
-      ]
+      "alsoSeenAt": []
     },
     {
       "id": "0eec722f11509f67",
@@ -5164,13 +5253,7 @@
       "belangrijk": false,
       "bundleKey": "grok-build:2026-10-28",
       "points": null,
-      "alsoSeenAt": [
-        {
-          "sourceId": "grok-build",
-          "url": "https://grok.com/product/build/changelog#v1.0.73",
-          "title": "Grok Build 1.0.73"
-        }
-      ]
+      "alsoSeenAt": []
     },
     {
       "id": "451b839194f1d8cc",
@@ -5352,13 +5435,7 @@
       "belangrijk": false,
       "bundleKey": "grok-build:2026-10-27",
       "points": null,
-      "alsoSeenAt": [
-        {
-          "sourceId": "grok-build",
-          "url": "https://grok.com/product/build/changelog#v1.0.72",
-          "title": "Grok Build 1.0.72"
-        }
-      ]
+      "alsoSeenAt": []
     },
     {
       "id": "a9c488820a62ac4a",
@@ -5450,13 +5527,7 @@
       "belangrijk": false,
       "bundleKey": "grok-build:2026-10-26",
       "points": null,
-      "alsoSeenAt": [
-        {
-          "sourceId": "grok-build",
-          "url": "https://grok.com/product/build/changelog#v1.0.68",
-          "title": "Grok Build 1.0.68"
-        }
-      ]
+      "alsoSeenAt": []
     },
     {
       "id": "7351d769425bb326",
@@ -5479,13 +5550,7 @@
       "belangrijk": false,
       "bundleKey": "grok-build:2026-10-26",
       "points": null,
-      "alsoSeenAt": [
-        {
-          "sourceId": "grok-build",
-          "url": "https://grok.com/product/build/changelog#v1.0.71",
-          "title": "Grok Build 1.0.71"
-        }
-      ]
+      "alsoSeenAt": []
     },
     {
       "id": "97c5df49eed3f0cf",
@@ -5872,29 +5937,6 @@
       "isPatch": true,
       "belangrijk": false,
       "bundleKey": "claude-code:2026-10-18",
-      "points": null,
-      "alsoSeenAt": []
-    },
-    {
-      "id": "9951decf1ff354d0",
-      "title": "v2.1.302",
-      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.302",
-      "sourceId": "claude-code",
-      "tool": "claude-code",
-      "publishedAt": "2026-10-16T20:53:06.000Z",
-      "excerpt": "- Added `CLAUDE_CODE_AUTO_MODE_MODEL` to choose the model the client-side auto mode classifier uses; it does not change the model for server-side auto mode - Added an `Idle compaction` row to `/config` for turning idle compaction off or back on; the notices shown after an idle compaction now say how to turn it off - Added a notice to `/design-sync` and `/design-login` that standalone Claude Design (claude.ai/design) closes by December 14, 2026 - Fixed a…",
-      "version": "2.1.302",
-      "category": "overig",
-      "score": 2,
-      "scoreReasons": [
-        "Secundaire bron (start op 3)",
-        "Patchrelease (−1)"
-      ],
-      "actionLine": null,
-      "priority": "secundair",
-      "isPatch": true,
-      "belangrijk": false,
-      "bundleKey": "claude-code:2026-10-16",
       "points": null,
       "alsoSeenAt": []
     },
