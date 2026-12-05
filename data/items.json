@@ -1,6 +1,29 @@
 {
-  "generatedAt": "2026-12-05T07:56:19.095Z",
+  "generatedAt": "2026-12-05T18:05:49.937Z",
   "items": [
+    {
+      "id": "415333925118b1a8",
+      "title": "Mistral Vibe: The coding agent for chonky codebases",
+      "url": "https://mistral.ai/products/vibe",
+      "sourceId": "hacker-news",
+      "tool": "hacker-news",
+      "publishedAt": "2026-12-05T15:38:36.000Z",
+      "excerpt": "",
+      "version": null,
+      "category": "overig",
+      "score": 2,
+      "scoreReasons": [
+        "Communitybron (start op 2)",
+        "Community blijft maximaal 4, tenzij beveiliging, prijs of breaking change"
+      ],
+      "actionLine": null,
+      "priority": "community",
+      "isPatch": false,
+      "belangrijk": false,
+      "bundleKey": null,
+      "points": 95,
+      "alsoSeenAt": []
+    },
     {
       "id": "88329a5d803f1a97",
       "title": "Talk Python: Hello Python 3.15, now we can use 3.11",
@@ -31,7 +54,7 @@
       "sourceId": "simon-willison",
       "tool": "simon-willison",
       "publishedAt": "2026-12-04T23:34:10.000Z",
-      "excerpt": "Datasette in WebAssembly using Datasette Lite (Datasette Advent Day 4) Datasette Lite at at lite.datasette.io runs the server-side Datasette Python web application entirely in the browser, thanks to WebAssembly and Pyodide . Here's a video intro to what that can do and why it's useful. Also features data from the 2019 Squirrel Census ! Here are those squirrels on a map in Datasette Lite . See the Datasette Lite documentation for full coverage of the…",
+      "excerpt": "Datasette in WebAssembly using Datasette Lite (Datasette Advent Day 4) Datasette Lite at lite.datasette.io runs the server-side Datasette Python web application entirely in the browser, thanks to WebAssembly and Pyodide . Here's a video intro to what that can do and why it's useful. Also features data from the 2019 Squirrel Census ! Here are those squirrels on a map in Datasette Lite . See the Datasette Lite documentation for full coverage of the…",
       "version": null,
       "category": "overig",
       "score": 2,
@@ -214,9 +237,10 @@
       "excerpt": "",
       "version": null,
       "category": "overig",
-      "score": 2,
+      "score": 3,
       "scoreReasons": [
         "Communitybron (start op 2)",
+        "Hoge community-score, 200+ punten (+1)",
         "Community blijft maximaal 4, tenzij beveiliging, prijs of breaking change"
       ],
       "actionLine": null,
@@ -224,7 +248,7 @@
       "isPatch": false,
       "belangrijk": false,
       "bundleKey": null,
-      "points": 185,
+      "points": 229,
       "alsoSeenAt": []
     },
     {
@@ -698,7 +722,7 @@
       "isPatch": false,
       "belangrijk": false,
       "bundleKey": null,
-      "points": 132,
+      "points": 133,
       "alsoSeenAt": []
     },
     {
@@ -955,7 +979,7 @@
       "sourceId": "simon-willison",
       "tool": "simon-willison",
       "publishedAt": "2026-12-01T23:59:01.000Z",
-      "excerpt": "Large CSV imports in Datasette (Datasette Advent Day 1) My open source project Datasette has accumulated a lot of new features this year that I haven't done a great job in explaining. I've decided to fix that this December through an advent calendar format: every day up to Christmas I'll be publishing a short video demonstrating a new feature of Datasette or the wider Datasette plugin ecosystem. • Today's covers a feature that I just landed in Datasette…",
+      "excerpt": "Large CSV imports in Datasette (Datasette Advent Day 1) My open source project Datasette has accumulated a lot of new features this year that I haven't done a great job in explaining. I've decided to fix that this December through an advent calendar format: every day up to Christmas I'll be publishing a short video demonstrating a new feature of Datasette or the wider Datasette plugin ecosystem. • Today's video covers a feature that I just landed in…",
       "version": null,
       "category": "nieuwe-functie",
       "score": 3,
@@ -4749,29 +4773,6 @@
       "belangrijk": false,
       "bundleKey": null,
       "points": 1616,
-      "alsoSeenAt": []
-    },
-    {
-      "id": "8e4364c03d7afb00",
-      "title": "Vibe Coding Keypad",
-      "url": "https://keychron.com/products/keychron-f4-he-8k-vibe-coding-keypad",
-      "sourceId": "hacker-news",
-      "tool": "hacker-news",
-      "publishedAt": "2026-11-05T16:43:16.000Z",
-      "excerpt": "",
-      "version": null,
-      "category": "overig",
-      "score": 2,
-      "scoreReasons": [
-        "Communitybron (start op 2)",
-        "Community blijft maximaal 4, tenzij beveiliging, prijs of breaking change"
-      ],
-      "actionLine": null,
-      "priority": "community",
-      "isPatch": false,
-      "belangrijk": false,
-      "bundleKey": null,
-      "points": 93,
       "alsoSeenAt": []
     },
     {
