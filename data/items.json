@@ -1,6 +1,29 @@
 {
-  "generatedAt": "2026-12-06T07:42:52.133Z",
+  "generatedAt": "2026-12-06T17:57:25.141Z",
   "items": [
+    {
+      "id": "17bdd4a537fa5cb1",
+      "title": "Claude Coke: Would Al agents buy cocaine from the dark web?",
+      "url": "https://ghollbeck.github.io/claude-coke-blog",
+      "sourceId": "hacker-news",
+      "tool": "hacker-news",
+      "publishedAt": "2026-12-06T00:06:27.000Z",
+      "excerpt": "",
+      "version": null,
+      "category": "overig",
+      "score": 2,
+      "scoreReasons": [
+        "Communitybron (start op 2)",
+        "Community blijft maximaal 4, tenzij beveiliging, prijs of breaking change"
+      ],
+      "actionLine": null,
+      "priority": "community",
+      "isPatch": false,
+      "belangrijk": false,
+      "bundleKey": null,
+      "points": 119,
+      "alsoSeenAt": []
+    },
     {
       "id": "bca1cbf98923deb0",
       "title": "Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 4)",
@@ -68,7 +91,7 @@
       "isPatch": false,
       "belangrijk": false,
       "bundleKey": null,
-      "points": 384,
+      "points": 474,
       "alsoSeenAt": []
     },
     {
@@ -295,7 +318,7 @@
       "isPatch": false,
       "belangrijk": false,
       "bundleKey": null,
-      "points": 235,
+      "points": 236,
       "alsoSeenAt": []
     },
     {
@@ -1430,7 +1453,7 @@
       "isPatch": false,
       "belangrijk": false,
       "bundleKey": null,
-      "points": 1123,
+      "points": 1125,
       "alsoSeenAt": []
     },
     {
@@ -4750,30 +4773,6 @@
       "belangrijk": false,
       "bundleKey": null,
       "points": null,
-      "alsoSeenAt": []
-    },
-    {
-      "id": "199af8aea5b61129",
-      "title": "Claude Code sends your email address to websites",
-      "url": "https://github.com/anthropics/claude-code/issues/107757",
-      "sourceId": "hacker-news",
-      "tool": "hacker-news",
-      "publishedAt": "2026-11-05T22:17:15.000Z",
-      "excerpt": "",
-      "version": null,
-      "category": "overig",
-      "score": 3,
-      "scoreReasons": [
-        "Communitybron (start op 2)",
-        "Hoge community-score, 200+ punten (+1)",
-        "Community blijft maximaal 4, tenzij beveiliging, prijs of breaking change"
-      ],
-      "actionLine": null,
-      "priority": "community",
-      "isPatch": false,
-      "belangrijk": false,
-      "bundleKey": null,
-      "points": 1616,
       "alsoSeenAt": []
     },
     {
