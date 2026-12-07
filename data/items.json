@@ -1,6 +1,51 @@
 {
-  "generatedAt": "2026-12-06T17:57:25.141Z",
+  "generatedAt": "2026-12-07T00:19:37.226Z",
   "items": [
+    {
+      "id": "e905cdda43e51be5",
+      "title": "Multiplayer Agents Everywhere you Work",
+      "url": "https://cursor.com/changelog/multiplayer-slack",
+      "sourceId": "cursor",
+      "tool": "cursor",
+      "publishedAt": "2026-12-07T00:00:00.000Z",
+      "excerpt": "Cloud Agents are now built for multiplayer teamwork and steering by default. Mention `@Build` in any channel, thread, epic, or PR, and teammates can jump in, add context, or steer the agent as it works. Across shared surfaces like Slack, Microsoft Teams, Linear, GitHub, and Jira, agents run under team-owned service accounts and use each user's auth, attribution, and billing for the work. Personal credentials and resources are not exposed, allowing safe…",
+      "version": null,
+      "category": "overig",
+      "score": 3,
+      "scoreReasons": [
+        "Secundaire bron (start op 3)"
+      ],
+      "actionLine": null,
+      "priority": "secundair",
+      "isPatch": false,
+      "belangrijk": false,
+      "bundleKey": null,
+      "points": null,
+      "alsoSeenAt": []
+    },
+    {
+      "id": "24c259f4c9d09747",
+      "title": "Datasette Apps - build custom HTML+JS apps against your data in Datasette (Datasette Advent Day 6)",
+      "url": "https://simonwillison.net/2026/Dec/6/datasette-apps",
+      "sourceId": "simon-willison",
+      "tool": "simon-willison",
+      "publishedAt": "2026-12-06T21:40:29.000Z",
+      "excerpt": "Datasette Apps - build custom HTML+JS apps against your data in Datasette (Datasette Advent Day 6) Datasette Apps are HTML+JavaScript applications that live inside Datasette, running in a sandbox that allows them controlled access to run queries against attached databases. In this video demo I use Datasette Apps to build a custom dashboard app against iNaturalist pelican sightings data. Read more about the plugin in the datasette-apps README . •",
+      "version": null,
+      "category": "overig",
+      "score": 2,
+      "scoreReasons": [
+        "Communitybron (start op 2)",
+        "Community blijft maximaal 4, tenzij beveiliging, prijs of breaking change"
+      ],
+      "actionLine": null,
+      "priority": "community",
+      "isPatch": false,
+      "belangrijk": false,
+      "bundleKey": null,
+      "points": null,
+      "alsoSeenAt": []
+    },
     {
       "id": "17bdd4a537fa5cb1",
       "title": "Claude Coke: Would Al agents buy cocaine from the dark web?",
@@ -21,17 +66,17 @@
       "isPatch": false,
       "belangrijk": false,
       "bundleKey": null,
-      "points": 119,
+      "points": 126,
       "alsoSeenAt": []
     },
     {
       "id": "bca1cbf98923deb0",
-      "title": "Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 4)",
+      "title": "Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 5)",
       "url": "https://simonwillison.net/2026/Dec/5/datasette-agent",
       "sourceId": "simon-willison",
       "tool": "simon-willison",
       "publishedAt": "2026-12-05T23:57:34.000Z",
-      "excerpt": "Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 4) A video introduction to Datasette Agent , the AI assistant for Datasette that can help analyze and explore data held in a SQLite database. This demo also shows Datasette Agent's integration with Datasette Charts , including asking the agent to add annotations to a chart to explain a gap in the visualized data. I recorded the video using the agent.datasette.io preview…",
+      "excerpt": "Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 5) A video introduction to Datasette Agent , the AI assistant for Datasette that can help analyze and explore data held in a SQLite database. This demo also shows Datasette Agent's integration with Datasette Charts , including asking the agent to add annotations to a chart to explain a gap in the visualized data. I recorded the video using the agent.datasette.io preview…",
       "version": null,
       "category": "overig",
       "score": 2,
@@ -91,7 +136,7 @@
       "isPatch": false,
       "belangrijk": false,
       "bundleKey": null,
-      "points": 474,
+      "points": 481,
       "alsoSeenAt": []
     },
     {
@@ -318,7 +363,7 @@
       "isPatch": false,
       "belangrijk": false,
       "bundleKey": null,
-      "points": 236,
+      "points": 238,
       "alsoSeenAt": []
     },
     {
@@ -1648,29 +1693,6 @@
       "tool": "simon-willison",
       "publishedAt": "2026-11-28T02:50:55.000Z",
       "excerpt": "After some extensive prototyping, I added three new chart types to Datasette Charts: • Calendar heatmaps , where density of dates over a year is represented as a heatmap calendar. • Box plots , capturing the variance of a numeric value by representing the quartiles, median, minimum and maximum values. • Active over time , which detects start / end date pairs and uses them to determine how many records were active during different time periods. Here's a…",
-      "version": null,
-      "category": "overig",
-      "score": 2,
-      "scoreReasons": [
-        "Communitybron (start op 2)",
-        "Community blijft maximaal 4, tenzij beveiliging, prijs of breaking change"
-      ],
-      "actionLine": null,
-      "priority": "community",
-      "isPatch": false,
-      "belangrijk": false,
-      "bundleKey": null,
-      "points": null,
-      "alsoSeenAt": []
-    },
-    {
-      "id": "9e4ae7f8dcf438b2",
-      "title": "datasette-charts 0.4a0",
-      "url": "https://simonwillison.net/2026/Nov/27/datasette-charts",
-      "sourceId": "simon-willison",
-      "tool": "simon-willison",
-      "publishedAt": "2026-11-27T23:57:17.000Z",
-      "excerpt": "The new datasette-charts plugin has its own plugin hook to allow other plugins to define new chart types, but I hadn't actually used it for anything yet. I had Claude Opus 5.5 build an experimental plugins just to try out the hook and it came up with a bunch of friction points in the design. This release addresses those, which should make building additional chart plugins a whole lot more ergonomic. I've also added a website for the plugin, at…",
       "version": null,
       "category": "overig",
       "score": 2,
