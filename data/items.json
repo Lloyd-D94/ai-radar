@@ -1,6 +1,121 @@
 {
-  "generatedAt": "2026-12-07T08:35:53.771Z",
+  "generatedAt": "2026-12-07T22:57:48.708Z",
   "items": [
+    {
+      "id": "6a8fb3d375a1a502",
+      "title": "A web app for running live transcription through Cohere Transcribe 2",
+      "url": "https://simonwillison.net/2026/Dec/7/transcribe-2",
+      "sourceId": "simon-willison",
+      "tool": "simon-willison",
+      "publishedAt": "2026-12-07T21:46:56.000Z",
+      "excerpt": "Cohere released their new Transcribe 2 family of speech-to-text models this morning - two models, one full-sized and one \"nano\" variant, both under the Apache 2.0 license. I had Claude Opus 5.5 help build a web app for exercising the models which upgrades them to handle live transcription. The new models score well on the Hugging Face OpenASR leaderboard . The full model is 4.32GB while the Nano model is just 933MB. Cohere are running a live demo here .…",
+      "version": null,
+      "category": "overig",
+      "score": 2,
+      "scoreReasons": [
+        "Communitybron (start op 2)",
+        "Community blijft maximaal 4, tenzij beveiliging, prijs of breaking change"
+      ],
+      "actionLine": null,
+      "priority": "community",
+      "isPatch": false,
+      "belangrijk": false,
+      "bundleKey": null,
+      "points": null,
+      "alsoSeenAt": []
+    },
+    {
+      "id": "03ca4b746f60414a",
+      "title": "v2.1.339",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.339",
+      "sourceId": "claude-code",
+      "tool": "claude-code",
+      "publishedAt": "2026-12-07T21:23:46.000Z",
+      "excerpt": "• Added Haiku 5.5 to /model on Bedrock, Vertex and Foundry • Added a prompt in the terminal before a conversation continues on a different account or organization than it started on, with options to exit, change login or continue in a copy • Added a \"don't ask again\" choice to the \"This session belongs to another account\" dialog, and CLAUDE_CODE_DISABLE_ACCOUNT_DIALOG=1 to turn the dialog off ( #113656 ) • Added Remote Control, /background and /fork to…",
+      "version": "2.1.339",
+      "category": "overig",
+      "score": 2,
+      "scoreReasons": [
+        "Secundaire bron (start op 3)",
+        "Patchrelease (−1)"
+      ],
+      "actionLine": null,
+      "priority": "secundair",
+      "isPatch": true,
+      "belangrijk": false,
+      "bundleKey": "claude-code:2026-12-07",
+      "points": null,
+      "alsoSeenAt": []
+    },
+    {
+      "id": "741fbfe45c9c8b54",
+      "title": "Block bot sign-ups and sign-ins with CAPTCHA",
+      "url": "https://docs.lovable.dev/changelog#dec-7-2026",
+      "sourceId": "lovable",
+      "tool": "lovable",
+      "publishedAt": "2026-12-07T20:24:03.000Z",
+      "excerpt": "Block bot sign-ups and sign-ins with CAPTCHA Apps on the built-in backend can now use CAPTCHA from hCaptcha or Cloudflare Turnstile to stop bots. Ask Lovable to add the check to your app's sign-up, sign-in, and password reset forms. Publish your app, then enable the CAPTCHA setting with your provider's secret key. While CAPTCHA is enabled, your backend rejects each of those requests that does not pass the check. Share a custom MCP server with your…",
+      "version": null,
+      "category": "overig",
+      "score": 3,
+      "scoreReasons": [
+        "Secundaire bron (start op 3)"
+      ],
+      "actionLine": null,
+      "priority": "secundair",
+      "isPatch": false,
+      "belangrijk": false,
+      "bundleKey": null,
+      "points": null,
+      "alsoSeenAt": []
+    },
+    {
+      "id": "15943c5b5710cd4b",
+      "title": "They are vibecoding in the field",
+      "url": "https://fig.blue/posts/they-are-vibecoding-in-the-field",
+      "sourceId": "hacker-news",
+      "tool": "hacker-news",
+      "publishedAt": "2026-12-07T17:00:54.000Z",
+      "excerpt": "",
+      "version": null,
+      "category": "overig",
+      "score": 3,
+      "scoreReasons": [
+        "Communitybron (start op 2)",
+        "Hoge community-score, 200+ punten (+1)",
+        "Community blijft maximaal 4, tenzij beveiliging, prijs of breaking change"
+      ],
+      "actionLine": null,
+      "priority": "community",
+      "isPatch": false,
+      "belangrijk": false,
+      "bundleKey": null,
+      "points": 359,
+      "alsoSeenAt": []
+    },
+    {
+      "id": "f080be85b31937b5",
+      "title": "Release v0.72.1",
+      "url": "https://github.com/google-gemini/gemini-cli/releases/tag/v0.72.1",
+      "sourceId": "gemini-cli",
+      "tool": "gemini-cli",
+      "publishedAt": "2026-12-07T09:17:40.000Z",
+      "excerpt": "• fix(patch): cherry-pick d2d10b9 to release/v0.72.0-pr-30415 to patch version v0.72.0 and create version 0.72.1 by @gemini-cli-robot in #30593",
+      "version": "0.72.1",
+      "category": "overig",
+      "score": 2,
+      "scoreReasons": [
+        "Secundaire bron (start op 3)",
+        "Patchrelease (−1)"
+      ],
+      "actionLine": null,
+      "priority": "secundair",
+      "isPatch": true,
+      "belangrijk": false,
+      "bundleKey": "gemini-cli:2026-12-07",
+      "points": null,
+      "alsoSeenAt": []
+    },
     {
       "id": "28c43d2154a2bcc2",
       "title": "LLM UI Smells & How to Avoid Them",
@@ -90,7 +205,7 @@
       "isPatch": false,
       "belangrijk": false,
       "bundleKey": null,
-      "points": 127,
+      "points": 134,
       "alsoSeenAt": []
     },
     {
@@ -160,7 +275,30 @@
       "isPatch": false,
       "belangrijk": false,
       "bundleKey": null,
-      "points": 484,
+      "points": 487,
+      "alsoSeenAt": []
+    },
+    {
+      "id": "8a856506d51e4557",
+      "title": "Grok Build 2.0.13",
+      "url": "https://grok.com/product/build/changelog#v2.0.13",
+      "sourceId": "grok-build",
+      "tool": "grok-build",
+      "publishedAt": "2026-12-05T00:00:00.000Z",
+      "excerpt": "• Tables copied from Grok paste as formatted tables into Outlook, Teams, and other apps that accept HTML • .cursor/rules/*.mdc files load by their frontmatter ( alwaysApply , globs , and description ) • Plugin install failures explain when git is missing, and that you should install git and restart Grok • /model shows newly added models when you open it, even if the cached list is a few minutes old • grok inspect and grok mcp doctor name servers from…",
+      "version": "2.0.13",
+      "category": "overig",
+      "score": 3,
+      "scoreReasons": [
+        "Prioriteitsbron (start op 4)",
+        "Patchrelease (−1)"
+      ],
+      "actionLine": null,
+      "priority": "primair",
+      "isPatch": true,
+      "belangrijk": false,
+      "bundleKey": "grok-build:2026-12-05",
+      "points": null,
       "alsoSeenAt": []
     },
     {
@@ -387,7 +525,7 @@
       "isPatch": false,
       "belangrijk": false,
       "bundleKey": null,
-      "points": 238,
+      "points": 242,
       "alsoSeenAt": []
     },
     {
@@ -1522,7 +1660,7 @@
       "isPatch": false,
       "belangrijk": false,
       "bundleKey": null,
-      "points": 1125,
+      "points": 1127,
       "alsoSeenAt": []
     },
     {
@@ -1684,29 +1822,6 @@
       "belangrijk": false,
       "bundleKey": null,
       "points": 998,
-      "alsoSeenAt": []
-    },
-    {
-      "id": "26a48ef67e2ddeb1",
-      "title": "datasette-charts-pie 0.1a0",
-      "url": "https://simonwillison.net/2026/Nov/28/datasette-charts-pie",
-      "sourceId": "simon-willison",
-      "tool": "simon-willison",
-      "publishedAt": "2026-11-28T06:28:23.000Z",
-      "excerpt": "I don't like pie charts or donut charts, so I left them out of datasette-charts - but then I needed to build a plugin to exercise the ability to add new chart types... and here we are! Here are live demos (in Datasette Lite) of Pie , Donut , Sunburst , Rose .",
-      "version": null,
-      "category": "overig",
-      "score": 2,
-      "scoreReasons": [
-        "Communitybron (start op 2)",
-        "Community blijft maximaal 4, tenzij beveiliging, prijs of breaking change"
-      ],
-      "actionLine": null,
-      "priority": "community",
-      "isPatch": false,
-      "belangrijk": false,
-      "bundleKey": null,
-      "points": null,
       "alsoSeenAt": []
     },
     {
@@ -2418,6 +2533,28 @@
       "alsoSeenAt": []
     },
     {
+      "id": "37eb64e7ef30cb15",
+      "title": "Agents Window 3.31",
+      "url": "https://grok.com/product/build/changelog#agents-window-v3.31",
+      "sourceId": "grok-build",
+      "tool": "grok-build",
+      "publishedAt": "2026-11-20T00:00:00.000Z",
+      "excerpt": "• Share a Project with teammates on a team account from Invite at the top of the Project; each person who accepts gets their own chat, and everyone's agents share the Project's context, as the Projects guide explains • New Projects always start on a tracked task list, and the coordinator sorts tasks by a description of when each status applies, writing one itself when a status has none • A Project's Library opens in its own tab in the right panel, so…",
+      "version": null,
+      "category": "overig",
+      "score": 4,
+      "scoreReasons": [
+        "Prioriteitsbron (start op 4)"
+      ],
+      "actionLine": null,
+      "priority": "primair",
+      "isPatch": false,
+      "belangrijk": false,
+      "bundleKey": null,
+      "points": null,
+      "alsoSeenAt": []
+    },
+    {
       "id": "f3d370a5121afbf2",
       "title": "v2.1.329",
       "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.329",
@@ -2560,7 +2697,7 @@
       "sourceId": "claude-code",
       "tool": "claude-code",
       "publishedAt": "2026-11-19T01:14:04.000Z",
-      "excerpt": "• Added auto mode for Claude Opus 4.6 and Sonnet 4.6 on Amazon Bedrock, Google Cloud's Agent Platform, Microsoft Foundry and Claude apps gateway; interactive sessions with no permission mode start in it • Added \"onFailure\": \"block\" for mcp_tool hooks, as for command and HTTP hooks: a hook whose call fails blocks the action • Added a warning when a message from a session that skips permission prompts may be held and dropped by a cloud session • Added a…",
+      "excerpt": "- Added auto mode for Claude Opus 4.6 and Sonnet 4.6 on Amazon Bedrock, Google Cloud's Agent Platform, Microsoft Foundry and Claude apps gateway; interactive sessions with no permission mode start in it - Added `\"onFailure\": \"block\"` for `mcp_tool` hooks, as for command and HTTP hooks: a hook whose call fails blocks the action - Added a warning when a message from a session that skips permission prompts may be held and dropped by a cloud session - Added…",
       "version": "2.1.328",
       "category": "overig",
       "score": 2,
@@ -3174,6 +3311,29 @@
       ],
       "actionLine": null,
       "priority": "secundair",
+      "isPatch": false,
+      "belangrijk": false,
+      "bundleKey": null,
+      "points": null,
+      "alsoSeenAt": []
+    },
+    {
+      "id": "568b6f2d7d115845",
+      "title": "Grok Build for iOS 1.19.0",
+      "url": "https://grok.com/product/build/changelog#ios-v1.19.0",
+      "sourceId": "grok-build",
+      "tool": "grok-build",
+      "publishedAt": "2026-11-17T00:00:00.000Z",
+      "excerpt": "• A Project's chat shows a Tasks pill with the number of open tasks; tap it for the Project's tracked tasks grouped by status • The Working pill in a Project's chat shows working dots while workers run, and Input Needed when one needs you • Voice calls follow you to Project workers, confirm a task only after it's sent, and say why when a new agent can't start • When you or an admin has turned voice chat off, the app, Siri, and CarPlay no longer offer a…",
+      "version": "1.19.0",
+      "category": "overig",
+      "score": 5,
+      "scoreReasons": [
+        "Prioriteitsbron (start op 4)",
+        "Stabiele release, geen patch (+1)"
+      ],
+      "actionLine": null,
+      "priority": "primair",
       "isPatch": false,
       "belangrijk": false,
       "bundleKey": null,
@@ -4488,6 +4648,50 @@
       ]
     },
     {
+      "id": "7279450e0751bdd2",
+      "title": "Origin, week of Nov 9",
+      "url": "https://grok.com/product/build/changelog#origin-v2026-11-09",
+      "sourceId": "grok-build",
+      "tool": "grok-build",
+      "publishedAt": "2026-11-09T00:00:00.000Z",
+      "excerpt": "• Secret scanning on push flags only secrets you add, not ones already in the repository, such as in a moved or copied file • Repository admins can rename a repository from Settings > Advanced unless GitHub is its source of truth, and old links, clones, and API calls keep redirecting • Manage the SSH keys you clone and push with from My settings, and admins find team SSH certificate authorities and the IP allowlist under Security • Repository admins can…",
+      "version": null,
+      "category": "overig",
+      "score": 4,
+      "scoreReasons": [
+        "Prioriteitsbron (start op 4)"
+      ],
+      "actionLine": null,
+      "priority": "primair",
+      "isPatch": false,
+      "belangrijk": false,
+      "bundleKey": null,
+      "points": null,
+      "alsoSeenAt": []
+    },
+    {
+      "id": "bf96fb6c3cb6e551",
+      "title": "Grok Build web, week of Nov 9",
+      "url": "https://grok.com/product/build/changelog#web-v2026-11-09",
+      "sourceId": "grok-build",
+      "tool": "grok-build",
+      "publishedAt": "2026-11-09T00:00:00.000Z",
+      "excerpt": "• Admins can limit which MCP servers each cloud agent environment can use, listed one per line as a URL, hostname pattern, or command, or turn them all off, from the environment's page, as environment management explains • Each environment has its own Secrets page, Edit dialogs for its name, staleness threshold, and install timeout, and a Promote to team button • Cloud Agents open a pull request for every run, multi-model runs included, unless you turn…",
+      "version": null,
+      "category": "overig",
+      "score": 4,
+      "scoreReasons": [
+        "Prioriteitsbron (start op 4)"
+      ],
+      "actionLine": null,
+      "priority": "primair",
+      "isPatch": false,
+      "belangrijk": false,
+      "bundleKey": null,
+      "points": null,
+      "alsoSeenAt": []
+    },
+    {
       "id": "73af65b638452baf",
       "title": "Connect your app to PayPal",
       "url": "https://docs.lovable.dev/changelog#nov-8-2026",
@@ -4606,30 +4810,6 @@
           "title": "Grok Build 1.0.79"
         }
       ]
-    },
-    {
-      "id": "10bdc73097cfd238",
-      "title": "Claude Code's \"Don't Ask Again\" exposes passwords in 1,122 public GitHub files",
-      "url": "https://apiiro.com/blog/coding-agents-leaking-secrets-github-dont-ask-again",
-      "sourceId": "hacker-news",
-      "tool": "hacker-news",
-      "publishedAt": "2026-11-07T20:45:32.000Z",
-      "excerpt": "",
-      "version": null,
-      "category": "overig",
-      "score": 3,
-      "scoreReasons": [
-        "Communitybron (start op 2)",
-        "Hoge community-score, 200+ punten (+1)",
-        "Community blijft maximaal 4, tenzij beveiliging, prijs of breaking change"
-      ],
-      "actionLine": null,
-      "priority": "community",
-      "isPatch": false,
-      "belangrijk": false,
-      "bundleKey": null,
-      "points": 629,
-      "alsoSeenAt": []
     },
     {
       "id": "c7d54ca29ffdbfac",
@@ -5357,28 +5537,6 @@
       "alsoSeenAt": []
     },
     {
-      "id": "7552c98414020623",
-      "title": "Events & hooks for your workspace",
-      "url": "https://docs.lovable.dev/changelog#oct-27-2026",
-      "sourceId": "lovable",
-      "tool": "lovable",
-      "publishedAt": "2026-10-28T21:34:43.000Z",
-      "excerpt": "Workspace admins and owners on Business and Enterprise plans can now extend their workspace with their own services using Events & Hooks . Events notify your HTTPS endpoint when a project is created, published, transferred to another workspace, or deleted. Hooks let your endpoint allow or block an action first, such as checking a message sent in a project's chat for sensitive data before Lovable processes it. Find it in your workspace settings. You can…",
-      "version": null,
-      "category": "overig",
-      "score": 3,
-      "scoreReasons": [
-        "Secundaire bron (start op 3)"
-      ],
-      "actionLine": null,
-      "priority": "secundair",
-      "isPatch": false,
-      "belangrijk": false,
-      "bundleKey": null,
-      "points": null,
-      "alsoSeenAt": []
-    },
-    {
       "id": "af8e72e013cbe8cf",
       "title": "Route and orchestrate models with GitHub Copilot Fusion",
       "url": "https://github.blog/changelog/2026-10-28-route-and-orchestrate-models-with-github-copilot-fusion",
@@ -5709,35 +5867,6 @@
       "bundleKey": null,
       "points": null,
       "alsoSeenAt": []
-    },
-    {
-      "id": "1c99841c3ffa0b43",
-      "title": "Grok Build 1.0.68",
-      "url": "https://releasebot.io/updates/xai#grok-build-1-0-68",
-      "sourceId": "releasebot-xai",
-      "tool": "grok-build",
-      "publishedAt": "2026-10-26T00:00:00.000Z",
-      "excerpt": "• Worktree create and fork now list files that could not be copied and any mode changes that were lost • Vim navigation is now one setting, [keys] vim (off or nav), also set with /vim-mode; the older [ui] vim_mode still works • Terminal theme now draws a subtle band behind your prompts using the colors your terminal reports • Mode-switch toast now shows the mode name (Agent, Plan, Ask) in the color of that mode • Change-directory picker (Ctrl+L on the…",
-      "version": "1.0.68",
-      "category": "overig",
-      "score": 3,
-      "scoreReasons": [
-        "Prioriteitsbron (start op 4)",
-        "Patchrelease (−1)"
-      ],
-      "actionLine": null,
-      "priority": "primair",
-      "isPatch": true,
-      "belangrijk": false,
-      "bundleKey": "grok-build:2026-10-26",
-      "points": null,
-      "alsoSeenAt": [
-        {
-          "sourceId": "grok-build",
-          "url": "https://grok.com/product/build/changelog#v1.0.68",
-          "title": "Grok Build 1.0.68"
-        }
-      ]
     },
     {
       "id": "97c5df49eed3f0cf",
@@ -6078,29 +6207,6 @@
       "isPatch": false,
       "belangrijk": false,
       "bundleKey": null,
-      "points": null,
-      "alsoSeenAt": []
-    },
-    {
-      "id": "637ddeb38167e8ce",
-      "title": "v2.1.304",
-      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.304",
-      "sourceId": "claude-code",
-      "tool": "claude-code",
-      "publishedAt": "2026-10-19T21:34:39.000Z",
-      "excerpt": "- Added a transcript line when a plugin that runs first skips one of your mod's hooks, naming the event and the plugin - Added `decider: \"person\"` to a mod's `tool.check` answer: only the permission dialog or a host's callback can approve the ask, and it is refused with the mod's reason where nobody can be asked - Added `e.isReadOnly` to a mod's `tool.check` event, set when the tool call is read-only - Added `/auto-mode-setup`: a guided setup that reads…",
-      "version": "2.1.304",
-      "category": "overig",
-      "score": 2,
-      "scoreReasons": [
-        "Secundaire bron (start op 3)",
-        "Patchrelease (−1)"
-      ],
-      "actionLine": null,
-      "priority": "secundair",
-      "isPatch": true,
-      "belangrijk": false,
-      "bundleKey": "claude-code:2026-10-19",
       "points": null,
       "alsoSeenAt": []
     },
