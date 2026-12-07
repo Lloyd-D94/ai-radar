@@ -1,6 +1,30 @@
 {
-  "generatedAt": "2026-12-07T00:19:37.226Z",
+  "generatedAt": "2026-12-07T08:35:53.771Z",
   "items": [
+    {
+      "id": "28c43d2154a2bcc2",
+      "title": "LLM UI Smells & How to Avoid Them",
+      "url": "https://simonwillison.net/2026/Dec/7/llm-ui-smells",
+      "sourceId": "simon-willison",
+      "tool": "simon-willison",
+      "publishedAt": "2026-12-07T05:33:18.000Z",
+      "excerpt": "Everyone is familiar with the tells of LLM-generated text - \"worth naming\", \"No X, no Y\", \"that's why X mattered\", etc . The more you lean into tools like Claude to help with UI design the more you start to notice the tells that show up in that context as well. Taylor Finley collected a bunch of these in this handy Gist. There are plenty that I've encountered in my own experiments : • Monospace \"Eyebrows\" & Tactical Furniture - those weird little ALL…",
+      "version": null,
+      "category": "tutorial",
+      "score": 1,
+      "scoreReasons": [
+        "Communitybron (start op 2)",
+        "Tutorial of gids (−1)",
+        "Community blijft maximaal 4, tenzij beveiliging, prijs of breaking change"
+      ],
+      "actionLine": null,
+      "priority": "community",
+      "isPatch": false,
+      "belangrijk": false,
+      "bundleKey": null,
+      "points": null,
+      "alsoSeenAt": []
+    },
     {
       "id": "e905cdda43e51be5",
       "title": "Multiplayer Agents Everywhere you Work",
@@ -66,7 +90,7 @@
       "isPatch": false,
       "belangrijk": false,
       "bundleKey": null,
-      "points": 126,
+      "points": 127,
       "alsoSeenAt": []
     },
     {
@@ -136,7 +160,7 @@
       "isPatch": false,
       "belangrijk": false,
       "bundleKey": null,
-      "points": 481,
+      "points": 484,
       "alsoSeenAt": []
     },
     {
@@ -1670,29 +1694,6 @@
       "tool": "simon-willison",
       "publishedAt": "2026-11-28T06:28:23.000Z",
       "excerpt": "I don't like pie charts or donut charts, so I left them out of datasette-charts - but then I needed to build a plugin to exercise the ability to add new chart types... and here we are! Here are live demos (in Datasette Lite) of Pie , Donut , Sunburst , Rose .",
-      "version": null,
-      "category": "overig",
-      "score": 2,
-      "scoreReasons": [
-        "Communitybron (start op 2)",
-        "Community blijft maximaal 4, tenzij beveiliging, prijs of breaking change"
-      ],
-      "actionLine": null,
-      "priority": "community",
-      "isPatch": false,
-      "belangrijk": false,
-      "bundleKey": null,
-      "points": null,
-      "alsoSeenAt": []
-    },
-    {
-      "id": "2d2735a204cee46e",
-      "title": "datasette-charts 0.5a0",
-      "url": "https://simonwillison.net/2026/Nov/28/datasette-charts",
-      "sourceId": "simon-willison",
-      "tool": "simon-willison",
-      "publishedAt": "2026-11-28T02:50:55.000Z",
-      "excerpt": "After some extensive prototyping, I added three new chart types to Datasette Charts: • Calendar heatmaps , where density of dates over a year is represented as a heatmap calendar. • Box plots , capturing the variance of a numeric value by representing the quartiles, median, minimum and maximum values. • Active over time , which detects start / end date pairs and uses them to determine how many records were active during different time periods. Here's a…",
       "version": null,
       "category": "overig",
       "score": 2,
