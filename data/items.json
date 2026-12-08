@@ -1,6 +1,299 @@
 {
-  "generatedAt": "2026-12-08T10:59:39.542Z",
+  "generatedAt": "2026-12-08T23:37:03.672Z",
   "items": [
+    {
+      "id": "224620cc20888f0d",
+      "title": "Release v0.73.0",
+      "url": "https://github.com/google-gemini/gemini-cli/releases/tag/v0.73.0",
+      "sourceId": "gemini-cli",
+      "tool": "gemini-cli",
+      "publishedAt": "2026-12-08T22:45:44.000Z",
+      "excerpt": "• Changelog for v0.71.0 by @gemini-cli-robot in #30426 • chore(release): bump version to 0.73.0-nightly.20261123.gaafdfdfb5 by @gemini-cli-robot in #30428 • fix(core): quote IDE CLI command path on Windows for cmd.exe by @urielefrenvirtusa in #30390 • fix(core): normalize hook command names with leading environment variable assignments by @jesussamuel-byte in #30448 • fix(core): inspect shell wrapper variants for command substitution and policy checks by…",
+      "version": "0.73.0",
+      "category": "overig",
+      "score": 4,
+      "scoreReasons": [
+        "Secundaire bron (start op 3)",
+        "Stabiele release, geen patch (+1)"
+      ],
+      "actionLine": null,
+      "priority": "secundair",
+      "isPatch": false,
+      "belangrijk": false,
+      "bundleKey": null,
+      "points": null,
+      "alsoSeenAt": []
+    },
+    {
+      "id": "68e237af4f7af05a",
+      "title": "Earshot: speech to text that stays on your device",
+      "url": "https://simonwillison.net/2026/Dec/8/earshot",
+      "sourceId": "simon-willison",
+      "tool": "simon-willison",
+      "publishedAt": "2026-12-08T22:38:00.000Z",
+      "excerpt": "Earshot: speech to text that stays on your device I wrote about Cohere Transcript 2 Nano yesterday, and how I was able to get it working for real time transcription on my Mac. That model is still 933MB though, so too big to comfortably run in WebAssembly in a browser... ... or so I thought. Robert Wittams used Opus 5.5 to help port the model to ONNX and quantiz it to 4 bits, reducing it in size to ~290 MB. They he got it working in a browser - here's the…",
+      "version": null,
+      "category": "overig",
+      "score": 2,
+      "scoreReasons": [
+        "Communitybron (start op 2)",
+        "Community blijft maximaal 4, tenzij beveiliging, prijs of breaking change"
+      ],
+      "actionLine": null,
+      "priority": "community",
+      "isPatch": false,
+      "belangrijk": false,
+      "bundleKey": null,
+      "points": null,
+      "alsoSeenAt": []
+    },
+    {
+      "id": "22011e413210fa85",
+      "title": "Dependabot self-hosted runners will require Docker 23+",
+      "url": "https://blog.github.com/changelog/2026-12-08-dependabot-will-require-docker-v23-or-higher-ga",
+      "sourceId": "copilot",
+      "tool": "copilot",
+      "publishedAt": "2026-12-08T22:21:55.000Z",
+      "excerpt": "Starting February 1, 2027, Dependabot updates on self-hosted runners using Docker will require Docker Engine 23.0.0 or higher (released February 2023). If you manually pull Dependabot images for an air-gapped instance, that machine must also run Docker 23.0.0 or higher. Dependabot self-hosted jobs on older Docker versions will fail once the requirement takes effect. Check the Docker Engine version on your runners and upgrade if needed. If you use Actions…",
+      "version": null,
+      "category": "overig",
+      "score": 3,
+      "scoreReasons": [
+        "Secundaire bron (start op 3)"
+      ],
+      "actionLine": null,
+      "priority": "secundair",
+      "isPatch": false,
+      "belangrijk": false,
+      "bundleKey": null,
+      "points": null,
+      "alsoSeenAt": []
+    },
+    {
+      "id": "f1ebec7dc1c05ced",
+      "title": "v2.1.340",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.340",
+      "sourceId": "claude-code",
+      "tool": "claude-code",
+      "publishedAt": "2026-12-08T22:05:51.000Z",
+      "excerpt": "• Added lockedEffortLevel to managed settings, so admins can lock the effort level for their organization • Added Google sign-in in /login for organizations that use Vertex AI and are managed in Anthropic's Enterprise Admin Console; it's used instead of your own gcloud credentials • Added warnings when a plugin that your organization set up can't be installed, and when claude -p can't save its transcript • Gateway: Added managed.require_loaded_settings ,…",
+      "version": "2.1.340",
+      "category": "overig",
+      "score": 2,
+      "scoreReasons": [
+        "Secundaire bron (start op 3)",
+        "Patchrelease (−1)"
+      ],
+      "actionLine": null,
+      "priority": "secundair",
+      "isPatch": true,
+      "belangrijk": false,
+      "bundleKey": "claude-code:2026-12-08",
+      "points": null,
+      "alsoSeenAt": []
+    },
+    {
+      "id": "4aa5f2d170a8419b",
+      "title": "Dependabot alerts now pause on inactive repositories",
+      "url": "https://blog.github.com/changelog/2026-12-08-dependabot-alerts-on-inactive-repos-on-github-com-move-to-cold-storage-ga",
+      "sourceId": "copilot",
+      "tool": "copilot",
+      "publishedAt": "2026-12-08T21:56:45.000Z",
+      "excerpt": "GitHub now turns off Dependabot alerts on most repositories with no activity in the past year. Their existing alerts are archived, not deleted, and you can restore them at any time. With vulnerability discovery and alert volume growing quickly, this keeps Dependabot fast and reliable for the repositories you’re actively developing. • Pushing to any branch or tag • Creating the repository • Turning on Dependabot alerts Any push to the repository…",
+      "version": null,
+      "category": "overig",
+      "score": 3,
+      "scoreReasons": [
+        "Secundaire bron (start op 3)"
+      ],
+      "actionLine": null,
+      "priority": "secundair",
+      "isPatch": false,
+      "belangrijk": false,
+      "bundleKey": null,
+      "points": null,
+      "alsoSeenAt": []
+    },
+    {
+      "id": "554d2ac6315c9f1b",
+      "title": "Manage custom pattern dry runs via REST API",
+      "url": "https://blog.github.com/changelog/2026-12-08-manage-custom-pattern-dry-runs-via-rest-api",
+      "sourceId": "copilot",
+      "tool": "copilot",
+      "publishedAt": "2026-12-08T21:56:25.000Z",
+      "excerpt": "You can now start, monitor, and request cancellation of secret scanning custom pattern dry runs with the REST API. A single request dry runs up to 100 unpublished custom patterns. If any pattern fails validation, the batch doesn't start. Organization dry runs scan all eligible repositories or up to 10 that you select. Enterprise dry runs require 1 to 10 selected eligible repositories. Repositories must have secret scanning enabled. Per-pattern results…",
+      "version": null,
+      "category": "nieuwe-functie",
+      "score": 4,
+      "scoreReasons": [
+        "Secundaire bron (start op 3)",
+        "Nieuwe functie volgens de brontekst (+1)"
+      ],
+      "actionLine": "De bron: “you can now start, monitor, and request cancellation of secret scanning custom pattern dry runs with the REST API.”",
+      "priority": "secundair",
+      "isPatch": false,
+      "belangrijk": false,
+      "bundleKey": null,
+      "points": null,
+      "alsoSeenAt": []
+    },
+    {
+      "id": "17a567a90b20d27a",
+      "title": "Secret scanning for GitHub Actions workflow logs is generally available",
+      "url": "https://blog.github.com/changelog/2026-12-08-secret-scanning-alerts-for-github-actions-workflow-logs",
+      "sourceId": "copilot",
+      "tool": "copilot",
+      "publishedAt": "2026-12-08T21:48:06.000Z",
+      "excerpt": "Secret scanning alerts for GitHub Actions workflow logs are now generally available. They flag supported secrets exposed in workflow logs, in addition to the masking that Actions already applies. When a workflow run completes, secret scanning checks its logs for supported provider patterns and creates alerts in your repository. Filter your repository's secret scanning alerts by location:actions-logs to find them. Alerts don't remove credentials from…",
+      "version": null,
+      "category": "nieuwe-functie",
+      "score": 4,
+      "scoreReasons": [
+        "Secundaire bron (start op 3)",
+        "Nieuwe functie volgens de brontekst (+1)"
+      ],
+      "actionLine": null,
+      "priority": "secundair",
+      "isPatch": false,
+      "belangrijk": false,
+      "bundleKey": null,
+      "points": null,
+      "alsoSeenAt": []
+    },
+    {
+      "id": "433f47f5a4e54e3c",
+      "title": "New Lightfield detector, fewer Google false positives",
+      "url": "https://blog.github.com/changelog/2026-12-08-secret-scanning-adds-lightfield-cuts-google-false-positives-ga",
+      "sourceId": "copilot",
+      "tool": "copilot",
+      "publishedAt": "2026-12-08T19:32:08.000Z",
+      "excerpt": "This update expands secret scanning's detection coverage: • New detector: Lightfield secrets are now detected. • Fewer false positives: Google detectors include additional false-positive filtering. Secret scanning now automatically detects the following new secret type in your repositories. Partner secrets are automatically reported to the secret issuer when found in public repositories through the secret scanning partnership program . User secrets…",
+      "version": null,
+      "category": "overig",
+      "score": 3,
+      "scoreReasons": [
+        "Secundaire bron (start op 3)"
+      ],
+      "actionLine": null,
+      "priority": "secundair",
+      "isPatch": false,
+      "belangrijk": false,
+      "bundleKey": null,
+      "points": null,
+      "alsoSeenAt": []
+    },
+    {
+      "id": "0b9d43594c102791",
+      "title": "Quoting Anthropic",
+      "url": "https://simonwillison.net/2026/Dec/8/anthropic",
+      "sourceId": "simon-willison",
+      "tool": "simon-willison",
+      "publishedAt": "2026-12-08T19:17:25.000Z",
+      "excerpt": "Starting today, our Usage Policy will prohibit using Claude to develop novel or improved methods to break widely used cryptography, or to solve the mathematical problems its security relies on. &mdash; Anthropic , Updates to our Usage Policy and cyber safeguards for cryptanalysis",
+      "version": null,
+      "category": "overig",
+      "score": 2,
+      "scoreReasons": [
+        "Communitybron (start op 2)",
+        "Community blijft maximaal 4, tenzij beveiliging, prijs of breaking change"
+      ],
+      "actionLine": null,
+      "priority": "community",
+      "isPatch": false,
+      "belangrijk": false,
+      "bundleKey": null,
+      "points": null,
+      "alsoSeenAt": []
+    },
+    {
+      "id": "ed1489c8631c87b3",
+      "title": "Scaling a coordinated response to critical vulnerabilities",
+      "url": "https://openai.com/index/vulnerability-response-with-ai",
+      "sourceId": "openai-news",
+      "tool": "openai",
+      "publishedAt": "2026-12-08T18:00:00.000Z",
+      "excerpt": "Learn how OpenAI uses Codex to coordinate vulnerability response, assess risks across software products, and test defenses before patches are available.",
+      "version": null,
+      "category": "overig",
+      "score": 3,
+      "scoreReasons": [
+        "Secundaire bron (start op 3)"
+      ],
+      "actionLine": null,
+      "priority": "secundair",
+      "isPatch": false,
+      "belangrijk": false,
+      "bundleKey": null,
+      "points": null,
+      "alsoSeenAt": []
+    },
+    {
+      "id": "f58d010746dbdb64",
+      "title": "Copilot Fusion",
+      "url": "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost",
+      "sourceId": "hacker-news",
+      "tool": "hacker-news",
+      "publishedAt": "2026-12-08T17:50:55.000Z",
+      "excerpt": "",
+      "version": null,
+      "category": "overig",
+      "score": 2,
+      "scoreReasons": [
+        "Communitybron (start op 2)",
+        "Community blijft maximaal 4, tenzij beveiliging, prijs of breaking change"
+      ],
+      "actionLine": null,
+      "priority": "community",
+      "isPatch": false,
+      "belangrijk": false,
+      "bundleKey": null,
+      "points": 138,
+      "alsoSeenAt": []
+    },
+    {
+      "id": "6e720a665ec56d08",
+      "title": "Perplexity builds and secures AI search with Codex and Daybreak",
+      "url": "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex",
+      "sourceId": "openai-news",
+      "tool": "openai",
+      "publishedAt": "2026-12-08T08:00:00.000Z",
+      "excerpt": "See how Perplexity users complete complex tasks with GPT-6 Astra and GPT-6 Sol, while its engineers build software with Codex and Daybreak.",
+      "version": null,
+      "category": "overig",
+      "score": 3,
+      "scoreReasons": [
+        "Secundaire bron (start op 3)"
+      ],
+      "actionLine": null,
+      "priority": "secundair",
+      "isPatch": false,
+      "belangrijk": false,
+      "bundleKey": null,
+      "points": null,
+      "alsoSeenAt": []
+    },
+    {
+      "id": "9d9823e93f22dcd6",
+      "title": "Millennium expands access to OpenAI models and expertise",
+      "url": "https://openai.com/index/millennium-expands-openai-access",
+      "sourceId": "openai-news",
+      "tool": "openai",
+      "publishedAt": "2026-12-08T05:00:00.000Z",
+      "excerpt": "Millennium is expanding access to ChatGPT and Codex under a multiyear agreement. OpenAI engineers will continue working with the investment firm’s teams.",
+      "version": null,
+      "category": "overig",
+      "score": 3,
+      "scoreReasons": [
+        "Secundaire bron (start op 3)"
+      ],
+      "actionLine": null,
+      "priority": "secundair",
+      "isPatch": false,
+      "belangrijk": false,
+      "bundleKey": null,
+      "points": null,
+      "alsoSeenAt": []
+    },
     {
       "id": "7945d83fb147ec41",
       "title": "The LLM CLI tool with reasoning, OpenAI endpoints, and integration with Datasette (Datasette Advent Day 7)",
@@ -113,7 +406,7 @@
       "isPatch": false,
       "belangrijk": false,
       "bundleKey": null,
-      "points": 577,
+      "points": 677,
       "alsoSeenAt": []
     },
     {
@@ -321,7 +614,7 @@
       "isPatch": false,
       "belangrijk": false,
       "bundleKey": null,
-      "points": 487,
+      "points": 489,
       "alsoSeenAt": []
     },
     {
@@ -1189,7 +1482,7 @@
       "sourceId": "gemini-cli",
       "tool": "gemini-cli",
       "publishedAt": "2026-12-02T05:40:47.000Z",
-      "excerpt": "• Changelog for v0.70.0 by @gemini-cli-robot in #30380 • fix(core): handle nested .gitignore negations under dir/** patterns by @urielefrenvirtusa in #30370 • fix(cli): expand Windows home-relative paths using tilde and backslash by @urielefrenvirtusa in #30376 • fix(cli): resume most recently active session instead of most recently started by @urielefrenvirtusa in #30389 • fix(a2a-server): enforce bearer token authentication and request input validation…",
+      "excerpt": "* Changelog for v0.70.0 by @gemini-cli-robot in https://github.com/google-gemini/gemini-cli/pull/30380 * fix(core): handle nested .gitignore negations under dir/** patterns by @urielefrenvirtusa in https://github.com/google-gemini/gemini-cli/pull/30370 * fix(cli): expand Windows home-relative paths using tilde and backslash by @urielefrenvirtusa in https://github.com/google-gemini/gemini-cli/pull/30376 * fix(cli): resume most recently active session…",
       "version": "0.72.0",
       "category": "overig",
       "score": 4,
@@ -1481,30 +1774,6 @@
       "alsoSeenAt": []
     },
     {
-      "id": "237a347245eb6605",
-      "title": "datasette 1.0a45",
-      "url": "https://simonwillison.net/2026/Dec/1/datasette",
-      "sourceId": "simon-willison",
-      "tool": "simon-willison",
-      "publishedAt": "2026-12-01T00:04:32.000Z",
-      "excerpt": "This alpha introduces a major new feature: many-to-many relationship display and editing across both tables and row pages. The documentation has details and screenshots, or you can watch a demo video in the PR for the new feature . Here's what it looks like on a table:",
-      "version": null,
-      "category": "nieuwe-functie",
-      "score": 3,
-      "scoreReasons": [
-        "Communitybron (start op 2)",
-        "Nieuwe functie volgens de brontekst (+1)",
-        "Community blijft maximaal 4, tenzij beveiliging, prijs of breaking change"
-      ],
-      "actionLine": null,
-      "priority": "community",
-      "isPatch": false,
-      "belangrijk": false,
-      "bundleKey": null,
-      "points": null,
-      "alsoSeenAt": []
-    },
-    {
       "id": "b0183b874a3ae641",
       "title": "Grok Build 2.0.6",
       "url": "https://grok.com/product/build/changelog#v2.0.6",
@@ -1619,29 +1888,6 @@
       "alsoSeenAt": []
     },
     {
-      "id": "dd91bbeb33a53508",
-      "title": "Week Progress",
-      "url": "https://simonwillison.net/2026/Nov/30/week-progress",
-      "sourceId": "simon-willison",
-      "tool": "simon-willison",
-      "publishedAt": "2026-11-30T19:57:27.000Z",
-      "excerpt": "Another extremely specific tool: my Anthropic subscription limits reset every Wednesday at 11am, but Claude Code reports quotas in terms of percentages. I'm currently 72% of the way through my allowance and it's Monday at 2:30pm - so I built this tool to visualize my progress through the week as a percentage that I can compare with my Anthropic allowance.",
-      "version": null,
-      "category": "overig",
-      "score": 2,
-      "scoreReasons": [
-        "Communitybron (start op 2)",
-        "Community blijft maximaal 4, tenzij beveiliging, prijs of breaking change"
-      ],
-      "actionLine": null,
-      "priority": "community",
-      "isPatch": false,
-      "belangrijk": false,
-      "bundleKey": null,
-      "points": null,
-      "alsoSeenAt": []
-    },
-    {
       "id": "2df469a5c36ea149",
       "title": "GitHub Code Quality enablement and disablement fixes",
       "url": "https://blog.github.com/changelog/2026-11-30-github-code-quality-enablement-and-disablement-fixes",
@@ -1706,7 +1952,7 @@
       "isPatch": false,
       "belangrijk": false,
       "bundleKey": null,
-      "points": 1128,
+      "points": 1129,
       "alsoSeenAt": []
     },
     {
@@ -1821,7 +2067,7 @@
       "isPatch": false,
       "belangrijk": false,
       "bundleKey": null,
-      "points": 998,
+      "points": 999,
       "alsoSeenAt": []
     },
     {
@@ -2561,7 +2807,7 @@
       "sourceId": "claude-code",
       "tool": "claude-code",
       "publishedAt": "2026-11-19T22:14:41.000Z",
-      "excerpt": "• Added a trust dialog warning that says where a folder's hooks are declared • Added a warning in the conversation, in Claude Desktop and other non-interactive hosts, when hooks in managed settings fail to load • Added this session's scheduled tasks, /loop wakeups, the goal and this conversation's forks to /tasks ; x stops one after asking • Added a \"Server message\" row to a server's page in /mcp that shows the JSON-RPC error message of a remote HTTP MCP…",
+      "excerpt": "- Added a trust dialog warning that says where a folder's hooks are declared - Added a warning in the conversation, in Claude Desktop and other non-interactive hosts, when hooks in managed settings fail to load - Added this session's scheduled tasks, `/loop` wakeups, the goal and this conversation's forks to `/tasks`; x stops one after asking - Added a \"Server message\" row to a server's page in `/mcp` that shows the JSON-RPC error message of a remote…",
       "version": "2.1.329",
       "category": "overig",
       "score": 2,
@@ -3180,28 +3426,6 @@
       "alsoSeenAt": []
     },
     {
-      "id": "4cc1e304d76813ff",
-      "title": "Monitor GitHub Copilot activity through Microsoft Agent 365",
-      "url": "https://github.blog/changelog/2026-11-17-monitor-github-copilot-activity-through-microsoft-agent-365",
-      "sourceId": "copilot",
-      "tool": "copilot",
-      "publishedAt": "2026-11-17T18:00:59.000Z",
-      "excerpt": "Enterprises can now stream GitHub Copilot agent activity directly into Microsoft Agent 365 . This lets you bring audit data from across GitHub Copilot clients into Microsoft&rsquo;s agent control plane, where you can review Copilot activity alongside other AI workloads. • See activity across Copilot clients, including cloud agents on GitHub.com, Copilot CLI, Visual Studio Code, Visual Studio, and partner IDEs such as JetBrains and Eclipse. • Review user…",
-      "version": null,
-      "category": "overig",
-      "score": 3,
-      "scoreReasons": [
-        "Secundaire bron (start op 3)"
-      ],
-      "actionLine": null,
-      "priority": "secundair",
-      "isPatch": false,
-      "belangrijk": false,
-      "bundleKey": null,
-      "points": null,
-      "alsoSeenAt": []
-    },
-    {
       "id": "7be142154dd5bd1a",
       "title": "Track Copilot code review outcomes in Repository insights",
       "url": "https://github.blog/changelog/2026-11-17-track-copilot-code-review-outcomes-in-repository-insights",
@@ -3384,50 +3608,6 @@
       "isPatch": true,
       "belangrijk": false,
       "bundleKey": "claude-code:2026-11-16",
-      "points": null,
-      "alsoSeenAt": []
-    },
-    {
-      "id": "fd96ccdd509bd958",
-      "title": "GitHub Copilot weekly releases — November 9",
-      "url": "https://github.blog/changelog/2026-11-16-github-copilot-weekly-releases-november-9",
-      "sourceId": "copilot",
-      "tool": "copilot",
-      "publishedAt": "2026-11-16T21:34:53.000Z",
-      "excerpt": "This week, bring GitHub Enterprise Server repositories into the Copilot app and see which agent sessions need you first in VS Code. You can also try two new models, Claude Fable 5.2 and Gemini 4 Carbon. • Claude Fable 5.2 is available to Copilot Pro+, Max, Business, and Enterprise users. It requires data retention by default, and Copilot Business and Enterprise administrators must turn on its policy, which is off by default. Learn more about Claude Fable…",
-      "version": null,
-      "category": "overig",
-      "score": 3,
-      "scoreReasons": [
-        "Secundaire bron (start op 3)"
-      ],
-      "actionLine": null,
-      "priority": "secundair",
-      "isPatch": false,
-      "belangrijk": false,
-      "bundleKey": null,
-      "points": null,
-      "alsoSeenAt": []
-    },
-    {
-      "id": "ff1caf51baeac277",
-      "title": "GitHub Copilot models deprecated on November 16, 2026",
-      "url": "https://github.blog/changelog/2026-11-16-github-copilot-models-deprecated-on-november-16-2026",
-      "sourceId": "copilot",
-      "tool": "copilot",
-      "publishedAt": "2026-11-16T20:25:20.000Z",
-      "excerpt": "As of today, November 16, 2026, we have deprecated the following models across most GitHub Copilot experiences (including Copilot Chat, inline edits, ask and agent modes, and code completions). Note that Claude Opus 4.8 is still available to individual GitHub Copilot subscribers on annual plans. These deprecations were announced on October 15, 2026 . Claude Opus 5 has been removed from the model picker but remains available for runtime refusal fallback…",
-      "version": null,
-      "category": "overig",
-      "score": 3,
-      "scoreReasons": [
-        "Secundaire bron (start op 3)"
-      ],
-      "actionLine": null,
-      "priority": "secundair",
-      "isPatch": false,
-      "belangrijk": false,
-      "bundleKey": null,
       "points": null,
       "alsoSeenAt": []
     },
@@ -4007,28 +4187,6 @@
       "alsoSeenAt": []
     },
     {
-      "id": "67672a694e389b29",
-      "title": "How Amplitude ships product improvements in 1–2 days with OpenAI",
-      "url": "https://openai.com/business/customer-stories/amplitude",
-      "sourceId": "openai-news",
-      "tool": "openai",
-      "publishedAt": "2026-11-12T20:00:00.000Z",
-      "excerpt": "Built primarily on OpenAI models, Amplitude’s proactive product agent, Wave, identifies what to build, helps teams ship changes with coding agents, and measures the impact.",
-      "version": null,
-      "category": "overig",
-      "score": 3,
-      "scoreReasons": [
-        "Secundaire bron (start op 3)"
-      ],
-      "actionLine": null,
-      "priority": "secundair",
-      "isPatch": false,
-      "belangrijk": false,
-      "bundleKey": null,
-      "points": null,
-      "alsoSeenAt": []
-    },
-    {
       "id": "fc634031254e8825",
       "title": "Replit Agent can now buy for your business and help you reach customers",
       "url": "https://replit.com/blog/replit-agent-ads-commerce",
@@ -4042,50 +4200,6 @@
       "scoreReasons": [
         "Secundaire bron (start op 3)",
         "Nieuwe functie volgens de brontekst (+1)"
-      ],
-      "actionLine": null,
-      "priority": "secundair",
-      "isPatch": false,
-      "belangrijk": false,
-      "bundleKey": null,
-      "points": null,
-      "alsoSeenAt": []
-    },
-    {
-      "id": "b9840fd67063a36a",
-      "title": "Gondola doubles revenue as its team builds more with Codex",
-      "url": "https://openai.com/business/customer-stories/gondola",
-      "sourceId": "openai-news",
-      "tool": "openai",
-      "publishedAt": "2026-11-12T12:00:00.000Z",
-      "excerpt": "Gondola helps creatives get credit and get hired, with Codex raising its lead engineer’s output by 50% and ChatGPT simplifying daily work.",
-      "version": null,
-      "category": "overig",
-      "score": 3,
-      "scoreReasons": [
-        "Secundaire bron (start op 3)"
-      ],
-      "actionLine": null,
-      "priority": "secundair",
-      "isPatch": false,
-      "belangrijk": false,
-      "bundleKey": null,
-      "points": null,
-      "alsoSeenAt": []
-    },
-    {
-      "id": "4922ca6fb0dd9299",
-      "title": "Holiday Extras is rethinking what it can build with Codex",
-      "url": "https://openai.com/business/customer-stories/holidays-extras-codex",
-      "sourceId": "openai-news",
-      "tool": "openai",
-      "publishedAt": "2026-11-12T09:30:00.000Z",
-      "excerpt": "With Codex, Holiday Extras is turning customer expertise into better apps, higher booking conversion and new possibilities for growth.",
-      "version": null,
-      "category": "overig",
-      "score": 3,
-      "scoreReasons": [
-        "Secundaire bron (start op 3)"
       ],
       "actionLine": null,
       "priority": "secundair",
@@ -4756,30 +4870,6 @@
       "belangrijk": false,
       "bundleKey": null,
       "points": null,
-      "alsoSeenAt": []
-    },
-    {
-      "id": "79a426483352990d",
-      "title": "Goldman Sachs is pulling Claude Code from its bankers and traders",
-      "url": "https://thestateofai.com/news/goldman-sachs-claude-code-traders-bankers",
-      "sourceId": "hacker-news",
-      "tool": "hacker-news",
-      "publishedAt": "2026-11-08T18:16:07.000Z",
-      "excerpt": "",
-      "version": null,
-      "category": "overig",
-      "score": 3,
-      "scoreReasons": [
-        "Communitybron (start op 2)",
-        "Hoge community-score, 200+ punten (+1)",
-        "Community blijft maximaal 4, tenzij beveiliging, prijs of breaking change"
-      ],
-      "actionLine": null,
-      "priority": "community",
-      "isPatch": false,
-      "belangrijk": false,
-      "bundleKey": null,
-      "points": 905,
       "alsoSeenAt": []
     },
     {
@@ -6117,29 +6207,6 @@
       "isPatch": false,
       "belangrijk": false,
       "bundleKey": null,
-      "points": null,
-      "alsoSeenAt": []
-    },
-    {
-      "id": "11a9e9aebb65d4c7",
-      "title": "v2.1.305",
-      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.305",
-      "sourceId": "claude-code",
-      "tool": "claude-code",
-      "publishedAt": "2026-10-20T20:46:50.000Z",
-      "excerpt": "- Added `sandbox.allowNestedUserNamespaces` so sandboxed commands on Linux can create user namespaces (Chromium, rootless podman); this lets them get around the sandbox's file protections - Added `CLAUDE_CODE_RETRY_WATCHDOG_USAGE_LIMIT_RECHECK_MS` so unattended retry mode (`CLAUDE_CODE_RETRY_WATCHDOG`) notices a usage limit that was lifted before its reset - Fixed every request failing on Vertex, Bedrock and other providers when the endpoint or a gateway…",
-      "version": "2.1.305",
-      "category": "overig",
-      "score": 2,
-      "scoreReasons": [
-        "Secundaire bron (start op 3)",
-        "Patchrelease (−1)"
-      ],
-      "actionLine": null,
-      "priority": "secundair",
-      "isPatch": true,
-      "belangrijk": false,
-      "bundleKey": "claude-code:2026-10-20",
       "points": null,
       "alsoSeenAt": []
     },
