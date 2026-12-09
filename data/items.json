@@ -1,6 +1,75 @@
 {
-  "generatedAt": "2026-12-08T23:37:03.672Z",
+  "generatedAt": "2026-12-09T11:35:00.358Z",
   "items": [
+    {
+      "id": "10a8066c7528079c",
+      "title": "datasette 1.0a48",
+      "url": "https://simonwillison.net/2026/Dec/9/datasette",
+      "sourceId": "simon-willison",
+      "tool": "simon-willison",
+      "publishedAt": "2026-12-09T05:52:48.000Z",
+      "excerpt": "Another substantial feature release for the Datasette alpha series: • A new table filter form, which now includes autocomplete search against foreign keys and common values. There's a video demo in the PR . • A much improved UI for creating restricted API tokens. I demonstrated that one in yesterday's advent calendar video. • Users with the trust-query permission can now created trusted stored queries through the web UI. Previously these could only be…",
+      "version": null,
+      "category": "overig",
+      "score": 2,
+      "scoreReasons": [
+        "Communitybron (start op 2)",
+        "Community blijft maximaal 4, tenzij beveiliging, prijs of breaking change"
+      ],
+      "actionLine": null,
+      "priority": "community",
+      "isPatch": false,
+      "belangrijk": false,
+      "bundleKey": null,
+      "points": null,
+      "alsoSeenAt": []
+    },
+    {
+      "id": "ef941f27734bd4e9",
+      "title": "0.175.0",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.175.0",
+      "sourceId": "codex",
+      "tool": "codex",
+      "publishedAt": "2026-12-09T01:53:45.000Z",
+      "excerpt": "• Run Cloud tasks from scripts with codex exec --cloud , resume existing Cloud threads, and stream results as JSON. ( #65586 ) • /diff now shows staged, unstaged, and untracked changes across the entire worktree, even from a subdirectory. ( #65094 , #65211 ) • Set tui.max_conversation_width in config.toml to limit the width of conversations and the prompt box on wide terminals. ( #65216 ) • Configure Unicode keyboard shortcuts and explore modifier…",
+      "version": "0.175.0",
+      "category": "overig",
+      "score": 4,
+      "scoreReasons": [
+        "Secundaire bron (start op 3)",
+        "Stabiele release, geen patch (+1)"
+      ],
+      "actionLine": null,
+      "priority": "secundair",
+      "isPatch": false,
+      "belangrijk": false,
+      "bundleKey": null,
+      "points": null,
+      "alsoSeenAt": []
+    },
+    {
+      "id": "a5f4f3db4ff7b76e",
+      "title": "The Datasette JSON API (Datasette Advent Day 8)",
+      "url": "https://simonwillison.net/2026/Dec/8/the-datasette-json-api",
+      "sourceId": "simon-willison",
+      "tool": "simon-willison",
+      "publishedAt": "2026-12-08T23:58:28.000Z",
+      "excerpt": "The Datasette JSON API (Datasette Advent Day 8) A video introduction to the Datasette 1.0 alpha JSON API , for both reading and modifying data. Data modifications require API keys, so I demonstrate the new interface for creating an API key that can take action on your behalf using all or a subset of your account's permissions. •",
+      "version": null,
+      "category": "overig",
+      "score": 2,
+      "scoreReasons": [
+        "Communitybron (start op 2)",
+        "Community blijft maximaal 4, tenzij beveiliging, prijs of breaking change"
+      ],
+      "actionLine": null,
+      "priority": "community",
+      "isPatch": false,
+      "belangrijk": false,
+      "bundleKey": null,
+      "points": null,
+      "alsoSeenAt": []
+    },
     {
       "id": "224620cc20888f0d",
       "title": "Release v0.73.0",
@@ -237,9 +306,10 @@
       "excerpt": "",
       "version": null,
       "category": "overig",
-      "score": 2,
+      "score": 3,
       "scoreReasons": [
         "Communitybron (start op 2)",
+        "Hoge community-score, 200+ punten (+1)",
         "Community blijft maximaal 4, tenzij beveiliging, prijs of breaking change"
       ],
       "actionLine": null,
@@ -247,7 +317,7 @@
       "isPatch": false,
       "belangrijk": false,
       "bundleKey": null,
-      "points": 138,
+      "points": 203,
       "alsoSeenAt": []
     },
     {
@@ -291,6 +361,30 @@
       "isPatch": false,
       "belangrijk": false,
       "bundleKey": null,
+      "points": null,
+      "alsoSeenAt": []
+    },
+    {
+      "id": "3fee02d1aa9e0915",
+      "title": "datasette 0.65.7",
+      "url": "https://simonwillison.net/2026/Dec/8/datasette",
+      "sourceId": "simon-willison",
+      "tool": "simon-willison",
+      "publishedAt": "2026-12-08T03:34:43.000Z",
+      "excerpt": "• Fixed an exception caused by a POST to a non-write canned query. ( #3172 )",
+      "version": "0.65.7",
+      "category": "overig",
+      "score": 1,
+      "scoreReasons": [
+        "Communitybron (start op 2)",
+        "Patchrelease (−1)",
+        "Community blijft maximaal 4, tenzij beveiliging, prijs of breaking change"
+      ],
+      "actionLine": null,
+      "priority": "community",
+      "isPatch": true,
+      "belangrijk": false,
+      "bundleKey": "simon-willison:2026-12-08",
       "points": null,
       "alsoSeenAt": []
     },
@@ -406,7 +500,7 @@
       "isPatch": false,
       "belangrijk": false,
       "bundleKey": null,
-      "points": 677,
+      "points": 688,
       "alsoSeenAt": []
     },
     {
@@ -1704,30 +1798,6 @@
       "alsoSeenAt": []
     },
     {
-      "id": "0d7d2ed84f91dc41",
-      "title": "AT Protocol: The Spaces Public Beta is Now Live",
-      "url": "https://simonwillison.net/2026/Dec/1/at-protocol-spaces",
-      "sourceId": "simon-willison",
-      "tool": "simon-willison",
-      "publishedAt": "2026-12-01T20:48:54.000Z",
-      "excerpt": "AT Protocol: The Spaces Public Beta is Now Live Huge new feature for AT Protocol, the open protocol standard and network used by Bluesky. Up until now everything you publish on AT Protocol has been public (and extensively mirrored across the public network). This new work introduces a model for private and selectively shared data: Spaces expands the open social internet by introducing a way to build applications that let anyone share data with any group…",
-      "version": null,
-      "category": "nieuwe-functie",
-      "score": 3,
-      "scoreReasons": [
-        "Communitybron (start op 2)",
-        "Nieuwe functie volgens de brontekst (+1)",
-        "Community blijft maximaal 4, tenzij beveiliging, prijs of breaking change"
-      ],
-      "actionLine": null,
-      "priority": "community",
-      "isPatch": false,
-      "belangrijk": false,
-      "bundleKey": null,
-      "points": null,
-      "alsoSeenAt": []
-    },
-    {
       "id": "e1b22ef4770e9260",
       "title": "The GitHub command palette, rebuilt",
       "url": "https://blog.github.com/changelog/2026-12-01-a-rebuilt-command-palette-is-now-generally-available",
@@ -1744,29 +1814,6 @@
       ],
       "actionLine": null,
       "priority": "secundair",
-      "isPatch": false,
-      "belangrijk": false,
-      "bundleKey": null,
-      "points": null,
-      "alsoSeenAt": []
-    },
-    {
-      "id": "40767f2242060206",
-      "title": "Quoting Josh Dunsterville",
-      "url": "https://simonwillison.net/2026/Dec/1/josh-dunsterville",
-      "sourceId": "simon-willison",
-      "tool": "simon-willison",
-      "publishedAt": "2026-12-01T16:10:18.000Z",
-      "excerpt": "Grok Build (previously Cursor, not to be confused with the previous Grok Build, now the Grok Build terminal) by SpaceXSI (previously SpaceXAI, previously xAI, aka XAI Corp, owner of X (previously Twitter) by X Corp) by SpaceX &mdash; Josh Dunsterville , responding to Cursor is now Grok Build",
-      "version": null,
-      "category": "overig",
-      "score": 2,
-      "scoreReasons": [
-        "Communitybron (start op 2)",
-        "Community blijft maximaal 4, tenzij beveiliging, prijs of breaking change"
-      ],
-      "actionLine": null,
-      "priority": "community",
       "isPatch": false,
       "belangrijk": false,
       "bundleKey": null,
@@ -1952,7 +1999,7 @@
       "isPatch": false,
       "belangrijk": false,
       "bundleKey": null,
-      "points": 1129,
+      "points": 1130,
       "alsoSeenAt": []
     },
     {
@@ -2772,6 +2819,28 @@
       ],
       "actionLine": null,
       "priority": "secundair",
+      "isPatch": false,
+      "belangrijk": false,
+      "bundleKey": null,
+      "points": null,
+      "alsoSeenAt": []
+    },
+    {
+      "id": "3452cec8155ec571",
+      "title": "Grok Build Desktop 3.31",
+      "url": "https://grok.com/product/build/changelog#desktop-v3.31",
+      "sourceId": "grok-build",
+      "tool": "grok-build",
+      "publishedAt": "2026-11-20T00:00:00.000Z",
+      "excerpt": "• Share a Project with teammates on a team account from Invite at the top of the Project; each person who accepts gets their own chat, and everyone's agents share the Project's context, as the Projects guide explains • New Projects always start on a tracked task list, and the coordinator sorts tasks by a description of when each status applies, writing one itself when a status has none • A Project's Library opens in its own tab in the right panel, so…",
+      "version": null,
+      "category": "overig",
+      "score": 4,
+      "scoreReasons": [
+        "Prioriteitsbron (start op 4)"
+      ],
+      "actionLine": null,
+      "priority": "primair",
       "isPatch": false,
       "belangrijk": false,
       "bundleKey": null,
