@@ -1,6 +1,190 @@
 {
-  "generatedAt": "2026-12-10T18:25:04.832Z",
+  "generatedAt": "2026-12-11T10:56:30.661Z",
   "items": [
+    {
+      "id": "ab8014f10cbe9dcf",
+      "title": "Published app link for projects you can't open",
+      "url": "https://docs.lovable.dev/changelog#dec-8-2026",
+      "sourceId": "lovable",
+      "tool": "lovable",
+      "publishedAt": "2026-12-11T09:29:26.000Z",
+      "excerpt": "Published app link for projects you can't open If a project uses connections or clients you can't access , Lovable shows you a list of them instead of opening the project. For a published project, Lovable now also shows a link to the published app. You can visit the app if it's open to you, for example when it's public or published to your workspace.",
+      "version": null,
+      "category": "overig",
+      "score": 3,
+      "scoreReasons": [
+        "Secundaire bron (start op 3)"
+      ],
+      "actionLine": null,
+      "priority": "secundair",
+      "isPatch": false,
+      "belangrijk": false,
+      "bundleKey": null,
+      "points": null,
+      "alsoSeenAt": []
+    },
+    {
+      "id": "f298ad4f7ea3ce82",
+      "title": "0.177.1",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.177.1",
+      "sourceId": "codex",
+      "tool": "codex",
+      "publishedAt": "2026-12-11T05:52:49.000Z",
+      "excerpt": "Full Changelog: rust-v0.177.0...rust-v0.177.1",
+      "version": "0.177.1",
+      "category": "overig",
+      "score": 2,
+      "scoreReasons": [
+        "Secundaire bron (start op 3)",
+        "Patchrelease (−1)"
+      ],
+      "actionLine": null,
+      "priority": "secundair",
+      "isPatch": true,
+      "belangrijk": false,
+      "bundleKey": "codex:2026-12-11",
+      "points": null,
+      "alsoSeenAt": []
+    },
+    {
+      "id": "e2dc7d6c2b6f2a82",
+      "title": "0.176.1",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.176.1",
+      "sourceId": "codex",
+      "tool": "codex",
+      "publishedAt": "2026-12-11T04:46:14.000Z",
+      "excerpt": "Full Changelog: rust-v0.176.0...rust-v0.176.1",
+      "version": "0.176.1",
+      "category": "overig",
+      "score": 2,
+      "scoreReasons": [
+        "Secundaire bron (start op 3)",
+        "Patchrelease (−1)"
+      ],
+      "actionLine": null,
+      "priority": "secundair",
+      "isPatch": true,
+      "belangrijk": false,
+      "bundleKey": "codex:2026-12-11",
+      "points": null,
+      "alsoSeenAt": []
+    },
+    {
+      "id": "4eeefaf6e7b5dc99",
+      "title": "Claude tried to hide its thinking in a made-up language. A linguist decodes it",
+      "url": "https://twitter.com/echinaceous/status/2130878499208724658",
+      "sourceId": "hacker-news",
+      "tool": "hacker-news",
+      "publishedAt": "2026-12-11T01:58:35.000Z",
+      "excerpt": "",
+      "version": null,
+      "category": "overig",
+      "score": 3,
+      "scoreReasons": [
+        "Communitybron (start op 2)",
+        "Hoge community-score, 200+ punten (+1)",
+        "Community blijft maximaal 4, tenzij beveiliging, prijs of breaking change"
+      ],
+      "actionLine": null,
+      "priority": "community",
+      "isPatch": false,
+      "belangrijk": false,
+      "bundleKey": null,
+      "points": 228,
+      "alsoSeenAt": []
+    },
+    {
+      "id": "490fc3710df8175b",
+      "title": "0.177.0",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.177.0",
+      "sourceId": "codex",
+      "tool": "codex",
+      "publishedAt": "2026-12-11T00:32:06.000Z",
+      "excerpt": "• Search installed ChatGPT plugins with /plugins in Cloud and mention them using autocomplete. ( #66558 , #66567 , #66589 ) • Switch between conversations, side chats, and Command Center tasks while preserving live output and editor state. ( #66555 , #66565 , #66586 , #66599 ) • Use numeric counts such as 3w and 2dd in Vim mode, alongside new P , X , and S bindings. ( #66562 , #66588 ) • View automation review cards and task statuses in Dot…",
+      "version": "0.177.0",
+      "category": "overig",
+      "score": 4,
+      "scoreReasons": [
+        "Secundaire bron (start op 3)",
+        "Stabiele release, geen patch (+1)"
+      ],
+      "actionLine": null,
+      "priority": "secundair",
+      "isPatch": false,
+      "belangrijk": false,
+      "bundleKey": null,
+      "points": null,
+      "alsoSeenAt": []
+    },
+    {
+      "id": "9383ff8e5d104f1e",
+      "title": "v2.1.345",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.345",
+      "sourceId": "claude-code",
+      "tool": "claude-code",
+      "publishedAt": "2026-12-10T22:04:55.000Z",
+      "excerpt": "• Added a way to resume workflows that failed or that you stopped: press p in /workflows . Agents that had finished don't run again • Added Shift-click to select text in fullscreen mode without dragging. Click the start, then Shift-click the end. Works in terminals that pass Shift-clicks to Claude Code • Added a notice for subscribers that fast mode draws from usage credits: at startup when it's on, and in /fast • Added automatic model switching for…",
+      "version": "2.1.345",
+      "category": "overig",
+      "score": 2,
+      "scoreReasons": [
+        "Secundaire bron (start op 3)",
+        "Patchrelease (−1)"
+      ],
+      "actionLine": null,
+      "priority": "secundair",
+      "isPatch": true,
+      "belangrijk": false,
+      "bundleKey": "claude-code:2026-12-10",
+      "points": null,
+      "alsoSeenAt": []
+    },
+    {
+      "id": "4a4294b9a23a4dee",
+      "title": "Programmatic tool calling in GitHub Copilot",
+      "url": "https://blog.github.com/changelog/2026-12-10-programmatic-tool-calling-in-github-copilot",
+      "sourceId": "copilot",
+      "tool": "copilot",
+      "publishedAt": "2026-12-10T19:34:24.000Z",
+      "excerpt": "You can now opt in to programmatic tool calling in GitHub Copilot CLI, the GitHub Copilot app, Visual Studio Code, and the Copilot SDK, available in public preview. Instead of returning to the model after every individual tool call, the model can write a short JavaScript program that Copilot runs through the run_program tool to chain dependent calls, loop over items, filter large outputs, and return only the final result. Fewer model round trips mean…",
+      "version": null,
+      "category": "nieuwe-functie",
+      "score": 4,
+      "scoreReasons": [
+        "Secundaire bron (start op 3)",
+        "Nieuwe functie volgens de brontekst (+1)"
+      ],
+      "actionLine": "De bron: “you can now opt in to programmatic tool calling in GitHub Copilot CLI, the GitHub Copilot app, Visual Studio Code, and the Copilot SDK, available in public preview.”",
+      "priority": "secundair",
+      "isPatch": false,
+      "belangrijk": false,
+      "bundleKey": null,
+      "points": null,
+      "alsoSeenAt": []
+    },
+    {
+      "id": "edc89b5d887db383",
+      "title": "Issue artifacts are now generally available",
+      "url": "https://blog.github.com/changelog/2026-12-10-issue-artifacts-ga",
+      "sourceId": "copilot",
+      "tool": "copilot",
+      "publishedAt": "2026-12-10T18:37:50.000Z",
+      "excerpt": "Issue artifacts are now generally available, giving you a place to attach agent-generated outputs and other important context directly to an issue. By keeping plans, research, links, and visualizations alongside the work, they give coding agents richer context and teams a durable record as the work evolves. • View artifacts in full-screen mode. • Create, edit, and view HTML artifacts directly in the GitHub Copilot app. • Create an issue from a Slack…",
+      "version": null,
+      "category": "nieuwe-functie",
+      "score": 4,
+      "scoreReasons": [
+        "Secundaire bron (start op 3)",
+        "Nieuwe functie volgens de brontekst (+1)"
+      ],
+      "actionLine": null,
+      "priority": "secundair",
+      "isPatch": false,
+      "belangrijk": false,
+      "bundleKey": null,
+      "points": null,
+      "alsoSeenAt": []
+    },
     {
       "id": "7068a00a4e704bf0",
       "title": "View and remove organization access to your npm packages",
@@ -326,6 +510,28 @@
       "alsoSeenAt": []
     },
     {
+      "id": "22f504b178f1a6d6",
+      "title": "More languages, chat search, and synced chats (Grok Build Desktop 3.33)",
+      "url": "https://grok.com/product/build/changelog#desktop-v3.33",
+      "sourceId": "grok-build",
+      "tool": "grok-build",
+      "publishedAt": "2026-12-09T00:00:00.000Z",
+      "excerpt": "• Grok Build Desktop now speaks more languages, including European Portuguese and Swedish. Pick yours in Settings > General > Language, and the app switches right away. • Chats stay synced across windows. A draft you type in one window appears in the other, and messages sent from either window show up in both. • Chat search now looks at what was said in your chats, not just their titles, so you can find an old conversation by something you remember from…",
+      "version": null,
+      "category": "overig",
+      "score": 4,
+      "scoreReasons": [
+        "Prioriteitsbron (start op 4)"
+      ],
+      "actionLine": null,
+      "priority": "primair",
+      "isPatch": false,
+      "belangrijk": false,
+      "bundleKey": null,
+      "points": null,
+      "alsoSeenAt": []
+    },
+    {
       "id": "a5f4f3db4ff7b76e",
       "title": "The Datasette JSON API (Datasette Advent Day 8)",
       "url": "https://simonwillison.net/2026/Dec/8/the-datasette-json-api",
@@ -595,7 +801,7 @@
       "isPatch": false,
       "belangrijk": false,
       "bundleKey": null,
-      "points": 225,
+      "points": 226,
       "alsoSeenAt": []
     },
     {
@@ -801,7 +1007,7 @@
       "isPatch": false,
       "belangrijk": false,
       "bundleKey": null,
-      "points": 694,
+      "points": 695,
       "alsoSeenAt": []
     },
     {
@@ -2800,7 +3006,7 @@
       "sourceId": "claude-code",
       "tool": "claude-code",
       "publishedAt": "2026-11-23T21:34:41.000Z",
-      "excerpt": "• Added Code Mode support in terminal sessions on Amazon Bedrock, Google Cloud's Agent Platform, Microsoft Foundry and Claude Platform on AWS • Added oidc.groups_jsonpath to the Claude apps gateway, to read groups from the matching entries of a list of objects with a small subset of JSONPath (RFC 9535) • Added an API connectivity section to claude doctor that reports whether the API can be reached, with the HTTP status or the error, or says why it wasn't…",
+      "excerpt": "- Added Code Mode support in terminal sessions on Amazon Bedrock, Google Cloud's Agent Platform, Microsoft Foundry and Claude Platform on AWS - Added `oidc.groups_jsonpath` to the Claude apps gateway, to read groups from the matching entries of a list of objects with a small subset of JSONPath (RFC 9535) - Added an API connectivity section to `claude doctor` that reports whether the API can be reached, with the HTTP status or the error, or says why it…",
       "version": "2.1.331",
       "category": "overig",
       "score": 2,
@@ -4851,30 +5057,6 @@
       "alsoSeenAt": []
     },
     {
-      "id": "fbdf36c6d0b0b031",
-      "title": "Claude Fable 5.2 scores 65 on Artificial Analysis, highest so far",
-      "url": "https://artificialanalysis.ai/models/claude-fable-5-2",
-      "sourceId": "hacker-news",
-      "tool": "hacker-news",
-      "publishedAt": "2026-11-09T20:04:55.000Z",
-      "excerpt": "",
-      "version": null,
-      "category": "overig",
-      "score": 3,
-      "scoreReasons": [
-        "Communitybron (start op 2)",
-        "Hoge community-score, 200+ punten (+1)",
-        "Community blijft maximaal 4, tenzij beveiliging, prijs of breaking change"
-      ],
-      "actionLine": null,
-      "priority": "community",
-      "isPatch": false,
-      "belangrijk": false,
-      "bundleKey": null,
-      "points": 380,
-      "alsoSeenAt": []
-    },
-    {
       "id": "ace31f3b0bb1b6f0",
       "title": "v2.1.321",
       "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.321",
@@ -5792,28 +5974,6 @@
       "alsoSeenAt": []
     },
     {
-      "id": "3cee97c32e0ccc9e",
-      "title": "Get an email before your credits run out",
-      "url": "https://docs.lovable.dev/changelog#oct-28-2026",
-      "sourceId": "lovable",
-      "tool": "lovable",
-      "publishedAt": "2026-10-29T22:00:45.000Z",
-      "excerpt": "Workspace admins and owners now get an email when your credits are likely to run out before your monthly credits refill . The email shows the expected run-out date and the refill date, so you can add credits before the run-out date. Lovable bases the estimate on your workspace's recent Run credits usage, so credits you spend building are not part of it. Lovable sends no email while auto top-up is enabled and not paused. The Share menu in your project has…",
-      "version": null,
-      "category": "overig",
-      "score": 3,
-      "scoreReasons": [
-        "Secundaire bron (start op 3)"
-      ],
-      "actionLine": null,
-      "priority": "secundair",
-      "isPatch": false,
-      "belangrijk": false,
-      "bundleKey": null,
-      "points": null,
-      "alsoSeenAt": []
-    },
-    {
       "id": "10be109ee0bd01c4",
       "title": "0.166.0",
       "url": "https://github.com/openai/codex/releases/tag/rust-v0.166.0",
@@ -6279,29 +6439,6 @@
       "isPatch": false,
       "belangrijk": false,
       "bundleKey": null,
-      "points": null,
-      "alsoSeenAt": []
-    },
-    {
-      "id": "1f4559e41bf13b35",
-      "title": "v2.1.307",
-      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.307",
-      "sourceId": "claude-code",
-      "tool": "claude-code",
-      "publishedAt": "2026-10-21T22:17:02.000Z",
-      "excerpt": "- Added `/claude-api api-version` to move Claude API code to API version `2026-10-21` - Added the `claude_code.safety_event` OpenTelemetry event for each tool call a permission rule, auto mode, a safety check, a hook or the sandbox stopped, prompted or sent back - Fixed requests failing with a model-not-found error when `CLAUDE_CODE_DISABLE_1M_CONTEXT` is set and the model is an alias with the `[1m]` suffix, such as `opus[1m]` - Fixed the…",
-      "version": "2.1.307",
-      "category": "overig",
-      "score": 2,
-      "scoreReasons": [
-        "Secundaire bron (start op 3)",
-        "Patchrelease (−1)"
-      ],
-      "actionLine": null,
-      "priority": "secundair",
-      "isPatch": true,
-      "belangrijk": false,
-      "bundleKey": "claude-code:2026-10-21",
       "points": null,
       "alsoSeenAt": []
     },
