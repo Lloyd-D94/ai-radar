@@ -1,6 +1,52 @@
 {
-  "generatedAt": "2026-12-12T05:55:39.263Z",
+  "generatedAt": "2026-12-12T22:20:25.546Z",
   "items": [
+    {
+      "id": "5beae0da5c6e3869",
+      "title": "0.177.4",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.177.4",
+      "sourceId": "codex",
+      "tool": "codex",
+      "publishedAt": "2026-12-12T21:59:07.000Z",
+      "excerpt": "Full Changelog: rust-v0.177.3...rust-v0.177.4",
+      "version": "0.177.4",
+      "category": "overig",
+      "score": 2,
+      "scoreReasons": [
+        "Secundaire bron (start op 3)",
+        "Patchrelease (−1)"
+      ],
+      "actionLine": null,
+      "priority": "secundair",
+      "isPatch": true,
+      "belangrijk": false,
+      "bundleKey": "codex:2026-12-12",
+      "points": null,
+      "alsoSeenAt": []
+    },
+    {
+      "id": "f599b547901cf637",
+      "title": "Decision models in GitHub Copilot",
+      "url": "https://blog.github.com/changelog/2026-12-12-decision-models-in-github-copilot-cli-and-sdk",
+      "sourceId": "copilot",
+      "tool": "copilot",
+      "publishedAt": "2026-12-12T20:14:56.000Z",
+      "excerpt": "You can now programmatically use decision models in public preview across the Copilot SDK and all clients. Agents and automation workflows often need fast classification or routing calls (e.g., checking whether an issue needs escalation, picking a tool or workflow, scoring an output) without spending a full chat turn. Decision models answer structured yes-no, multiple-choice, and scoring questions with probabilities for each answer in a single pass. •…",
+      "version": null,
+      "category": "nieuwe-functie",
+      "score": 4,
+      "scoreReasons": [
+        "Secundaire bron (start op 3)",
+        "Nieuwe functie volgens de brontekst (+1)"
+      ],
+      "actionLine": "De bron: “you can now programmatically use decision models in public preview across the Copilot SDK and all clients.”",
+      "priority": "secundair",
+      "isPatch": false,
+      "belangrijk": false,
+      "bundleKey": null,
+      "points": null,
+      "alsoSeenAt": []
+    },
     {
       "id": "8c2f4a08cdb33959",
       "title": "GPT-6.3 Astra in GitHub Copilot",
@@ -342,7 +388,7 @@
       "isPatch": false,
       "belangrijk": false,
       "bundleKey": null,
-      "points": 522,
+      "points": 533,
       "alsoSeenAt": []
     },
     {
@@ -352,7 +398,7 @@
       "sourceId": "codex",
       "tool": "codex",
       "publishedAt": "2026-12-11T00:32:06.000Z",
-      "excerpt": "• Search installed ChatGPT plugins with /plugins in Cloud and mention them using autocomplete. ( #66558 , #66567 , #66589 ) • Switch between conversations, side chats, and Command Center tasks while preserving live output and editor state. ( #66555 , #66565 , #66586 , #66599 ) • Use numeric counts such as 3w and 2dd in Vim mode, alongside new P , X , and S bindings. ( #66562 , #66588 ) • View automation review cards and task statuses in Dot…",
+      "excerpt": "- Search installed ChatGPT plugins with `/plugins` in Cloud and mention them using autocomplete. (#66558, #66567, #66589) - Switch between conversations, side chats, and Command Center tasks while preserving live output and editor state. (#66555, #66565, #66586, #66599) - Use numeric counts such as `3w` and `2dd` in Vim mode, alongside new `P`, `X`, and `S` bindings. (#66562, #66588) - View automation review cards and task statuses in Dot conversations.…",
       "version": "0.177.0",
       "category": "overig",
       "score": 4,
