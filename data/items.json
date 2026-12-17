@@ -1,6 +1,188 @@
 {
-  "generatedAt": "2026-12-17T17:57:06.061Z",
+  "generatedAt": "2026-12-17T22:11:14.348Z",
   "items": [
+    {
+      "id": "166ec4b4543d2022",
+      "title": "Build native iPhone and Android apps",
+      "url": "https://docs.lovable.dev/changelog#dec-17-2026",
+      "sourceId": "lovable",
+      "tool": "lovable",
+      "publishedAt": "2026-12-17T22:06:49.000Z",
+      "excerpt": "You can now build native iPhone and Android apps with Lovable, in a new project or in a project you already have. Test it in cloud iPhone and Android simulators or on your own phone, then publish it to the App Store and Google Play. Building mobile apps is in beta. Until December 31, 2026, Lovable gives up to 20 free credits for the message that adds a mobile app to your project. The offer applies once per account, on every plan except Enterprise. Read…",
+      "version": null,
+      "category": "nieuwe-functie",
+      "score": 4,
+      "scoreReasons": [
+        "Secundaire bron (start op 3)",
+        "Nieuwe functie volgens de brontekst (+1)"
+      ],
+      "actionLine": "De bron: “you can now build native iPhone and Android apps with Lovable, in a new project or in a project you already have.”",
+      "priority": "secundair",
+      "isPatch": false,
+      "belangrijk": false,
+      "bundleKey": null,
+      "points": null,
+      "alsoSeenAt": []
+    },
+    {
+      "id": "3d5bb400c40fa503",
+      "title": "See which apps use your connections with the security map",
+      "url": "https://docs.lovable.dev/changelog#dec-16-2026",
+      "sourceId": "lovable",
+      "tool": "lovable",
+      "publishedAt": "2026-12-17T22:06:49.000Z",
+      "excerpt": "See which apps use your connections with the security map The security map shows which projects use each connection and who can open each app. Workspace admins and owners on Business and Enterprise plans see the whole workspace in Workspace settings → Admin → Security map . Anyone who can edit a project can open its map from More → Security → Map , then run checks and open its findings. The security map is in beta. Change who owns a connection, or…",
+      "version": null,
+      "category": "overig",
+      "score": 3,
+      "scoreReasons": [
+        "Secundaire bron (start op 3)"
+      ],
+      "actionLine": null,
+      "priority": "secundair",
+      "isPatch": false,
+      "belangrijk": false,
+      "bundleKey": null,
+      "points": null,
+      "alsoSeenAt": []
+    },
+    {
+      "id": "66f996b9100e698a",
+      "title": "List GitHub Code Quality findings with the GitHub MCP server",
+      "url": "https://blog.github.com/changelog/2026-12-17-list-github-code-quality-findings-with-the-github-mcp-server",
+      "sourceId": "copilot",
+      "tool": "copilot",
+      "publishedAt": "2026-12-17T21:38:38.000Z",
+      "excerpt": "The GitHub MCP server now includes a list_code_quality_findings tool, so your AI agents can find and triage GitHub Code Quality findings in a repository without you looking up finding numbers first. • List a repository's open or dismissed code quality findings. • Sort findings from newest or oldest and page through the results. • Pass a finding to the existing get_code_quality_finding tool for more detail, then work on a fix. For example, you can ask…",
+      "version": null,
+      "category": "overig",
+      "score": 3,
+      "scoreReasons": [
+        "Secundaire bron (start op 3)"
+      ],
+      "actionLine": null,
+      "priority": "secundair",
+      "isPatch": false,
+      "belangrijk": false,
+      "bundleKey": null,
+      "points": null,
+      "alsoSeenAt": []
+    },
+    {
+      "id": "11f9faa2f1c43a76",
+      "title": "Datasette Paper, collaborative markdown documents inside of Datasette (Datasette Advent Day 17)",
+      "url": "https://simonwillison.net/2026/Dec/17/datasette-paper",
+      "sourceId": "simon-willison",
+      "tool": "simon-willison",
+      "publishedAt": "2026-12-17T21:14:21.000Z",
+      "excerpt": "Datasette Paper, collaborative markdown documents inside of Datasette (Datasette Advent Day 17) Today's Datasette Advent video is the first by a guest presenter: frequent collaborator Alex Garcia demonstrates his collaborative document editing plugin for Datasette, Datasette Paper . • This is a really neat plugin! You can edit markdown documents (with multiple authors active at the same time), and you can also drop custom Datasette widgets into the…",
+      "version": null,
+      "category": "overig",
+      "score": 2,
+      "scoreReasons": [
+        "Communitybron (start op 2)",
+        "Community blijft maximaal 4, tenzij beveiliging, prijs of breaking change"
+      ],
+      "actionLine": null,
+      "priority": "community",
+      "isPatch": false,
+      "belangrijk": false,
+      "bundleKey": null,
+      "points": null,
+      "alsoSeenAt": []
+    },
+    {
+      "id": "fdbc306787800d20",
+      "title": "rust-v0.179.0",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.179.0",
+      "sourceId": "codex",
+      "tool": "codex",
+      "publishedAt": "2026-12-17T21:04:26.000Z",
+      "excerpt": "Release 0.179.0",
+      "version": "0.179.0",
+      "category": "overig",
+      "score": 4,
+      "scoreReasons": [
+        "Secundaire bron (start op 3)",
+        "Stabiele release, geen patch (+1)"
+      ],
+      "actionLine": null,
+      "priority": "secundair",
+      "isPatch": false,
+      "belangrijk": false,
+      "bundleKey": null,
+      "points": null,
+      "alsoSeenAt": []
+    },
+    {
+      "id": "194431d4be334df0",
+      "title": "Release v0.74.1",
+      "url": "https://github.com/google-gemini/gemini-cli/releases/tag/v0.74.1",
+      "sourceId": "gemini-cli",
+      "tool": "gemini-cli",
+      "publishedAt": "2026-12-17T20:49:21.000Z",
+      "excerpt": "• fix(patch): cherry-pick 34a994f to release/v0.74.0-pr-30864 to patch version v0.74.0 and create version 0.74.1 by @gemini-cli-robot in #30908",
+      "version": "0.74.1",
+      "category": "overig",
+      "score": 2,
+      "scoreReasons": [
+        "Secundaire bron (start op 3)",
+        "Patchrelease (−1)"
+      ],
+      "actionLine": null,
+      "priority": "secundair",
+      "isPatch": true,
+      "belangrijk": false,
+      "bundleKey": "gemini-cli:2026-12-17",
+      "points": null,
+      "alsoSeenAt": []
+    },
+    {
+      "id": "3f92ba8b194a5d1a",
+      "title": "Rerun checks and manage reviews from pull request Overview",
+      "url": "https://blog.github.com/changelog/2026-12-17-pull-request-overview-page-improvements-public-preview",
+      "sourceId": "copilot",
+      "tool": "copilot",
+      "publishedAt": "2026-12-17T20:17:50.000Z",
+      "excerpt": "You can now rerun failed checks and manage reviews more easily from the new pull request Overview page . You can now retry a failed GitHub Actions check without opening its details page. On Overview, expand Checks , open the menu next to the failed check, and select Re-run job . The option is available for eligible jobs if you have write access to the repository. 💬 Dismiss reviews directly from the review card If you have permission to dismiss a review,…",
+      "version": null,
+      "category": "nieuwe-functie",
+      "score": 4,
+      "scoreReasons": [
+        "Secundaire bron (start op 3)",
+        "Nieuwe functie volgens de brontekst (+1)"
+      ],
+      "actionLine": "De bron: “you can now rerun failed checks and manage reviews more easily from the new pull request Overview page.”",
+      "priority": "secundair",
+      "isPatch": false,
+      "belangrijk": false,
+      "bundleKey": null,
+      "points": null,
+      "alsoSeenAt": []
+    },
+    {
+      "id": "8e7b1ebc00f5ca21",
+      "title": "v2.1.352",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.352",
+      "sourceId": "claude-code",
+      "tool": "claude-code",
+      "publishedAt": "2026-12-17T18:35:15.000Z",
+      "excerpt": "• Added /code-review --stack to review a branch and those it is stacked on in one run, with findings grouped by branch. With --comment , each finding goes to its own branch's pull request • Added support in settings files for deny and ask rules on one parameter of an MCP tool, such as mcp__github__create_pull_request(repo:acme*) • Added pluginRedirects managed setting: organizations can move users from a plugin to a vetted copy in a marketplace they…",
+      "version": "2.1.352",
+      "category": "overig",
+      "score": 2,
+      "scoreReasons": [
+        "Secundaire bron (start op 3)",
+        "Patchrelease (−1)"
+      ],
+      "actionLine": null,
+      "priority": "secundair",
+      "isPatch": true,
+      "belangrijk": false,
+      "bundleKey": "claude-code:2026-12-17",
+      "points": null,
+      "alsoSeenAt": []
+    },
     {
       "id": "274b5567c95a22e2",
       "title": "Customize GitHub Copilot in the cloud with dotfiles",
@@ -70,28 +252,6 @@
       "alsoSeenAt": []
     },
     {
-      "id": "166ec4b4543d2022",
-      "title": "Extended-retention models are enabled in Enterprise workspaces",
-      "url": "https://docs.lovable.dev/changelog#dec-17-2026",
-      "sourceId": "lovable",
-      "tool": "lovable",
-      "publishedAt": "2026-12-17T16:08:27.000Z",
-      "excerpt": "Extended-retention models are enabled in Enterprise workspaces Lovable has enabled Extended-retention models in Enterprise workspaces where no admin or owner had chosen a value. These workspaces can now use some of Lovable's most capable models, both while Lovable builds your projects and in the AI features of your published apps. The providers of these models retain prompts and outputs for up to 30 days, only for security, trust and safety, and do not…",
-      "version": null,
-      "category": "overig",
-      "score": 3,
-      "scoreReasons": [
-        "Secundaire bron (start op 3)"
-      ],
-      "actionLine": null,
-      "priority": "secundair",
-      "isPatch": false,
-      "belangrijk": false,
-      "bundleKey": null,
-      "points": null,
-      "alsoSeenAt": []
-    },
-    {
       "id": "b5f1e80e3870fd96",
       "title": "Replit Cloud Agents now keep your apps safe with OpenAI Daybreak Trusted Access",
       "url": "https://replit.com/blog/openai-daybreak-early-access",
@@ -130,6 +290,29 @@
       ],
       "actionLine": null,
       "priority": "secundair",
+      "isPatch": false,
+      "belangrijk": false,
+      "bundleKey": null,
+      "points": null,
+      "alsoSeenAt": []
+    },
+    {
+      "id": "fddf7091f40abcf8",
+      "title": "datasette-enrichments-re2 0.2a0",
+      "url": "https://simonwillison.net/2026/Dec/17/datasette-enrichments-re2",
+      "sourceId": "simon-willison",
+      "tool": "simon-willison",
+      "publishedAt": "2026-12-17T01:02:01.000Z",
+      "excerpt": "Enrichment plugin for running regular expression transformations against data stored in SQLite, using Google's re2 library. This version adds hints for Datasette Agent (see recent video ), a preview of the expected edits, and uses my new re2-pyodide library when running in Pyodide/WebAssembly, which means I can link to this demo of the plugin running in Datasette Lite .",
+      "version": null,
+      "category": "overig",
+      "score": 2,
+      "scoreReasons": [
+        "Communitybron (start op 2)",
+        "Community blijft maximaal 4, tenzij beveiliging, prijs of breaking change"
+      ],
+      "actionLine": null,
+      "priority": "community",
       "isPatch": false,
       "belangrijk": false,
       "bundleKey": null,
@@ -270,7 +453,7 @@
       "isPatch": false,
       "belangrijk": false,
       "bundleKey": null,
-      "points": 352,
+      "points": 357,
       "alsoSeenAt": []
     },
     {
@@ -844,7 +1027,7 @@
       "isPatch": false,
       "belangrijk": false,
       "bundleKey": null,
-      "points": 159,
+      "points": 160,
       "alsoSeenAt": []
     },
     {
@@ -2072,13 +2255,7 @@
       "belangrijk": false,
       "bundleKey": null,
       "points": null,
-      "alsoSeenAt": [
-        {
-          "sourceId": "simon-willison",
-          "url": "https://simonwillison.net/2026/Dec/9/datasette-llama-server-mac",
-          "title": "datasette-llama-server-mac 1.1.1a0"
-        }
-      ]
+      "alsoSeenAt": []
     },
     {
       "id": "ba565683dff6a505",
@@ -2171,29 +2348,6 @@
       "alsoSeenAt": []
     },
     {
-      "id": "10a8066c7528079c",
-      "title": "datasette 1.0a48",
-      "url": "https://simonwillison.net/2026/Dec/9/datasette",
-      "sourceId": "simon-willison",
-      "tool": "simon-willison",
-      "publishedAt": "2026-12-09T05:52:48.000Z",
-      "excerpt": "Another substantial feature release for the Datasette alpha series: • A new table filter form, which now includes autocomplete search against foreign keys and common values. There's a video demo in the PR . • A much improved UI for creating restricted API tokens. I demonstrated that one in yesterday's advent calendar video. • Users with the trust-query permission can now created trusted stored queries through the web UI. Previously these could only be…",
-      "version": null,
-      "category": "overig",
-      "score": 2,
-      "scoreReasons": [
-        "Communitybron (start op 2)",
-        "Community blijft maximaal 4, tenzij beveiliging, prijs of breaking change"
-      ],
-      "actionLine": null,
-      "priority": "community",
-      "isPatch": false,
-      "belangrijk": false,
-      "bundleKey": null,
-      "points": null,
-      "alsoSeenAt": []
-    },
-    {
       "id": "ef941f27734bd4e9",
       "title": "0.175.0",
       "url": "https://github.com/openai/codex/releases/tag/rust-v0.175.0",
@@ -2232,29 +2386,6 @@
       ],
       "actionLine": null,
       "priority": "primair",
-      "isPatch": false,
-      "belangrijk": false,
-      "bundleKey": null,
-      "points": null,
-      "alsoSeenAt": []
-    },
-    {
-      "id": "a5f4f3db4ff7b76e",
-      "title": "The Datasette JSON API (Datasette Advent Day 8)",
-      "url": "https://simonwillison.net/2026/Dec/8/the-datasette-json-api",
-      "sourceId": "simon-willison",
-      "tool": "simon-willison",
-      "publishedAt": "2026-12-08T23:58:28.000Z",
-      "excerpt": "The Datasette JSON API (Datasette Advent Day 8) A video introduction to the Datasette 1.0 alpha JSON API , for both reading and modifying data. Data modifications require API keys, so I demonstrate the new interface for creating an API key that can take action on your behalf using all or a subset of your account's permissions. •",
-      "version": null,
-      "category": "overig",
-      "score": 2,
-      "scoreReasons": [
-        "Communitybron (start op 2)",
-        "Community blijft maximaal 4, tenzij beveiliging, prijs of breaking change"
-      ],
-      "actionLine": null,
-      "priority": "community",
       "isPatch": false,
       "belangrijk": false,
       "bundleKey": null,
@@ -2563,7 +2694,7 @@
       "sourceId": "claude-code",
       "tool": "claude-code",
       "publishedAt": "2026-12-07T21:23:46.000Z",
-      "excerpt": "• Added Haiku 5.5 to /model on Bedrock, Vertex and Foundry • Added a prompt in the terminal before a conversation continues on a different account or organization than it started on, with options to exit, change login or continue in a copy • Added a \"don't ask again\" choice to the \"This session belongs to another account\" dialog, and CLAUDE_CODE_DISABLE_ACCOUNT_DIALOG=1 to turn the dialog off ( #113656 ) • Added Remote Control, /background and /fork to…",
+      "excerpt": "- Added Haiku 5.5 to `/model` on Bedrock, Vertex and Foundry - Added a prompt in the terminal before a conversation continues on a different account or organization than it started on, with options to exit, change login or continue in a copy - Added a \"don't ask again\" choice to the \"This session belongs to another account\" dialog, and `CLAUDE_CODE_DISABLE_ACCOUNT_DIALOG=1` to turn the dialog off (anthropics/claude-code#113656) - Added Remote Control,…",
       "version": "2.1.339",
       "category": "overig",
       "score": 2,
@@ -3277,28 +3408,6 @@
       "belangrijk": false,
       "bundleKey": null,
       "points": 134,
-      "alsoSeenAt": []
-    },
-    {
-      "id": "d9bef26ad861bf04",
-      "title": "Billing usage report API limited to the past 24 months",
-      "url": "https://blog.github.com/changelog/2026-12-02-billing-usage-report-api-limited-to-the-past-24-months",
-      "sourceId": "copilot",
-      "tool": "copilot",
-      "publishedAt": "2026-12-02T16:31:54.000Z",
-      "excerpt": "Starting January 1, 2027, the Get billing usage report REST API endpoints return only data from the past 24 months. This matches the retention of the other billing usage report endpoints, such as the AI credit and premium request usage reports. This affects users and organizations on all plans, and enterprises on GitHub Enterprise Cloud, including those with data residency. If you need usage data older than 24 months, export it from these endpoints…",
-      "version": null,
-      "category": "overig",
-      "score": 3,
-      "scoreReasons": [
-        "Secundaire bron (start op 3)"
-      ],
-      "actionLine": null,
-      "priority": "secundair",
-      "isPatch": false,
-      "belangrijk": false,
-      "bundleKey": null,
-      "points": null,
       "alsoSeenAt": []
     },
     {
@@ -6732,29 +6841,6 @@
       "isPatch": false,
       "belangrijk": false,
       "bundleKey": null,
-      "points": null,
-      "alsoSeenAt": []
-    },
-    {
-      "id": "11bfb616c2334a07",
-      "title": "v2.1.316",
-      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.316",
-      "sourceId": "claude-code",
-      "tool": "claude-code",
-      "publishedAt": "2026-10-31T01:01:35.000Z",
-      "excerpt": "- Added `CLAUDE_CODE_DISABLE_ULTRATHINK`, which turns the `ultrathink` keyword off - Added pooled group budgets to the Claude apps gateway: one monthly budget that a group's members share, on top of each member's own limit, set with `pooled_budget` on the spend limits admin API - Added `CLAUDE_CODE_DISABLE_LOOPED_CROSS_CERT_DROP` to keep system cross-certificates that certify each other in a loop, for servers whose private CA needs one - Added…",
-      "version": "2.1.316",
-      "category": "overig",
-      "score": 2,
-      "scoreReasons": [
-        "Secundaire bron (start op 3)",
-        "Patchrelease (−1)"
-      ],
-      "actionLine": null,
-      "priority": "secundair",
-      "isPatch": true,
-      "belangrijk": false,
-      "bundleKey": "claude-code:2026-10-31",
       "points": null,
       "alsoSeenAt": []
     },
