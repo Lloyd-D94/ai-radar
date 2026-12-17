@@ -1,6 +1,144 @@
 {
-  "generatedAt": "2026-12-16T21:09:43.134Z",
+  "generatedAt": "2026-12-17T01:48:26.380Z",
   "items": [
+    {
+      "id": "ff101eacf26ce329",
+      "title": "GitHub Copilot is now generally available in Xcode",
+      "url": "https://blog.github.com/changelog/2026-12-16-github-copilot-in-xcode-now-in-stable-ga",
+      "sourceId": "copilot",
+      "tool": "copilot",
+      "publishedAt": "2026-12-17T01:09:56.000Z",
+      "excerpt": "With Xcode 27.3, you can use GitHub Copilot directly in Xcode's built-in coding assistant without installing a beta version of Xcode. This integration brings Copilot's agentic coding capabilities into your native Xcode workflow, helping you write code, explore your codebase, and make changes across files. The existing GitHub Copilot for Xcode extension remains available as a separate option. Update to Xcode 27.3, then navigate to Xcode > Settings >…",
+      "version": null,
+      "category": "nieuwe-functie",
+      "score": 4,
+      "scoreReasons": [
+        "Secundaire bron (start op 3)",
+        "Nieuwe functie volgens de brontekst (+1)"
+      ],
+      "actionLine": null,
+      "priority": "secundair",
+      "isPatch": false,
+      "belangrijk": false,
+      "bundleKey": null,
+      "points": null,
+      "alsoSeenAt": []
+    },
+    {
+      "id": "5ead5662b18e297f",
+      "title": "v2.1.351",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.351",
+      "sourceId": "claude-code",
+      "tool": "claude-code",
+      "publishedAt": "2026-12-16T23:15:14.000Z",
+      "excerpt": "• Bug fixes and reliability improvements",
+      "version": "2.1.351",
+      "category": "overig",
+      "score": 2,
+      "scoreReasons": [
+        "Secundaire bron (start op 3)",
+        "Patchrelease (−1)"
+      ],
+      "actionLine": null,
+      "priority": "secundair",
+      "isPatch": true,
+      "belangrijk": false,
+      "bundleKey": "claude-code:2026-12-16",
+      "points": null,
+      "alsoSeenAt": []
+    },
+    {
+      "id": "1986f8ffe7740a50",
+      "title": "datasette-enrichments 0.7a0",
+      "url": "https://simonwillison.net/2026/Dec/16/datasette-enrichments",
+      "sourceId": "simon-willison",
+      "tool": "simon-willison",
+      "publishedAt": "2026-12-16T22:37:40.000Z",
+      "excerpt": "Datasette Enrichments provides a platform for enriching tables in Datasette - by performing actions that work against every row in a table or filtered table, such as geocoding. This new release of the base plugin upgrades enrichments for Datasette's new design, in particular by moving the enrichments interface into a modal dialog similar to how insert/update and alter table work in Datasette core. Enrichments also now integrate with Datasette Agent . You…",
+      "version": null,
+      "category": "overig",
+      "score": 2,
+      "scoreReasons": [
+        "Communitybron (start op 2)",
+        "Community blijft maximaal 4, tenzij beveiliging, prijs of breaking change"
+      ],
+      "actionLine": null,
+      "priority": "community",
+      "isPatch": false,
+      "belangrijk": false,
+      "bundleKey": null,
+      "points": null,
+      "alsoSeenAt": []
+    },
+    {
+      "id": "6b545578c4c9417e",
+      "title": "GitHub CLI: Expiring tokens by default for new sign-ins",
+      "url": "https://blog.github.com/changelog/2026-12-16-github-cli-expiring-tokens-by-default-for-new-logins-ga",
+      "sourceId": "copilot",
+      "tool": "copilot",
+      "publishedAt": "2026-12-16T21:58:26.000Z",
+      "excerpt": "Starting with GitHub CLI 2.108, when you sign in with gh auth login through the OAuth device flow in your browser, GitHub CLI will request short-lived OAuth access tokens by default. Since October, you've been able to opt in to expiring tokens . GitHub CLI automatically refreshes them when needed, so you can stay signed in while limiting how long a leaked access token can be used. Your existing credentials won't automatically change. We strongly…",
+      "version": null,
+      "category": "overig",
+      "score": 3,
+      "scoreReasons": [
+        "Secundaire bron (start op 3)"
+      ],
+      "actionLine": null,
+      "priority": "secundair",
+      "isPatch": false,
+      "belangrijk": false,
+      "bundleKey": null,
+      "points": null,
+      "alsoSeenAt": []
+    },
+    {
+      "id": "bdff5338abe91ecf",
+      "title": "Enterprise teams now support up to 15,000 members",
+      "url": "https://blog.github.com/changelog/2026-12-16-enterprise-teams-now-support-up-to-15000-members",
+      "sourceId": "copilot",
+      "tool": "copilot",
+      "publishedAt": "2026-12-16T21:24:56.000Z",
+      "excerpt": "You can now manage access and assign GitHub Copilot seats to larger groups without splitting them across multiple enterprise teams. On GitHub Enterprise Cloud, the default limit has tripled from 5,000 to 15,000 members for all enterprise teams, with no special exception needed. You can still assign each team to up to 1,000 organizations. In a separate upcoming public preview, you will be able to create a team with a higher member limit in exchange for…",
+      "version": null,
+      "category": "nieuwe-functie",
+      "score": 4,
+      "scoreReasons": [
+        "Secundaire bron (start op 3)",
+        "Nieuwe functie volgens de brontekst (+1)"
+      ],
+      "actionLine": "De bron: “you can now manage access and assign GitHub Copilot seats to larger groups without splitting them across multiple enterprise teams.”",
+      "priority": "secundair",
+      "isPatch": false,
+      "belangrijk": false,
+      "bundleKey": null,
+      "points": null,
+      "alsoSeenAt": []
+    },
+    {
+      "id": "aca19848d698d837",
+      "title": "Gemini Live 1 and Gemini Live Duplex 1",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1",
+      "sourceId": "hacker-news",
+      "tool": "hacker-news",
+      "publishedAt": "2026-12-16T20:07:25.000Z",
+      "excerpt": "",
+      "version": null,
+      "category": "overig",
+      "score": 3,
+      "scoreReasons": [
+        "Communitybron (start op 2)",
+        "Hoge community-score, 200+ punten (+1)",
+        "Community blijft maximaal 4, tenzij beveiliging, prijs of breaking change"
+      ],
+      "actionLine": null,
+      "priority": "community",
+      "isPatch": false,
+      "belangrijk": false,
+      "bundleKey": null,
+      "points": 227,
+      "alsoSeenAt": []
+    },
     {
       "id": "6992a219ca332afb",
       "title": "v2.1.350",
@@ -67,6 +205,28 @@
       "isPatch": true,
       "belangrijk": false,
       "bundleKey": "claude-code:2026-12-16",
+      "points": null,
+      "alsoSeenAt": []
+    },
+    {
+      "id": "8acfe34e797aeb69",
+      "title": "Replit Cloud Agents can now review pull requests",
+      "url": "https://replit.com/blog/cloud-agents-code-review",
+      "sourceId": "replit",
+      "tool": "replit",
+      "publishedAt": "2026-12-16T17:00:00.000Z",
+      "excerpt": "Software development is moving to the cloud. A coding agent needs more than a copy of your code. It needs the right dependencies, a database and the services your app runs on. Run several agents at once and each needs room to build and test changes without interfering with the others. With Replit Cloud Agents, your engineering team sets up that environment once. Agents can work in parallel, each in its own copy, even after you close your laptop. We’re…",
+      "version": null,
+      "category": "overig",
+      "score": 3,
+      "scoreReasons": [
+        "Secundaire bron (start op 3)"
+      ],
+      "actionLine": null,
+      "priority": "secundair",
+      "isPatch": false,
+      "belangrijk": false,
+      "bundleKey": null,
       "points": null,
       "alsoSeenAt": []
     },
@@ -526,7 +686,7 @@
       "isPatch": false,
       "belangrijk": false,
       "bundleKey": null,
-      "points": 155,
+      "points": 157,
       "alsoSeenAt": []
     },
     {
@@ -1967,29 +2127,6 @@
       "alsoSeenAt": []
     },
     {
-      "id": "68e237af4f7af05a",
-      "title": "Earshot: speech to text that stays on your device",
-      "url": "https://simonwillison.net/2026/Dec/8/earshot",
-      "sourceId": "simon-willison",
-      "tool": "simon-willison",
-      "publishedAt": "2026-12-08T22:38:00.000Z",
-      "excerpt": "Earshot: speech to text that stays on your device I wrote about Cohere Transcript 2 Nano yesterday, and how I was able to get it working for real time transcription on my Mac. That model is still 933MB though, so too big to comfortably run in WebAssembly in a browser... ... or so I thought. Robert Wittams used Opus 5.5 to help port the model to ONNX and quantize it to 4 bits, reducing it in size to ~290 MB. Then he got it working in a browser - here's…",
-      "version": null,
-      "category": "overig",
-      "score": 2,
-      "scoreReasons": [
-        "Communitybron (start op 2)",
-        "Community blijft maximaal 4, tenzij beveiliging, prijs of breaking change"
-      ],
-      "actionLine": null,
-      "priority": "community",
-      "isPatch": false,
-      "belangrijk": false,
-      "bundleKey": null,
-      "points": null,
-      "alsoSeenAt": []
-    },
-    {
       "id": "22011e413210fa85",
       "title": "Dependabot self-hosted runners will require Docker 23+",
       "url": "https://blog.github.com/changelog/2026-12-08-dependabot-will-require-docker-v23-or-higher-ga",
@@ -2563,7 +2700,7 @@
       "sourceId": "claude-code",
       "tool": "claude-code",
       "publishedAt": "2026-12-04T19:25:32.000Z",
-      "excerpt": "• Added overflowY=\"scroll\" for a mod's pane, unbound chords in ui.key , a spinner for a running Progress , and clickable file paths in a mod's Markdown • Added /plugin install in the terminal: type or paste a git@ , https:// or owner/repo address to install a plugin and use it right away • Added picture cards for mods: in the terminal, a Button can hold Box and Image elements as one control • Added built_in to the MCP server details that hooks receive:…",
+      "excerpt": "- Added `overflowY=\"scroll\"` for a mod's pane, unbound chords in `ui.key`, a spinner for a running `Progress`, and clickable file paths in a mod's Markdown - Added `/plugin install ` in the terminal: type or paste a `git@`, `https://` or `owner/repo` address to install a plugin and use it right away - Added picture cards for mods: in the terminal, a `Button` can hold `Box` and `Image` elements as one control - Added `built_in` to the MCP server details…",
       "version": "2.1.337",
       "category": "overig",
       "score": 2,
@@ -3002,28 +3139,6 @@
       "tool": "copilot",
       "publishedAt": "2026-12-02T16:07:21.000Z",
       "excerpt": "Usage reports that include a username column now include a user_id column next to it. The column contains the ID of the account that generated the usage, including bot accounts, and it's empty for usage that isn't tied to an account. You can use it to: • Identify usage from deleted accounts, which have an empty username . • Follow a user's usage after they change their username. • Match report rows to events in your audit log. This change applies to the…",
-      "version": null,
-      "category": "overig",
-      "score": 3,
-      "scoreReasons": [
-        "Secundaire bron (start op 3)"
-      ],
-      "actionLine": null,
-      "priority": "secundair",
-      "isPatch": false,
-      "belangrijk": false,
-      "bundleKey": null,
-      "points": null,
-      "alsoSeenAt": []
-    },
-    {
-      "id": "8325e822218fbe95",
-      "title": "pull_request_target enforcement begins December 2",
-      "url": "https://blog.github.com/changelog/2026-12-02-github-actions-will-block-pull-request-target-by-default-in-affected-public-repo",
-      "sourceId": "copilot",
-      "tool": "copilot",
-      "publishedAt": "2026-12-02T13:44:10.000Z",
-      "excerpt": "Starting Wednesday, December 2, 2026, GitHub Actions will block pull_request_target workflows by default in affected public repositories unless an applicable GitHub Actions event policy explicitly allows them. This is a reminder of the change we announced on November 2 . The enforcement date hasn't changed. Workflows triggered by pull_request_target run in the base repository's context and can access its secrets. Running untrusted code from a fork in…",
       "version": null,
       "category": "overig",
       "score": 3,
@@ -5376,29 +5491,6 @@
       "alsoSeenAt": []
     },
     {
-      "id": "359bb99c45677a93",
-      "title": "Show HN: Klad, a paint app your coding agent can drive (source-available)",
-      "url": "https://github.com/klad-app/klad",
-      "sourceId": "hacker-news",
-      "tool": "hacker-news",
-      "publishedAt": "2026-11-11T16:00:50.000Z",
-      "excerpt": "",
-      "version": null,
-      "category": "overig",
-      "score": 2,
-      "scoreReasons": [
-        "Communitybron (start op 2)",
-        "Community blijft maximaal 4, tenzij beveiliging, prijs of breaking change"
-      ],
-      "actionLine": null,
-      "priority": "community",
-      "isPatch": false,
-      "belangrijk": false,
-      "bundleKey": null,
-      "points": 85,
-      "alsoSeenAt": []
-    },
-    {
       "id": "7542e062b3ce8059",
       "title": "Grok Build 1.0.77",
       "url": "https://releasebot.io/updates/xai#grok-build-1-0-77",
@@ -6423,29 +6515,6 @@
       "isPatch": true,
       "belangrijk": false,
       "bundleKey": "claude-code:2026-10-31",
-      "points": null,
-      "alsoSeenAt": []
-    },
-    {
-      "id": "fbfedaa618aab83d",
-      "title": "v2.1.314",
-      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.314",
-      "sourceId": "claude-code",
-      "tool": "claude-code",
-      "publishedAt": "2026-10-30T01:06:26.000Z",
-      "excerpt": "- Added `permissions.blockWritesOutsideWorkingDirectories`: Write, Edit and NotebookEdit refuse paths outside the working directories in every permission mode - Added an optional `groups` list to Claude apps gateway upstreams: only developers in the listed IdP groups are sent to that upstream, on failover too - Added `guardrail_trace` to Claude apps gateway Bedrock upstreams, to log which Amazon Bedrock guardrail filter fired on a request, without the…",
-      "version": "2.1.314",
-      "category": "overig",
-      "score": 2,
-      "scoreReasons": [
-        "Secundaire bron (start op 3)",
-        "Patchrelease (−1)"
-      ],
-      "actionLine": null,
-      "priority": "secundair",
-      "isPatch": true,
-      "belangrijk": false,
-      "bundleKey": "claude-code:2026-10-30",
       "points": null,
       "alsoSeenAt": []
     },
