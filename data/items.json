@@ -1,6 +1,28 @@
 {
-  "generatedAt": "2026-12-17T01:48:26.380Z",
+  "generatedAt": "2026-12-17T09:58:54.485Z",
   "items": [
+    {
+      "id": "b5f1e80e3870fd96",
+      "title": "Replit Cloud Agents now keep your apps safe with OpenAI Daybreak Trusted Access",
+      "url": "https://replit.com/blog/openai-daybreak-early-access",
+      "sourceId": "replit",
+      "tool": "replit",
+      "publishedAt": "2026-12-17T16:00:00.000Z",
+      "excerpt": "In October, critical vulnerabilities surfaced across software that much of the internet depends on. AI is making flaws faster to find and faster to exploit, and every company now faces the same two questions about its own code: what is vulnerable, and how quickly can it be fixed? As teams ship code faster than ever, security review has to keep pace. Replit uses OpenAI models through OpenAI Daybreak Trusted Access for security scanning in Replit Cloud…",
+      "version": null,
+      "category": "overig",
+      "score": 3,
+      "scoreReasons": [
+        "Secundaire bron (start op 3)"
+      ],
+      "actionLine": null,
+      "priority": "secundair",
+      "isPatch": false,
+      "belangrijk": false,
+      "bundleKey": null,
+      "points": null,
+      "alsoSeenAt": []
+    },
     {
       "id": "ff101eacf26ce329",
       "title": "GitHub Copilot is now generally available in Xcode",
@@ -15,6 +37,28 @@
       "scoreReasons": [
         "Secundaire bron (start op 3)",
         "Nieuwe functie volgens de brontekst (+1)"
+      ],
+      "actionLine": null,
+      "priority": "secundair",
+      "isPatch": false,
+      "belangrijk": false,
+      "bundleKey": null,
+      "points": null,
+      "alsoSeenAt": []
+    },
+    {
+      "id": "a9e79e8ade0e8634",
+      "title": "PerfectTed is making AI everyone’s advantage",
+      "url": "https://openai.com/business/customer-stories/perfectted",
+      "sourceId": "openai-news",
+      "tool": "openai",
+      "publishedAt": "2026-12-17T00:00:00.000Z",
+      "excerpt": "Discover how PerfectTed uses ChatGPT, Codex and the OpenAI API to unlock creativity, automate workflows and empower its team to scale a global matcha brand.",
+      "version": null,
+      "category": "overig",
+      "score": 3,
+      "scoreReasons": [
+        "Secundaire bron (start op 3)"
       ],
       "actionLine": null,
       "priority": "secundair",
@@ -136,7 +180,7 @@
       "isPatch": false,
       "belangrijk": false,
       "bundleKey": null,
-      "points": 227,
+      "points": 314,
       "alsoSeenAt": []
     },
     {
@@ -686,7 +730,7 @@
       "isPatch": false,
       "belangrijk": false,
       "bundleKey": null,
-      "points": 157,
+      "points": 158,
       "alsoSeenAt": []
     },
     {
@@ -2991,7 +3035,13 @@
       "belangrijk": false,
       "bundleKey": "grok-build:2026-12-03",
       "points": null,
-      "alsoSeenAt": []
+      "alsoSeenAt": [
+        {
+          "sourceId": "grok-build",
+          "url": "https://grok.com/product/build/changelog#v1.0.94",
+          "title": "Grok Build 1.0.94"
+        }
+      ]
     },
     {
       "id": "6fee400d5114e884",
@@ -3037,7 +3087,13 @@
       "belangrijk": false,
       "bundleKey": "grok-build:2026-12-03",
       "points": null,
-      "alsoSeenAt": []
+      "alsoSeenAt": [
+        {
+          "sourceId": "grok-build",
+          "url": "https://grok.com/product/build/changelog#v1.0.93",
+          "title": "Grok Build 1.0.93"
+        }
+      ]
     },
     {
       "id": "49abbdc1c6e300e0",
@@ -3542,6 +3598,28 @@
       "alsoSeenAt": []
     },
     {
+      "id": "01be8999465f0402",
+      "title": "Grok Build web, week of Nov 30",
+      "url": "https://grok.com/product/build/changelog#web-v2026-11-30",
+      "sourceId": "grok-build",
+      "tool": "grok-build",
+      "publishedAt": "2026-11-30T00:00:00.000Z",
+      "excerpt": "• Grok Build web now speaks German, Spanish, French, Japanese, Korean, Brazilian and European Portuguese, Swedish, and Simplified Chinese in its menus and messages, following your browser's language until you pick one in Settings > General > Language, and every open tab switches right away",
+      "version": null,
+      "category": "overig",
+      "score": 4,
+      "scoreReasons": [
+        "Prioriteitsbron (start op 4)"
+      ],
+      "actionLine": null,
+      "priority": "primair",
+      "isPatch": false,
+      "belangrijk": false,
+      "bundleKey": null,
+      "points": null,
+      "alsoSeenAt": []
+    },
+    {
       "id": "71c6e9c78c7cbb79",
       "title": "Grok Build 2.0.5",
       "url": "https://grok.com/product/build/changelog#v2.0.5",
@@ -3676,7 +3754,13 @@
       "belangrijk": false,
       "bundleKey": "grok-build:2026-11-26",
       "points": null,
-      "alsoSeenAt": []
+      "alsoSeenAt": [
+        {
+          "sourceId": "grok-build",
+          "url": "https://grok.com/product/build/changelog#v1.0.90",
+          "title": "Grok Build 1.0.90"
+        }
+      ]
     },
     {
       "id": "1a47d7fab1609a43",
@@ -3791,7 +3875,13 @@
       "belangrijk": false,
       "bundleKey": "grok-build:2026-11-25",
       "points": null,
-      "alsoSeenAt": []
+      "alsoSeenAt": [
+        {
+          "sourceId": "grok-build",
+          "url": "https://grok.com/product/build/changelog#v1.0.91",
+          "title": "Grok Build 1.0.91"
+        }
+      ]
     },
     {
       "id": "8e6e6b07208cb309",
@@ -3814,7 +3904,13 @@
       "belangrijk": false,
       "bundleKey": "grok-build:2026-11-25",
       "points": null,
-      "alsoSeenAt": []
+      "alsoSeenAt": [
+        {
+          "sourceId": "grok-build",
+          "url": "https://grok.com/product/build/changelog#v1.0.92",
+          "title": "Grok Build 1.0.92"
+        }
+      ]
     },
     {
       "id": "29350d7ef0932c55",
@@ -3975,28 +4071,6 @@
       "alsoSeenAt": []
     },
     {
-      "id": "a3c9028eefd69cfd",
-      "title": "Clay helps sales teams win with Codex and ChatGPT",
-      "url": "https://openai.com/business/customer-stories/clay-plugins-openai",
-      "sourceId": "openai-news",
-      "tool": "openai",
-      "publishedAt": "2026-11-24T00:00:00.000Z",
-      "excerpt": "ChatGPT and Codex integrations help Clay’s users research deals and turn data into go-to-market plays, with GPT-6 models handling the reasoning.",
-      "version": null,
-      "category": "overig",
-      "score": 3,
-      "scoreReasons": [
-        "Secundaire bron (start op 3)"
-      ],
-      "actionLine": null,
-      "priority": "secundair",
-      "isPatch": false,
-      "belangrijk": false,
-      "bundleKey": null,
-      "points": null,
-      "alsoSeenAt": []
-    },
-    {
       "id": "a9972b90c90a6092",
       "title": "v2.1.331",
       "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.331",
@@ -4040,7 +4114,13 @@
       "belangrijk": false,
       "bundleKey": "grok-build:2026-11-22",
       "points": null,
-      "alsoSeenAt": []
+      "alsoSeenAt": [
+        {
+          "sourceId": "grok-build",
+          "url": "https://grok.com/product/build/changelog#v1.0.88",
+          "title": "Grok Build 1.0.88"
+        }
+      ]
     },
     {
       "id": "2ff577efb5c630ab",
@@ -4063,7 +4143,13 @@
       "belangrijk": false,
       "bundleKey": "grok-build:2026-11-21",
       "points": null,
-      "alsoSeenAt": []
+      "alsoSeenAt": [
+        {
+          "sourceId": "grok-build",
+          "url": "https://grok.com/product/build/changelog#v1.0.89",
+          "title": "Grok Build 1.0.89"
+        }
+      ]
     },
     {
       "id": "fdc4cffb6fa79465",
@@ -4543,7 +4629,13 @@
       "belangrijk": false,
       "bundleKey": "grok-build:2026-11-18",
       "points": null,
-      "alsoSeenAt": []
+      "alsoSeenAt": [
+        {
+          "sourceId": "grok-build",
+          "url": "https://grok.com/product/build/changelog#v1.0.86",
+          "title": "Grok Build 1.0.86"
+        }
+      ]
     },
     {
       "id": "a0bc540afecc5b6f",
@@ -4566,7 +4658,13 @@
       "belangrijk": false,
       "bundleKey": "grok-build:2026-11-18",
       "points": null,
-      "alsoSeenAt": []
+      "alsoSeenAt": [
+        {
+          "sourceId": "grok-build",
+          "url": "https://grok.com/product/build/changelog#v1.0.87",
+          "title": "Grok Build 1.0.87"
+        }
+      ]
     },
     {
       "id": "8f7a055a1b360233",
@@ -5279,7 +5377,13 @@
       "belangrijk": false,
       "bundleKey": "grok-build:2026-11-13",
       "points": null,
-      "alsoSeenAt": []
+      "alsoSeenAt": [
+        {
+          "sourceId": "grok-build",
+          "url": "https://grok.com/product/build/changelog#v1.0.85",
+          "title": "Grok Build 1.0.85"
+        }
+      ]
     },
     {
       "id": "8427d4fee9a7d1b9",
@@ -5441,7 +5545,13 @@
       "belangrijk": false,
       "bundleKey": "grok-build:2026-11-12",
       "points": null,
-      "alsoSeenAt": []
+      "alsoSeenAt": [
+        {
+          "sourceId": "grok-build",
+          "url": "https://grok.com/product/build/changelog#v1.0.84",
+          "title": "Grok Build 1.0.84"
+        }
+      ]
     },
     {
       "id": "917e81f74d6a6479",
@@ -5511,7 +5621,13 @@
       "belangrijk": false,
       "bundleKey": "grok-build:2026-11-11",
       "points": null,
-      "alsoSeenAt": []
+      "alsoSeenAt": [
+        {
+          "sourceId": "grok-build",
+          "url": "https://grok.com/product/build/changelog#v1.0.77",
+          "title": "Grok Build 1.0.77"
+        }
+      ]
     },
     {
       "id": "8605b9f00a5a12cb",
@@ -5534,7 +5650,13 @@
       "belangrijk": false,
       "bundleKey": "grok-build:2026-11-11",
       "points": null,
-      "alsoSeenAt": []
+      "alsoSeenAt": [
+        {
+          "sourceId": "grok-build",
+          "url": "https://grok.com/product/build/changelog#v1.0.82",
+          "title": "Grok Build 1.0.82"
+        }
+      ]
     },
     {
       "id": "da505c2f8ce64719",
@@ -5557,7 +5679,13 @@
       "belangrijk": false,
       "bundleKey": "grok-build:2026-11-11",
       "points": null,
-      "alsoSeenAt": []
+      "alsoSeenAt": [
+        {
+          "sourceId": "grok-build",
+          "url": "https://grok.com/product/build/changelog#v1.0.81",
+          "title": "Grok Build 1.0.81"
+        }
+      ]
     },
     {
       "id": "e31c17dbbe3f7930",
@@ -5603,7 +5731,13 @@
       "belangrijk": false,
       "bundleKey": "grok-build:2026-11-11",
       "points": null,
-      "alsoSeenAt": []
+      "alsoSeenAt": [
+        {
+          "sourceId": "grok-build",
+          "url": "https://grok.com/product/build/changelog#v1.0.83",
+          "title": "Grok Build 1.0.83"
+        }
+      ]
     },
     {
       "id": "ee2d4da213dcacbe",
@@ -5626,7 +5760,13 @@
       "belangrijk": false,
       "bundleKey": "grok-build:2026-11-11",
       "points": null,
-      "alsoSeenAt": []
+      "alsoSeenAt": [
+        {
+          "sourceId": "grok-build",
+          "url": "https://grok.com/product/build/changelog#v1.0.74",
+          "title": "Grok Build 1.0.74"
+        }
+      ]
     },
     {
       "id": "3d3fe24ae54746b9",
@@ -5809,7 +5949,13 @@
       "belangrijk": false,
       "bundleKey": "grok-build:2026-11-09",
       "points": null,
-      "alsoSeenAt": []
+      "alsoSeenAt": [
+        {
+          "sourceId": "grok-build",
+          "url": "https://grok.com/product/build/changelog#v1.0.80",
+          "title": "Grok Build 1.0.80"
+        }
+      ]
     },
     {
       "id": "7279450e0751bdd2",
@@ -5943,7 +6089,13 @@
       "belangrijk": false,
       "bundleKey": "grok-build:2026-11-08",
       "points": null,
-      "alsoSeenAt": []
+      "alsoSeenAt": [
+        {
+          "sourceId": "grok-build",
+          "url": "https://grok.com/product/build/changelog#v1.0.79",
+          "title": "Grok Build 1.0.79"
+        }
+      ]
     },
     {
       "id": "c7d54ca29ffdbfac",
@@ -6081,7 +6233,13 @@
       "belangrijk": false,
       "bundleKey": "grok-build:2026-11-06",
       "points": null,
-      "alsoSeenAt": []
+      "alsoSeenAt": [
+        {
+          "sourceId": "grok-build",
+          "url": "https://grok.com/product/build/changelog#v1.0.78",
+          "title": "Grok Build 1.0.78"
+        }
+      ]
     },
     {
       "id": "c9e260814e66b368",
@@ -6287,7 +6445,13 @@
       "belangrijk": false,
       "bundleKey": "grok-build:2026-11-04",
       "points": null,
-      "alsoSeenAt": []
+      "alsoSeenAt": [
+        {
+          "sourceId": "grok-build",
+          "url": "https://grok.com/product/build/changelog#v1.0.76",
+          "title": "Grok Build 1.0.76"
+        }
+      ]
     },
     {
       "id": "d5fe14b7b77af79b",
@@ -6310,7 +6474,13 @@
       "belangrijk": false,
       "bundleKey": "grok-build:2026-11-04",
       "points": null,
-      "alsoSeenAt": []
+      "alsoSeenAt": [
+        {
+          "sourceId": "grok-build",
+          "url": "https://grok.com/product/build/changelog#v1.0.75",
+          "title": "Grok Build 1.0.75"
+        }
+      ]
     },
     {
       "id": "0eec722f11509f67",
@@ -6630,7 +6800,13 @@
       "belangrijk": false,
       "bundleKey": "grok-build:2026-10-28",
       "points": null,
-      "alsoSeenAt": []
+      "alsoSeenAt": [
+        {
+          "sourceId": "grok-build",
+          "url": "https://grok.com/product/build/changelog#v1.0.73",
+          "title": "Grok Build 1.0.73"
+        }
+      ]
     },
     {
       "id": "451b839194f1d8cc",
@@ -6767,7 +6943,13 @@
       "belangrijk": false,
       "bundleKey": "grok-build:2026-10-27",
       "points": null,
-      "alsoSeenAt": []
+      "alsoSeenAt": [
+        {
+          "sourceId": "grok-build",
+          "url": "https://grok.com/product/build/changelog#v1.0.72",
+          "title": "Grok Build 1.0.72"
+        }
+      ]
     },
     {
       "id": "a9c488820a62ac4a",
