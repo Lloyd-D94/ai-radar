@@ -1,6 +1,96 @@
 {
-  "generatedAt": "2026-12-17T09:58:54.485Z",
+  "generatedAt": "2026-12-17T17:57:06.061Z",
   "items": [
+    {
+      "id": "274b5567c95a22e2",
+      "title": "Customize GitHub Copilot in the cloud with dotfiles",
+      "url": "https://blog.github.com/changelog/2026-12-17-sync-your-copilot-customizations-to-the-cloud-with-dotfiles",
+      "sourceId": "copilot",
+      "tool": "copilot",
+      "publishedAt": "2026-12-17T17:45:23.000Z",
+      "excerpt": "You can now bring your personal skills, custom agents, and custom instructions into Copilot in the cloud by pushing them to your dotfiles repository. Your customizations follow you across cloud sessions, no matter which client you use to start them, including github.com and GitHub Mobile. Previously, customizations saved in your ~/.copilot directory were only available locally. Skills and agents defined in a repository were available in cloud sessions…",
+      "version": null,
+      "category": "nieuwe-functie",
+      "score": 4,
+      "scoreReasons": [
+        "Secundaire bron (start op 3)",
+        "Nieuwe functie volgens de brontekst (+1)"
+      ],
+      "actionLine": "De bron: “you can now bring your personal skills, custom agents, and custom instructions into Copilot in the cloud by pushing them to your dotfiles repository.”",
+      "priority": "secundair",
+      "isPatch": false,
+      "belangrijk": false,
+      "bundleKey": null,
+      "points": null,
+      "alsoSeenAt": []
+    },
+    {
+      "id": "65485ecf032c34de",
+      "title": "Secret risk assessments now show enterprise public leaks",
+      "url": "https://blog.github.com/changelog/2026-12-17-secret-risk-assessments-show-enterprise-public-leaks",
+      "sourceId": "copilot",
+      "tool": "copilot",
+      "publishedAt": "2026-12-17T16:46:51.000Z",
+      "excerpt": "You can now see how many secrets GitHub public monitoring has attributed to your enterprise in a secret risk assessment, even if your enterprise doesn't have GitHub Secret Protection. This feature is generally available to GitHub Enterprise Cloud customers, helping you understand your exposure and decide what to do next. Enterprise admins can see the parent enterprise’s count of publicly leaked secrets in an organization’s secret risk assessment.…",
+      "version": null,
+      "category": "nieuwe-functie",
+      "score": 4,
+      "scoreReasons": [
+        "Secundaire bron (start op 3)",
+        "Nieuwe functie volgens de brontekst (+1)"
+      ],
+      "actionLine": "De bron: “you can now see how many secrets GitHub public monitoring has attributed to your enterprise in a secret risk assessment, even if your enterprise doesn't have GitHub Secret.”",
+      "priority": "secundair",
+      "isPatch": false,
+      "belangrijk": false,
+      "bundleKey": null,
+      "points": null,
+      "alsoSeenAt": []
+    },
+    {
+      "id": "6fba0cc47705a9a7",
+      "title": "GitHub Code Quality checks billing before you enable it",
+      "url": "https://blog.github.com/changelog/2026-12-17-billing-prerequisites-for-enabling-code-quality-ga",
+      "sourceId": "copilot",
+      "tool": "copilot",
+      "publishedAt": "2026-12-17T16:20:31.000Z",
+      "excerpt": "On GitHub Team and GitHub Enterprise Cloud, you now need billing set up for your organization or enterprise to enable GitHub Code Quality on private or internal repositories. This check leaves existing settings unchanged. On GitHub Free, Code Quality now skips CodeQL scans on private or internal repositories. Scans can resume with the same settings if you upgrade your organization to a paid plan or make the repository public. If billing blocks you, check…",
+      "version": null,
+      "category": "overig",
+      "score": 3,
+      "scoreReasons": [
+        "Secundaire bron (start op 3)"
+      ],
+      "actionLine": null,
+      "priority": "secundair",
+      "isPatch": false,
+      "belangrijk": false,
+      "bundleKey": null,
+      "points": null,
+      "alsoSeenAt": []
+    },
+    {
+      "id": "166ec4b4543d2022",
+      "title": "Extended-retention models are enabled in Enterprise workspaces",
+      "url": "https://docs.lovable.dev/changelog#dec-17-2026",
+      "sourceId": "lovable",
+      "tool": "lovable",
+      "publishedAt": "2026-12-17T16:08:27.000Z",
+      "excerpt": "Extended-retention models are enabled in Enterprise workspaces Lovable has enabled Extended-retention models in Enterprise workspaces where no admin or owner had chosen a value. These workspaces can now use some of Lovable's most capable models, both while Lovable builds your projects and in the AI features of your published apps. The providers of these models retain prompts and outputs for up to 30 days, only for security, trust and safety, and do not…",
+      "version": null,
+      "category": "overig",
+      "score": 3,
+      "scoreReasons": [
+        "Secundaire bron (start op 3)"
+      ],
+      "actionLine": null,
+      "priority": "secundair",
+      "isPatch": false,
+      "belangrijk": false,
+      "bundleKey": null,
+      "points": null,
+      "alsoSeenAt": []
+    },
     {
       "id": "b5f1e80e3870fd96",
       "title": "Replit Cloud Agents now keep your apps safe with OpenAI Daybreak Trusted Access",
@@ -180,7 +270,7 @@
       "isPatch": false,
       "belangrijk": false,
       "bundleKey": null,
-      "points": 314,
+      "points": 352,
       "alsoSeenAt": []
     },
     {
@@ -425,6 +515,30 @@
       ],
       "actionLine": null,
       "priority": "secundair",
+      "isPatch": false,
+      "belangrijk": false,
+      "bundleKey": null,
+      "points": null,
+      "alsoSeenAt": []
+    },
+    {
+      "id": "92601a8b8bb2c0f8",
+      "title": "Grok Build for Android 0.4.0 (beta)",
+      "url": "https://grok.com/product/build/changelog#android-v0.4.0",
+      "sourceId": "grok-build",
+      "tool": "grok-build",
+      "publishedAt": "2026-12-16T00:00:00.000Z",
+      "excerpt": "• Grok Build is now available on Android in beta",
+      "version": "0.4.0",
+      "category": "nieuwe-functie",
+      "score": 5,
+      "scoreReasons": [
+        "Prioriteitsbron (start op 4)",
+        "Nieuwe functie volgens de brontekst (+1)",
+        "Stabiele release, geen patch (+1)"
+      ],
+      "actionLine": "De bron meldt dat dit nu beschikbaar is.",
+      "priority": "primair",
       "isPatch": false,
       "belangrijk": false,
       "bundleKey": null,
@@ -730,7 +844,7 @@
       "isPatch": false,
       "belangrijk": false,
       "bundleKey": null,
-      "points": 158,
+      "points": 159,
       "alsoSeenAt": []
     },
     {
@@ -3173,28 +3287,6 @@
       "tool": "copilot",
       "publishedAt": "2026-12-02T16:31:54.000Z",
       "excerpt": "Starting January 1, 2027, the Get billing usage report REST API endpoints return only data from the past 24 months. This matches the retention of the other billing usage report endpoints, such as the AI credit and premium request usage reports. This affects users and organizations on all plans, and enterprises on GitHub Enterprise Cloud, including those with data residency. If you need usage data older than 24 months, export it from these endpoints…",
-      "version": null,
-      "category": "overig",
-      "score": 3,
-      "scoreReasons": [
-        "Secundaire bron (start op 3)"
-      ],
-      "actionLine": null,
-      "priority": "secundair",
-      "isPatch": false,
-      "belangrijk": false,
-      "bundleKey": null,
-      "points": null,
-      "alsoSeenAt": []
-    },
-    {
-      "id": "33604c7d1eb2ca62",
-      "title": "Usage reports now include a user ID column",
-      "url": "https://blog.github.com/changelog/2026-12-02-usage-reports-now-include-a-user-id-column",
-      "sourceId": "copilot",
-      "tool": "copilot",
-      "publishedAt": "2026-12-02T16:07:21.000Z",
-      "excerpt": "Usage reports that include a username column now include a user_id column next to it. The column contains the ID of the account that generated the usage, including bot accounts, and it's empty for usage that isn't tied to an account. You can use it to: • Identify usage from deleted accounts, which have an empty username . • Follow a user's usage after they change their username. • Match report rows to events in your audit log. This change applies to the…",
       "version": null,
       "category": "overig",
       "score": 3,
@@ -6032,28 +6124,6 @@
       "tool": "lovable",
       "publishedAt": "2026-11-08T22:45:58.000Z",
       "excerpt": "Approve requests to use your internally published app When someone outside the audience opens an app you published internally, they can now ask you for access , with an optional message. The request arrives in your Inbox , where you approve or decline it, and Lovable emails the person either way. When you approve, Lovable adds the person to the app's audience without publishing again. They get no access to the project. After a decline, they can ask again…",
-      "version": null,
-      "category": "overig",
-      "score": 3,
-      "scoreReasons": [
-        "Secundaire bron (start op 3)"
-      ],
-      "actionLine": null,
-      "priority": "secundair",
-      "isPatch": false,
-      "belangrijk": false,
-      "bundleKey": null,
-      "points": null,
-      "alsoSeenAt": []
-    },
-    {
-      "id": "913fd5789cce01b8",
-      "title": "Require approval to enable a backend in a project",
-      "url": "https://docs.lovable.dev/changelog#nov-7-2026",
-      "sourceId": "lovable",
-      "tool": "lovable",
-      "publishedAt": "2026-11-08T22:45:58.000Z",
-      "excerpt": "Require approval to enable a backend in a project On Enterprise plans, a workspace policy can now require an admin or owner to approve before anyone enables Lovable backend services in a project. Lovable backend services is the built-in backend where an app's database, user accounts, and file storage live. A member who asks Lovable for something that needs a backend sends a request with an optional message, and an admin or owner approves or denies it in…",
       "version": null,
       "category": "overig",
       "score": 3,
