@@ -1,6 +1,29 @@
 {
-  "generatedAt": "2026-12-18T05:31:06.197Z",
+  "generatedAt": "2026-12-18T12:54:55.433Z",
   "items": [
+    {
+      "id": "8b3ab1cf59458ed8",
+      "title": "llm-openai-via-codex 0.1a1",
+      "url": "https://simonwillison.net/2026/Dec/18/llm-openai-via-codex",
+      "sourceId": "simon-willison",
+      "tool": "simon-willison",
+      "publishedAt": "2026-12-18T07:10:13.000Z",
+      "excerpt": "I fixed this plugin for compatibility with the latest LLM releases. It uses your existing OpenAI Codex/ChatGPT session to provide access to models that are then billed to your existing subscription.",
+      "version": null,
+      "category": "overig",
+      "score": 2,
+      "scoreReasons": [
+        "Communitybron (start op 2)",
+        "Community blijft maximaal 4, tenzij beveiliging, prijs of breaking change"
+      ],
+      "actionLine": null,
+      "priority": "community",
+      "isPatch": false,
+      "belangrijk": false,
+      "bundleKey": null,
+      "points": null,
+      "alsoSeenAt": []
+    },
     {
       "id": "71b662a530543c98",
       "title": "Corrected VS Code agent counts in Copilot usage metrics",
@@ -521,7 +544,7 @@
       "isPatch": false,
       "belangrijk": false,
       "bundleKey": null,
-      "points": 358,
+      "points": 360,
       "alsoSeenAt": []
     },
     {
@@ -2309,29 +2332,6 @@
       "alsoSeenAt": []
     },
     {
-      "id": "f85627619834ce68",
-      "title": "Running local LLMs like Qwen inside Datasette to analyze data and build custom apps (Advent Day 9)",
-      "url": "https://simonwillison.net/2026/Dec/9/running-local-llms",
-      "sourceId": "simon-willison",
-      "tool": "simon-willison",
-      "publishedAt": "2026-12-09T23:56:27.000Z",
-      "excerpt": "Running local LLMs like Qwen inside Datasette to analyze data and build custom apps (Advent Day 9) datasette-llama-server is a brand new plugin for Datasette that uses a llama-server subprocess (from llama.cpp ) to serve local models that can then be prompted through Datasette Agent . In this video I demonstrate the new plugin running both Qwen 3.5 4B (2.7 GB) and Qwen 4 35B-A3B (58.8 GB) to explore data in Datasette, answer questions, and even build a…",
-      "version": null,
-      "category": "overig",
-      "score": 2,
-      "scoreReasons": [
-        "Communitybron (start op 2)",
-        "Community blijft maximaal 4, tenzij beveiliging, prijs of breaking change"
-      ],
-      "actionLine": null,
-      "priority": "community",
-      "isPatch": false,
-      "belangrijk": false,
-      "bundleKey": null,
-      "points": null,
-      "alsoSeenAt": []
-    },
-    {
       "id": "ba565683dff6a505",
       "title": "Severity filters for GitHub Copilot code review",
       "url": "https://blog.github.com/changelog/2026-12-09-filter-comments-by-severity-in-copilot-code-review-ga",
@@ -3396,7 +3396,13 @@
       "belangrijk": false,
       "bundleKey": "grok-build:2026-12-03",
       "points": null,
-      "alsoSeenAt": []
+      "alsoSeenAt": [
+        {
+          "sourceId": "grok-build",
+          "url": "https://grok.com/product/build/changelog#v1.0.94",
+          "title": "Grok Build 1.0.94"
+        }
+      ]
     },
     {
       "id": "fd35e68fa451ce90",
@@ -3419,7 +3425,13 @@
       "belangrijk": false,
       "bundleKey": "grok-build:2026-12-03",
       "points": null,
-      "alsoSeenAt": []
+      "alsoSeenAt": [
+        {
+          "sourceId": "grok-build",
+          "url": "https://grok.com/product/build/changelog#v1.0.93",
+          "title": "Grok Build 1.0.93"
+        }
+      ]
     },
     {
       "id": "49abbdc1c6e300e0",
@@ -3876,13 +3888,7 @@
       "belangrijk": false,
       "bundleKey": "grok-build:2026-11-30",
       "points": null,
-      "alsoSeenAt": [
-        {
-          "sourceId": "releasebot-xai",
-          "url": "https://releasebot.io/updates/xai#grok-build-2-0-5",
-          "title": "Grok Build 2.0.5"
-        }
-      ]
+      "alsoSeenAt": []
     },
     {
       "id": "cd945d8a59b3cf18",
@@ -3996,7 +4002,13 @@
       "belangrijk": false,
       "bundleKey": "grok-build:2026-11-26",
       "points": null,
-      "alsoSeenAt": []
+      "alsoSeenAt": [
+        {
+          "sourceId": "grok-build",
+          "url": "https://grok.com/product/build/changelog#v1.0.90",
+          "title": "Grok Build 1.0.90"
+        }
+      ]
     },
     {
       "id": "1a47d7fab1609a43",
@@ -4111,7 +4123,13 @@
       "belangrijk": false,
       "bundleKey": "grok-build:2026-11-25",
       "points": null,
-      "alsoSeenAt": []
+      "alsoSeenAt": [
+        {
+          "sourceId": "grok-build",
+          "url": "https://grok.com/product/build/changelog#v1.0.91",
+          "title": "Grok Build 1.0.91"
+        }
+      ]
     },
     {
       "id": "8e6e6b07208cb309",
@@ -4134,7 +4152,13 @@
       "belangrijk": false,
       "bundleKey": "grok-build:2026-11-25",
       "points": null,
-      "alsoSeenAt": []
+      "alsoSeenAt": [
+        {
+          "sourceId": "grok-build",
+          "url": "https://grok.com/product/build/changelog#v1.0.92",
+          "title": "Grok Build 1.0.92"
+        }
+      ]
     },
     {
       "id": "29350d7ef0932c55",
@@ -4338,7 +4362,13 @@
       "belangrijk": false,
       "bundleKey": "grok-build:2026-11-22",
       "points": null,
-      "alsoSeenAt": []
+      "alsoSeenAt": [
+        {
+          "sourceId": "grok-build",
+          "url": "https://grok.com/product/build/changelog#v1.0.88",
+          "title": "Grok Build 1.0.88"
+        }
+      ]
     },
     {
       "id": "2ff577efb5c630ab",
@@ -4361,7 +4391,13 @@
       "belangrijk": false,
       "bundleKey": "grok-build:2026-11-21",
       "points": null,
-      "alsoSeenAt": []
+      "alsoSeenAt": [
+        {
+          "sourceId": "grok-build",
+          "url": "https://grok.com/product/build/changelog#v1.0.89",
+          "title": "Grok Build 1.0.89"
+        }
+      ]
     },
     {
       "id": "fdc4cffb6fa79465",
@@ -4841,7 +4877,13 @@
       "belangrijk": false,
       "bundleKey": "grok-build:2026-11-18",
       "points": null,
-      "alsoSeenAt": []
+      "alsoSeenAt": [
+        {
+          "sourceId": "grok-build",
+          "url": "https://grok.com/product/build/changelog#v1.0.86",
+          "title": "Grok Build 1.0.86"
+        }
+      ]
     },
     {
       "id": "a0bc540afecc5b6f",
@@ -4864,7 +4906,13 @@
       "belangrijk": false,
       "bundleKey": "grok-build:2026-11-18",
       "points": null,
-      "alsoSeenAt": []
+      "alsoSeenAt": [
+        {
+          "sourceId": "grok-build",
+          "url": "https://grok.com/product/build/changelog#v1.0.87",
+          "title": "Grok Build 1.0.87"
+        }
+      ]
     },
     {
       "id": "8f7a055a1b360233",
@@ -5577,7 +5625,13 @@
       "belangrijk": false,
       "bundleKey": "grok-build:2026-11-13",
       "points": null,
-      "alsoSeenAt": []
+      "alsoSeenAt": [
+        {
+          "sourceId": "grok-build",
+          "url": "https://grok.com/product/build/changelog#v1.0.85",
+          "title": "Grok Build 1.0.85"
+        }
+      ]
     },
     {
       "id": "8427d4fee9a7d1b9",
@@ -5739,7 +5793,13 @@
       "belangrijk": false,
       "bundleKey": "grok-build:2026-11-12",
       "points": null,
-      "alsoSeenAt": []
+      "alsoSeenAt": [
+        {
+          "sourceId": "grok-build",
+          "url": "https://grok.com/product/build/changelog#v1.0.84",
+          "title": "Grok Build 1.0.84"
+        }
+      ]
     },
     {
       "id": "917e81f74d6a6479",
@@ -5809,7 +5869,13 @@
       "belangrijk": false,
       "bundleKey": "grok-build:2026-11-11",
       "points": null,
-      "alsoSeenAt": []
+      "alsoSeenAt": [
+        {
+          "sourceId": "grok-build",
+          "url": "https://grok.com/product/build/changelog#v1.0.77",
+          "title": "Grok Build 1.0.77"
+        }
+      ]
     },
     {
       "id": "8605b9f00a5a12cb",
@@ -5832,7 +5898,13 @@
       "belangrijk": false,
       "bundleKey": "grok-build:2026-11-11",
       "points": null,
-      "alsoSeenAt": []
+      "alsoSeenAt": [
+        {
+          "sourceId": "grok-build",
+          "url": "https://grok.com/product/build/changelog#v1.0.82",
+          "title": "Grok Build 1.0.82"
+        }
+      ]
     },
     {
       "id": "da505c2f8ce64719",
@@ -5855,7 +5927,13 @@
       "belangrijk": false,
       "bundleKey": "grok-build:2026-11-11",
       "points": null,
-      "alsoSeenAt": []
+      "alsoSeenAt": [
+        {
+          "sourceId": "grok-build",
+          "url": "https://grok.com/product/build/changelog#v1.0.81",
+          "title": "Grok Build 1.0.81"
+        }
+      ]
     },
     {
       "id": "e31c17dbbe3f7930",
@@ -5901,7 +5979,13 @@
       "belangrijk": false,
       "bundleKey": "grok-build:2026-11-11",
       "points": null,
-      "alsoSeenAt": []
+      "alsoSeenAt": [
+        {
+          "sourceId": "grok-build",
+          "url": "https://grok.com/product/build/changelog#v1.0.83",
+          "title": "Grok Build 1.0.83"
+        }
+      ]
     },
     {
       "id": "ee2d4da213dcacbe",
@@ -5924,7 +6008,13 @@
       "belangrijk": false,
       "bundleKey": "grok-build:2026-11-11",
       "points": null,
-      "alsoSeenAt": []
+      "alsoSeenAt": [
+        {
+          "sourceId": "grok-build",
+          "url": "https://grok.com/product/build/changelog#v1.0.74",
+          "title": "Grok Build 1.0.74"
+        }
+      ]
     },
     {
       "id": "3d3fe24ae54746b9",
@@ -6107,7 +6197,13 @@
       "belangrijk": false,
       "bundleKey": "grok-build:2026-11-09",
       "points": null,
-      "alsoSeenAt": []
+      "alsoSeenAt": [
+        {
+          "sourceId": "grok-build",
+          "url": "https://grok.com/product/build/changelog#v1.0.80",
+          "title": "Grok Build 1.0.80"
+        }
+      ]
     },
     {
       "id": "7279450e0751bdd2",
@@ -6219,7 +6315,13 @@
       "belangrijk": false,
       "bundleKey": "grok-build:2026-11-08",
       "points": null,
-      "alsoSeenAt": []
+      "alsoSeenAt": [
+        {
+          "sourceId": "grok-build",
+          "url": "https://grok.com/product/build/changelog#v1.0.79",
+          "title": "Grok Build 1.0.79"
+        }
+      ]
     },
     {
       "id": "c7d54ca29ffdbfac",
@@ -6357,7 +6459,13 @@
       "belangrijk": false,
       "bundleKey": "grok-build:2026-11-06",
       "points": null,
-      "alsoSeenAt": []
+      "alsoSeenAt": [
+        {
+          "sourceId": "grok-build",
+          "url": "https://grok.com/product/build/changelog#v1.0.78",
+          "title": "Grok Build 1.0.78"
+        }
+      ]
     },
     {
       "id": "c9e260814e66b368",
@@ -6563,7 +6671,13 @@
       "belangrijk": false,
       "bundleKey": "grok-build:2026-11-04",
       "points": null,
-      "alsoSeenAt": []
+      "alsoSeenAt": [
+        {
+          "sourceId": "grok-build",
+          "url": "https://grok.com/product/build/changelog#v1.0.76",
+          "title": "Grok Build 1.0.76"
+        }
+      ]
     },
     {
       "id": "d5fe14b7b77af79b",
@@ -6586,7 +6700,13 @@
       "belangrijk": false,
       "bundleKey": "grok-build:2026-11-04",
       "points": null,
-      "alsoSeenAt": []
+      "alsoSeenAt": [
+        {
+          "sourceId": "grok-build",
+          "url": "https://grok.com/product/build/changelog#v1.0.75",
+          "title": "Grok Build 1.0.75"
+        }
+      ]
     },
     {
       "id": "0eec722f11509f67",
@@ -6883,7 +7003,13 @@
       "belangrijk": false,
       "bundleKey": "grok-build:2026-10-28",
       "points": null,
-      "alsoSeenAt": []
+      "alsoSeenAt": [
+        {
+          "sourceId": "grok-build",
+          "url": "https://grok.com/product/build/changelog#v1.0.73",
+          "title": "Grok Build 1.0.73"
+        }
+      ]
     },
     {
       "id": "451b839194f1d8cc",
@@ -7020,7 +7146,13 @@
       "belangrijk": false,
       "bundleKey": "grok-build:2026-10-27",
       "points": null,
-      "alsoSeenAt": []
+      "alsoSeenAt": [
+        {
+          "sourceId": "grok-build",
+          "url": "https://grok.com/product/build/changelog#v1.0.72",
+          "title": "Grok Build 1.0.72"
+        }
+      ]
     },
     {
       "id": "a9c488820a62ac4a",
