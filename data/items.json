@@ -1,6 +1,98 @@
 {
-  "generatedAt": "2026-12-18T12:54:55.433Z",
+  "generatedAt": "2026-12-18T19:48:55.664Z",
   "items": [
+    {
+      "id": "1c6e818c74d75846",
+      "title": "GitHub Apps now trust Actions workflows as credentials",
+      "url": "https://blog.github.com/changelog/2026-12-18-github-apps-now-trust-actions-workflows-as-credentials",
+      "sourceId": "copilot",
+      "tool": "copilot",
+      "publishedAt": "2026-12-18T19:13:01.000Z",
+      "excerpt": "As part of our continued efforts to strengthen GitHub Actions security, GitHub Apps introduced workload federation support for GitHub Actions workflows, now in public preview. A trusted workflow can use its OpenID Connect (OIDC) token as a federated credential to authenticate as an app, reducing the need to store and rotate static GitHub credentials in Actions secrets. Previously, if your workflows used a GitHub App to access organization resources or…",
+      "version": null,
+      "category": "nieuwe-functie",
+      "score": 4,
+      "scoreReasons": [
+        "Secundaire bron (start op 3)",
+        "Nieuwe functie volgens de brontekst (+1)"
+      ],
+      "actionLine": null,
+      "priority": "secundair",
+      "isPatch": false,
+      "belangrijk": false,
+      "bundleKey": null,
+      "points": null,
+      "alsoSeenAt": []
+    },
+    {
+      "id": "808fdc0857f1583e",
+      "title": "Gemini Helium in GitHub Copilot",
+      "url": "https://blog.github.com/changelog/2026-12-18-gemini-helium-in-github-copilot",
+      "sourceId": "copilot",
+      "tool": "copilot",
+      "publishedAt": "2026-12-18T18:58:43.000Z",
+      "excerpt": "Google's Gemini Helium is now generally available in GitHub Copilot. Its intended use includes agentic coding, working through a task using a sequence of tool calls. Try it for tool-assisted, multistep development workflows in the Copilot app, CLI, and Visual Studio Code. This model is billed at provider list pricing under usage-based billing. See Models and pricing for GitHub Copilot for details. Gemini Helium is available on Copilot Pro, Copilot Pro+,…",
+      "version": null,
+      "category": "nieuwe-functie",
+      "score": 4,
+      "scoreReasons": [
+        "Secundaire bron (start op 3)",
+        "Nieuwe functie volgens de brontekst (+1)"
+      ],
+      "actionLine": null,
+      "priority": "secundair",
+      "isPatch": false,
+      "belangrijk": false,
+      "bundleKey": null,
+      "points": null,
+      "alsoSeenAt": []
+    },
+    {
+      "id": "b625d908c2d8f99d",
+      "title": "AI Scan adds alerts for weak and classical cryptography",
+      "url": "https://blog.github.com/changelog/2026-12-18-ai-scan-support-for-cryptographic-strength-and-pqc-migration-alerts-public-previ",
+      "sourceId": "copilot",
+      "tool": "copilot",
+      "publishedAt": "2026-12-18T13:37:18.000Z",
+      "excerpt": "You can now use AI Scan for repositories in GitHub code scanning to spot weak cryptography and prepare for a move to post-quantum cryptography (PQC). When reviewing cryptography across repositories, searching for algorithm names shows where they appear, but not whether they are used to secure a connection, verify a signature, or run a test. • Weak cryptography that you may need to replace or configure more securely. • Classical cryptography that may need…",
+      "version": null,
+      "category": "nieuwe-functie",
+      "score": 4,
+      "scoreReasons": [
+        "Secundaire bron (start op 3)",
+        "Nieuwe functie volgens de brontekst (+1)"
+      ],
+      "actionLine": "De bron: “you can now use AI Scan for repositories in GitHub code scanning to spot weak cryptography and prepare for a move to post-quantum cryptography (PQC).”",
+      "priority": "secundair",
+      "isPatch": false,
+      "belangrijk": false,
+      "bundleKey": null,
+      "points": null,
+      "alsoSeenAt": []
+    },
+    {
+      "id": "3869b80349c8dd10",
+      "title": "Separate policy for Copilot in GitHub Mobile",
+      "url": "https://blog.github.com/changelog/2026-12-18-standalone-policy-for-copilot-in-github-mobile-ga",
+      "sourceId": "copilot",
+      "tool": "copilot",
+      "publishedAt": "2026-12-18T13:32:36.000Z",
+      "excerpt": "You can now control whether your teams can use GitHub Copilot in GitHub Mobile from an enterprise setting. The policy is generally available. Previously, the Copilot in the cloud policy governed access on GitHub.com and in GitHub Mobile together. The mobile setting now sits under that broader policy, so you can turn off Copilot in the mobile app while keeping it available on GitHub.com. As a sub-policy of Copilot in the cloud, this setting inherits the…",
+      "version": null,
+      "category": "nieuwe-functie",
+      "score": 4,
+      "scoreReasons": [
+        "Secundaire bron (start op 3)",
+        "Nieuwe functie volgens de brontekst (+1)"
+      ],
+      "actionLine": "De bron: “you can now control whether your teams can use GitHub Copilot in GitHub Mobile from an enterprise setting.”",
+      "priority": "secundair",
+      "isPatch": false,
+      "belangrijk": false,
+      "bundleKey": null,
+      "points": null,
+      "alsoSeenAt": []
+    },
     {
       "id": "8b3ab1cf59458ed8",
       "title": "llm-openai-via-codex 0.1a1",
@@ -62,6 +154,28 @@
         "Nieuwe functie volgens de brontekst (+1)"
       ],
       "actionLine": "De bron: “you can now see the latest Copilot app version recorded for each user in per-user Copilot usage metrics reports.”",
+      "priority": "secundair",
+      "isPatch": false,
+      "belangrijk": false,
+      "bundleKey": null,
+      "points": null,
+      "alsoSeenAt": []
+    },
+    {
+      "id": "d83a856607b58afd",
+      "title": "Market beyond your means",
+      "url": "https://openai.com/index/market-beyond-your-means",
+      "sourceId": "openai-news",
+      "tool": "openai",
+      "publishedAt": "2026-12-18T00:00:00.000Z",
+      "excerpt": "Use ChatGPT for Marketing to turn customer research into campaign briefs, on-brand emails, ads, and videos with the new Marketing plugin.",
+      "version": null,
+      "category": "overig",
+      "score": 3,
+      "scoreReasons": [
+        "Secundaire bron (start op 3)"
+      ],
+      "actionLine": null,
       "priority": "secundair",
       "isPatch": false,
       "belangrijk": false,
@@ -544,7 +658,7 @@
       "isPatch": false,
       "belangrijk": false,
       "bundleKey": null,
-      "points": 360,
+      "points": 362,
       "alsoSeenAt": []
     },
     {
@@ -959,7 +1073,13 @@
       "belangrijk": false,
       "bundleKey": null,
       "points": null,
-      "alsoSeenAt": []
+      "alsoSeenAt": [
+        {
+          "sourceId": "copilot",
+          "url": "https://blog.github.com/changelog/2026-12-18-github-copilot-models-deprecated-on-december-18-2026",
+          "title": "GitHub Copilot models deprecated on December 18, 2026"
+        }
+      ]
     },
     {
       "id": "9a15d0343332065f",
@@ -4287,28 +4407,6 @@
       "scoreReasons": [
         "Secundaire bron (start op 3)",
         "Stabiele release, geen patch (+1)"
-      ],
-      "actionLine": null,
-      "priority": "secundair",
-      "isPatch": false,
-      "belangrijk": false,
-      "bundleKey": null,
-      "points": null,
-      "alsoSeenAt": []
-    },
-    {
-      "id": "89a905d5eae9fa3e",
-      "title": "How iFood scales coding agents across 15,000 repositories",
-      "url": "https://openai.com/business/customer-stories/ifood",
-      "sourceId": "openai-news",
-      "tool": "openai",
-      "publishedAt": "2026-11-24T00:00:00.000Z",
-      "excerpt": "",
-      "version": null,
-      "category": "overig",
-      "score": 3,
-      "scoreReasons": [
-        "Secundaire bron (start op 3)"
       ],
       "actionLine": null,
       "priority": "secundair",
