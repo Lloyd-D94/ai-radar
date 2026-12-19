@@ -1,6 +1,51 @@
 {
-  "generatedAt": "2026-12-19T19:09:03.765Z",
+  "generatedAt": "2026-12-19T23:55:28.881Z",
   "items": [
+    {
+      "id": "40a5e57d23526698",
+      "title": "Require SSO for new accounts on your company's email domain",
+      "url": "https://docs.lovable.dev/changelog#dec-19-2026",
+      "sourceId": "lovable",
+      "tool": "lovable",
+      "publishedAt": "2026-12-19T22:51:40.000Z",
+      "excerpt": "Require SSO for new accounts on your company's email domain On Enterprise plans, workspace admins and owners can now enable Require SSO for the workspace's verified domains in Workspace settings → Admin → Identity . New people on those domains can then sign up only through your SSO provider. Existing accounts keep working. In an organization, an org admin enables it for the organization's domains in Organization settings → Access → Identity .",
+      "version": null,
+      "category": "overig",
+      "score": 3,
+      "scoreReasons": [
+        "Secundaire bron (start op 3)"
+      ],
+      "actionLine": null,
+      "priority": "secundair",
+      "isPatch": false,
+      "belangrijk": false,
+      "bundleKey": null,
+      "points": null,
+      "alsoSeenAt": []
+    },
+    {
+      "id": "8033923ccfbafa08",
+      "title": "Quoting Maciej Cegłowski",
+      "url": "https://simonwillison.net/2026/Dec/19/maciej-ceglowski",
+      "sourceId": "simon-willison",
+      "tool": "simon-willison",
+      "publishedAt": "2026-12-19T21:53:24.000Z",
+      "excerpt": "There was a sharp divide between participants who used AI coding assistants in their work, and those who had only interacted with them in text. Anyone who wrote code or massaged data with AI help was completely persuaded that AI was a transformative technology, while participants in the humanities and social sciences were more inclined to dismiss AI as an overhyped engine for turning mass copyright violations into bad student writing. It was hard to…",
+      "version": null,
+      "category": "overig",
+      "score": 2,
+      "scoreReasons": [
+        "Communitybron (start op 2)",
+        "Community blijft maximaal 4, tenzij beveiliging, prijs of breaking change"
+      ],
+      "actionLine": null,
+      "priority": "community",
+      "isPatch": false,
+      "belangrijk": false,
+      "bundleKey": null,
+      "points": null,
+      "alsoSeenAt": []
+    },
     {
       "id": "29cedc996d6b2041",
       "title": "Search open data portals and import data into Datasette (Datasette Advent Day 18)",
@@ -204,7 +249,7 @@
       "isPatch": false,
       "belangrijk": false,
       "bundleKey": null,
-      "points": 91,
+      "points": 92,
       "alsoSeenAt": []
     },
     {
@@ -1991,29 +2036,6 @@
           "title": "Grok Build 2.0.13"
         }
       ]
-    },
-    {
-      "id": "115ec7a0cef8ca4e",
-      "title": "Sign in with Bluesky for Datasette, plus an introduction to Datasette permissions (Advent Day 12)",
-      "url": "https://simonwillison.net/2026/Dec/12/sign-in-with-bluesky",
-      "sourceId": "simon-willison",
-      "tool": "simon-willison",
-      "publishedAt": "2026-12-12T23:54:53.000Z",
-      "excerpt": "Sign in with Bluesky for Datasette, plus an introduction to Datasette permissions (Advent Day 12) This video introduces the brand new datasette-auth-atproto plugin for Datasette, which adds the ability to \"Sign in with Bluesky\", or any other AT Protocol identity, to your Datasette instance. Unlike datasette-auth-github , this plugin does not require you to first configure an OAuth provider with a third party service. Install the plugin and it will start…",
-      "version": null,
-      "category": "overig",
-      "score": 2,
-      "scoreReasons": [
-        "Communitybron (start op 2)",
-        "Community blijft maximaal 4, tenzij beveiliging, prijs of breaking change"
-      ],
-      "actionLine": null,
-      "priority": "community",
-      "isPatch": false,
-      "belangrijk": false,
-      "bundleKey": null,
-      "points": null,
-      "alsoSeenAt": []
     },
     {
       "id": "5beae0da5c6e3869",
@@ -6286,28 +6308,6 @@
       "scoreReasons": [
         "Secundaire bron (start op 3)",
         "Nieuwe functie volgens de brontekst (+1)"
-      ],
-      "actionLine": null,
-      "priority": "secundair",
-      "isPatch": false,
-      "belangrijk": false,
-      "bundleKey": null,
-      "points": null,
-      "alsoSeenAt": []
-    },
-    {
-      "id": "6fe95617291bfea7",
-      "title": "App + chat connectors: Jira and Mailjet",
-      "url": "https://docs.lovable.dev/changelog#nov-9-2026",
-      "sourceId": "lovable",
-      "tool": "lovable",
-      "publishedAt": "2026-11-09T13:52:36.000Z",
-      "excerpt": "Jira lets apps search, create, and update issues on your Jira Cloud site and read its projects, boards, and sprints. Use it for sprint dashboards, bug and feedback intake forms, and triage views. Mailjet lets apps send transactional email from a sender or domain you validated in Mailjet, add contacts to your contact lists, and read delivery status, such as sent, opened, clicked, or bounced. Use it for order confirmations, newsletter signups, and delivery…",
-      "version": null,
-      "category": "overig",
-      "score": 3,
-      "scoreReasons": [
-        "Secundaire bron (start op 3)"
       ],
       "actionLine": null,
       "priority": "secundair",
