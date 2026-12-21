@@ -1,6 +1,53 @@
 {
-  "generatedAt": "2026-12-21T00:28:04.324Z",
+  "generatedAt": "2026-12-21T10:44:41.644Z",
   "items": [
+    {
+      "id": "2afbe1977bf544ed",
+      "title": "Code scanning webhook for completed SARIF uploads",
+      "url": "https://blog.github.com/changelog/2026-12-21-new-webhook-event-for-sarif-processing-completion",
+      "sourceId": "copilot",
+      "tool": "copilot",
+      "publishedAt": "2026-12-21T08:46:08.000Z",
+      "excerpt": "You can now tell when GitHub code scanning has finished processing a SARIF upload without polling the API. The code_scanning_analysis webhook sends a completed event when processing ends, whether it succeeds or fails. Your integration can wait for this event instead of reacting to individual alerts before the upload finishes. • If processing succeeds, the payload includes an API URL for the analyses from that upload. The resulting alerts are also…",
+      "version": null,
+      "category": "nieuwe-functie",
+      "score": 4,
+      "scoreReasons": [
+        "Secundaire bron (start op 3)",
+        "Nieuwe functie volgens de brontekst (+1)"
+      ],
+      "actionLine": "De bron: “you can now tell when GitHub code scanning has finished processing a SARIF upload without polling the API.”",
+      "priority": "secundair",
+      "isPatch": false,
+      "belangrijk": false,
+      "bundleKey": null,
+      "points": null,
+      "alsoSeenAt": []
+    },
+    {
+      "id": "62e65a4b46fb0126",
+      "title": "Anthropic to block Claude from being used to pretrain new AI models",
+      "url": "https://cnbc.com/2026/12/20/anthropic-ai-claude.html",
+      "sourceId": "hacker-news",
+      "tool": "hacker-news",
+      "publishedAt": "2026-12-21T01:30:52.000Z",
+      "excerpt": "",
+      "version": null,
+      "category": "overig",
+      "score": 3,
+      "scoreReasons": [
+        "Communitybron (start op 2)",
+        "Hoge community-score, 200+ punten (+1)",
+        "Community blijft maximaal 4, tenzij beveiliging, prijs of breaking change"
+      ],
+      "actionLine": null,
+      "priority": "community",
+      "isPatch": false,
+      "belangrijk": false,
+      "bundleKey": null,
+      "points": 546,
+      "alsoSeenAt": []
+    },
     {
       "id": "13aad096794888b0",
       "title": "The Web Component (Datasette Advent Day 20)",
@@ -68,7 +115,7 @@
       "isPatch": false,
       "belangrijk": false,
       "bundleKey": null,
-      "points": 365,
+      "points": 783,
       "alsoSeenAt": []
     },
     {
@@ -5765,30 +5812,6 @@
       "belangrijk": false,
       "bundleKey": null,
       "points": null,
-      "alsoSeenAt": []
-    },
-    {
-      "id": "1a09f77a4836fe9e",
-      "title": "Elevated errors on claude.ai, Claude Code, and platform.claude.com",
-      "url": "https://status.claude.com/incidents/nn11wk485zfn",
-      "sourceId": "hacker-news",
-      "tool": "hacker-news",
-      "publishedAt": "2026-11-13T10:18:13.000Z",
-      "excerpt": "",
-      "version": null,
-      "category": "overig",
-      "score": 3,
-      "scoreReasons": [
-        "Communitybron (start op 2)",
-        "Hoge community-score, 200+ punten (+1)",
-        "Community blijft maximaal 4, tenzij beveiliging, prijs of breaking change"
-      ],
-      "actionLine": null,
-      "priority": "community",
-      "isPatch": false,
-      "belangrijk": false,
-      "bundleKey": null,
-      "points": 494,
       "alsoSeenAt": []
     },
     {
