@@ -1,6 +1,120 @@
 {
-  "generatedAt": "2026-12-21T21:07:43.690Z",
+  "generatedAt": "2026-12-22T02:42:53.770Z",
   "items": [
+    {
+      "id": "8ebce5f7b4b9b227",
+      "title": "Quoting Artificial Analysis",
+      "url": "https://simonwillison.net/2026/Dec/21/artificial-analysis",
+      "sourceId": "simon-willison",
+      "tool": "simon-willison",
+      "publishedAt": "2026-12-21T23:59:32.000Z",
+      "excerpt": "Anthropic has released Claude Opus 5.6 and Claude Sonnet 5.6, with Opus 5.6 taking the #1 spot on the Artificial Analysis Intelligence Index at less than half the Cost per Task versus Fable 5.2 Claude Opus 5.6 (max) scores 65 on the Intelligence Index, up 3 points from the previous top-scorer Fable 5.2 and up 10 points from Opus 5.5. It is strong at every effort level: Opus 5.6 (low) scores higher than Opus 5.5 (max) (59 vs. 55).",
+      "version": null,
+      "category": "overig",
+      "score": 2,
+      "scoreReasons": [
+        "Communitybron (start op 2)",
+        "Community blijft maximaal 4, tenzij beveiliging, prijs of breaking change"
+      ],
+      "actionLine": null,
+      "priority": "community",
+      "isPatch": false,
+      "belangrijk": false,
+      "bundleKey": null,
+      "points": null,
+      "alsoSeenAt": []
+    },
+    {
+      "id": "96f349ad0804e67b",
+      "title": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
+      "url": "https://simonwillison.net/2026/Dec/21/claude-5-6",
+      "sourceId": "simon-willison",
+      "tool": "simon-willison",
+      "publishedAt": "2026-12-21T23:47:39.000Z",
+      "excerpt": "Anthropic released two new models today , presumably their last releases before Christmas. Claude Sonnet 5.6 and Claude Opus 5.6 are priced the same as their predecessors but appear to be major upgrades in terms of capabilities. They're accompanied by a 2x usage limit and a free reset for Anthropic subscribers to use during the holiday period. The release is overshadowed by Anthropic's recent announcement of new restrictions on how their models can be…",
+      "version": null,
+      "category": "model",
+      "score": 3,
+      "scoreReasons": [
+        "Communitybron (start op 2)",
+        "Model in de titel (+1)",
+        "Community blijft maximaal 4, tenzij beveiliging, prijs of breaking change"
+      ],
+      "actionLine": null,
+      "priority": "community",
+      "isPatch": false,
+      "belangrijk": false,
+      "bundleKey": null,
+      "points": null,
+      "alsoSeenAt": []
+    },
+    {
+      "id": "008881737e4b0659",
+      "title": "Email notification fixes on github.com",
+      "url": "https://blog.github.com/changelog/2026-12-21-email-notification-fixes-on-github-com",
+      "sourceId": "copilot",
+      "tool": "copilot",
+      "publishedAt": "2026-12-21T22:29:48.000Z",
+      "excerpt": "We’ve fixed several issues affecting notification emails on github.com, including updating email headers and the \"Pull Request pushes\" email setting. • Restored recipient email headers: When you participate in a thread, your email address is again included in Cc: with your profile name when available. Notification emails also include the X-GitHub-Recipient-Address header again. • Fixed the \"Pull Request pushes\" email setting: Your \"Pull Request pushes\"…",
+      "version": null,
+      "category": "overig",
+      "score": 3,
+      "scoreReasons": [
+        "Secundaire bron (start op 3)"
+      ],
+      "actionLine": null,
+      "priority": "secundair",
+      "isPatch": false,
+      "belangrijk": false,
+      "bundleKey": null,
+      "points": null,
+      "alsoSeenAt": []
+    },
+    {
+      "id": "599016a9b00a83d4",
+      "title": "App + chat connectors: Freshdesk, Twenty CRM, and Axiom",
+      "url": "https://docs.lovable.dev/changelog#dec-21-2026",
+      "sourceId": "lovable",
+      "tool": "lovable",
+      "publishedAt": "2026-12-21T22:11:32.000Z",
+      "excerpt": "App + chat connectors: Freshdesk, Twenty CRM, and Axiom Freshdesk lets apps list, create, and update support tickets, send public replies and private notes, look up contacts and companies, and read solution articles. Use it for ticket queues, reply forms, and customer lookups. Twenty CRM lets apps read, create, update, and delete people, companies, opportunities, tasks, and notes in Twenty Cloud. Use it for lead forms, sales dashboards, and client…",
+      "version": null,
+      "category": "overig",
+      "score": 3,
+      "scoreReasons": [
+        "Secundaire bron (start op 3)"
+      ],
+      "actionLine": null,
+      "priority": "secundair",
+      "isPatch": false,
+      "belangrijk": false,
+      "bundleKey": null,
+      "points": null,
+      "alsoSeenAt": []
+    },
+    {
+      "id": "60d3617e4c07d58d",
+      "title": "Claude Opus 5.6 and Claude Sonnet 5.6 in GitHub Copilot",
+      "url": "https://blog.github.com/changelog/2026-12-21-claude-opus-5-6-and-claude-sonnet-5-6-in-github-copilot",
+      "sourceId": "copilot",
+      "tool": "copilot",
+      "publishedAt": "2026-12-21T22:00:36.000Z",
+      "excerpt": "Claude Opus 5.6 and Claude Sonnet 5.6, Anthropic's newest Opus and Sonnet models, are now generally available in GitHub Copilot. Claude Opus 5.6 requires data retention by default to operate Anthropic's safety classifiers. Zero data retention (ZDR) is available for eligible enterprise customers. For details, see Enabling access . Claude Opus 5.6 is designed for agentic coding, long-running tasks, and complex knowledge work. In early testing, Opus 5.6…",
+      "version": null,
+      "category": "model",
+      "score": 4,
+      "scoreReasons": [
+        "Secundaire bron (start op 3)",
+        "Model in de titel (+1)"
+      ],
+      "actionLine": null,
+      "priority": "secundair",
+      "isPatch": false,
+      "belangrijk": false,
+      "bundleKey": null,
+      "points": null,
+      "alsoSeenAt": []
+    },
     {
       "id": "a7b0c6bc3d1ffe1c",
       "title": "Datasette Files (Datasette Advent Day 21)",
@@ -91,7 +205,7 @@
       "isPatch": false,
       "belangrijk": false,
       "bundleKey": null,
-      "points": 561,
+      "points": 564,
       "alsoSeenAt": []
     },
     {
@@ -161,7 +275,7 @@
       "isPatch": false,
       "belangrijk": false,
       "bundleKey": null,
-      "points": 841,
+      "points": 846,
       "alsoSeenAt": []
     },
     {
@@ -1457,13 +1571,7 @@
       "belangrijk": false,
       "bundleKey": null,
       "points": null,
-      "alsoSeenAt": [
-        {
-          "sourceId": "simon-willison",
-          "url": "https://simonwillison.net/2026/Dec/15/datasette-agent-sandbox",
-          "title": "datasette-agent-sandbox 0.1a0"
-        }
-      ]
+      "alsoSeenAt": []
     },
     {
       "id": "c4885579cb69c9c4",
@@ -1895,52 +2003,6 @@
       ],
       "actionLine": null,
       "priority": "secundair",
-      "isPatch": false,
-      "belangrijk": false,
-      "bundleKey": null,
-      "points": null,
-      "alsoSeenAt": []
-    },
-    {
-      "id": "46472ac689c155d9",
-      "title": "Refactoring tables in Datasette with \"extract columns\" (Datasette Advent Day 14)",
-      "url": "https://simonwillison.net/2026/Dec/14/refactoring-tables",
-      "sourceId": "simon-willison",
-      "tool": "simon-willison",
-      "publishedAt": "2026-12-14T23:52:55.000Z",
-      "excerpt": "Refactoring tables in Datasette with \"extract columns\" (Datasette Advent Day 14) Today's demo is a feature that I just landed but have not yet released in an alpha - \"extract columns\" ( PR here ), which adds a UI to Datasette for refactoring a denormalized table by extracting one or several columns into a separate foreign key relationship table. I'm evolving Datasette to add more features for cleaning data. This one is a UI over the sqlite-utils extract…",
-      "version": null,
-      "category": "overig",
-      "score": 2,
-      "scoreReasons": [
-        "Communitybron (start op 2)",
-        "Community blijft maximaal 4, tenzij beveiliging, prijs of breaking change"
-      ],
-      "actionLine": null,
-      "priority": "community",
-      "isPatch": false,
-      "belangrijk": false,
-      "bundleKey": null,
-      "points": null,
-      "alsoSeenAt": []
-    },
-    {
-      "id": "23c056fae3147705",
-      "title": "Quoting Sarah Drasner",
-      "url": "https://simonwillison.net/2026/Dec/14/sarah-drasner",
-      "sourceId": "simon-willison",
-      "tool": "simon-willison",
-      "publishedAt": "2026-12-14T23:01:10.000Z",
-      "excerpt": "AI has changed things : it absorbs a lot of the toolchain and FFI/binding friction that kept teams away from targeting WASM, while creating a massive new need for fast, portable sandboxes. [...] You don't need a Google-sized platform team to care anymore. If you're building plugin systems, edge compute, multi-client shared logic, or sandboxes for agent-generated code, the math on WASM has changed. Worth a fresh look if you wrote it off a couple years…",
-      "version": null,
-      "category": "overig",
-      "score": 2,
-      "scoreReasons": [
-        "Communitybron (start op 2)",
-        "Community blijft maximaal 4, tenzij beveiliging, prijs of breaking change"
-      ],
-      "actionLine": null,
-      "priority": "community",
       "isPatch": false,
       "belangrijk": false,
       "bundleKey": null,
@@ -3374,28 +3436,6 @@
       "tool": "copilot",
       "publishedAt": "2026-12-04T22:59:55.000Z",
       "excerpt": "Starting January 5, 2027, newly registered GitHub Apps and OAuth apps support only expiring user access tokens. Tokens issued before then aren't affected. Expiring user tokens were already turned on by default for new apps, but you could opt out during registration and issue user tokens that never expired. A non-expiring token stays valid until it's revoked, so a leaked token can be used indefinitely. Requiring expiration limits that exposure for every…",
-      "version": null,
-      "category": "overig",
-      "score": 3,
-      "scoreReasons": [
-        "Secundaire bron (start op 3)"
-      ],
-      "actionLine": null,
-      "priority": "secundair",
-      "isPatch": false,
-      "belangrijk": false,
-      "bundleKey": null,
-      "points": null,
-      "alsoSeenAt": []
-    },
-    {
-      "id": "ed8721f5db57f7eb",
-      "title": "Copilot usage metrics API adds user pull request activity",
-      "url": "https://blog.github.com/changelog/2026-12-04-copilot-usage-metrics-api-adds-pull-request-activity-to-user-reports",
-      "sourceId": "copilot",
-      "tool": "copilot",
-      "publishedAt": "2026-12-04T22:38:42.000Z",
-      "excerpt": "The user-level 1-day and 28-day reports in the Copilot usage metrics API now include pull request activity for enterprises and organizations. Each user row includes a pull_requests object showing how many pull requests that user created, reviewed, and merged, and how much of that work involved Copilot cloud agent and Copilot code review. • total_created : Pull requests the user created on the day. Pull requests created by Copilot cloud agent count for…",
       "version": null,
       "category": "overig",
       "score": 3,
@@ -5955,28 +5995,6 @@
       "isPatch": true,
       "belangrijk": false,
       "bundleKey": "claude-code:2026-11-12",
-      "points": null,
-      "alsoSeenAt": []
-    },
-    {
-      "id": "45753e9da3eccbf6",
-      "title": "Hand recurring work to Lovable with automations",
-      "url": "https://docs.lovable.dev/changelog#nov-11-2026",
-      "sourceId": "lovable",
-      "tool": "lovable",
-      "publishedAt": "2026-11-12T21:21:49.000Z",
-      "excerpt": "Hand recurring work to Lovable with automations Automations let Lovable take care of the work you repeat, such as a morning check of your published sites, a weekly summary of new signups, or a Friday list of the oldest items in your backlog. Ask for one in Chats and say how often, and Lovable posts what it finds there. Automations are available on Free, Pro, and Business plans, and each run is chat usage. Invitations are no longer accepted automatically…",
-      "version": null,
-      "category": "overig",
-      "score": 3,
-      "scoreReasons": [
-        "Secundaire bron (start op 3)"
-      ],
-      "actionLine": null,
-      "priority": "secundair",
-      "isPatch": false,
-      "belangrijk": false,
-      "bundleKey": null,
       "points": null,
       "alsoSeenAt": []
     },
