@@ -1,6 +1,77 @@
 {
-  "generatedAt": "2026-12-22T02:42:53.770Z",
+  "generatedAt": "2026-12-22T10:23:28.051Z",
   "items": [
+    {
+      "id": "7b8f6bed15377215",
+      "title": "Ask HN: Where did you move to from Claude Code",
+      "url": "https://news.ycombinator.com/item?id=51002896",
+      "sourceId": "hacker-news",
+      "tool": "hacker-news",
+      "publishedAt": "2026-12-22T07:21:28.000Z",
+      "excerpt": "",
+      "version": null,
+      "category": "overig",
+      "score": 3,
+      "scoreReasons": [
+        "Communitybron (start op 2)",
+        "Hoge community-score, 200+ punten (+1)",
+        "Community blijft maximaal 4, tenzij beveiliging, prijs of breaking change"
+      ],
+      "actionLine": null,
+      "priority": "community",
+      "isPatch": false,
+      "belangrijk": false,
+      "bundleKey": null,
+      "points": 344,
+      "alsoSeenAt": []
+    },
+    {
+      "id": "de3e0e2f43ddf24e",
+      "title": "Claude won't finish an XSS audit on my own website without “Defense Access”",
+      "url": "https://comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27",
+      "sourceId": "hacker-news",
+      "tool": "hacker-news",
+      "publishedAt": "2026-12-22T06:05:14.000Z",
+      "excerpt": "",
+      "version": null,
+      "category": "overig",
+      "score": 3,
+      "scoreReasons": [
+        "Communitybron (start op 2)",
+        "Hoge community-score, 200+ punten (+1)",
+        "Community blijft maximaal 4, tenzij beveiliging, prijs of breaking change"
+      ],
+      "actionLine": null,
+      "priority": "community",
+      "isPatch": false,
+      "belangrijk": false,
+      "bundleKey": null,
+      "points": 615,
+      "alsoSeenAt": []
+    },
+    {
+      "id": "8fbd812baa4231ae",
+      "title": "v2.1.355",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.355",
+      "sourceId": "claude-code",
+      "tool": "claude-code",
+      "publishedAt": "2026-12-22T05:55:45.000Z",
+      "excerpt": "• Bug fixes and reliability improvements",
+      "version": "2.1.355",
+      "category": "overig",
+      "score": 2,
+      "scoreReasons": [
+        "Secundaire bron (start op 3)",
+        "Patchrelease (−1)"
+      ],
+      "actionLine": null,
+      "priority": "secundair",
+      "isPatch": true,
+      "belangrijk": false,
+      "bundleKey": "claude-code:2026-12-22",
+      "points": null,
+      "alsoSeenAt": []
+    },
     {
       "id": "8ebce5f7b4b9b227",
       "title": "Quoting Artificial Analysis",
@@ -205,7 +276,7 @@
       "isPatch": false,
       "belangrijk": false,
       "bundleKey": null,
-      "points": 564,
+      "points": 566,
       "alsoSeenAt": []
     },
     {
@@ -275,7 +346,7 @@
       "isPatch": false,
       "belangrijk": false,
       "bundleKey": null,
-      "points": 846,
+      "points": 847,
       "alsoSeenAt": []
     },
     {
@@ -559,7 +630,7 @@
       "sourceId": "simon-willison",
       "tool": "simon-willison",
       "publishedAt": "2026-12-18T15:33:37.000Z",
-      "excerpt": "Release: datasette-unsafe-root-for-all 0.1a0 A really simple Datasette plugin - here's the full implementation: I found myself wanting this for my local development servers - running this to get a root session for all requests is useful for testing new plugins: uvx --with datasette-unsafe-root-for-all datasette",
+      "excerpt": "Release: datasette-unsafe-root-for-all 0.1a0 A really simple Datasette plugin - here's the full implementation: I found myself wanting this for my local development servers - running this to get a root session for all requests is useful for testing new plugins: uvx --with datasette-unsafe-root-for-all datasette --root",
       "version": null,
       "category": "overig",
       "score": 2,
@@ -2565,7 +2636,7 @@
       "sourceId": "claude-code",
       "tool": "claude-code",
       "publishedAt": "2026-12-10T22:04:55.000Z",
-      "excerpt": "• Added a way to resume workflows that failed or that you stopped: press p in /workflows . Agents that had finished don't run again • Added Shift-click to select text in fullscreen mode without dragging. Click the start, then Shift-click the end. Works in terminals that pass Shift-clicks to Claude Code • Added a notice for subscribers that fast mode draws from usage credits: at startup when it's on, and in /fast • Added automatic model switching for…",
+      "excerpt": "- Added a way to resume workflows that failed or that you stopped: press `p` in `/workflows`. Agents that had finished don't run again - Added Shift-click to select text in fullscreen mode without dragging. Click the start, then Shift-click the end. Works in terminals that pass Shift-clicks to Claude Code - Added a notice for subscribers that fast mode draws from usage credits: at startup when it's on, and in `/fast` - Added automatic model switching for…",
       "version": "2.1.345",
       "category": "overig",
       "score": 2,
@@ -5740,53 +5811,6 @@
       "alsoSeenAt": []
     },
     {
-      "id": "c3342fe5a033ee5f",
-      "title": "Lovable apps expose passport details and more than 200K private messages",
-      "url": "https://crissyfield.de/research/lovable-en",
-      "sourceId": "hacker-news",
-      "tool": "hacker-news",
-      "publishedAt": "2026-11-14T17:43:10.000Z",
-      "excerpt": "",
-      "version": null,
-      "category": "overig",
-      "score": 3,
-      "scoreReasons": [
-        "Communitybron (start op 2)",
-        "Hoge community-score, 200+ punten (+1)",
-        "Community blijft maximaal 4, tenzij beveiliging, prijs of breaking change"
-      ],
-      "actionLine": null,
-      "priority": "community",
-      "isPatch": false,
-      "belangrijk": false,
-      "bundleKey": null,
-      "points": 1011,
-      "alsoSeenAt": []
-    },
-    {
-      "id": "60e5719ddad5001d",
-      "title": "Anthropic upgrades Claude Code Projects to run parallel AI workers",
-      "url": "https://claude.com/resources/articles/projects-redesigned",
-      "sourceId": "hacker-news",
-      "tool": "hacker-news",
-      "publishedAt": "2026-11-14T00:28:11.000Z",
-      "excerpt": "",
-      "version": null,
-      "category": "overig",
-      "score": 2,
-      "scoreReasons": [
-        "Communitybron (start op 2)",
-        "Community blijft maximaal 4, tenzij beveiliging, prijs of breaking change"
-      ],
-      "actionLine": null,
-      "priority": "community",
-      "isPatch": false,
-      "belangrijk": false,
-      "bundleKey": null,
-      "points": 101,
-      "alsoSeenAt": []
-    },
-    {
       "id": "e58a3ce1f17ad846",
       "title": "v2.1.325",
       "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.325",
@@ -6617,29 +6641,6 @@
       "isPatch": false,
       "belangrijk": false,
       "bundleKey": null,
-      "points": null,
-      "alsoSeenAt": []
-    },
-    {
-      "id": "7cf21137c37e547b",
-      "title": "v2.1.319",
-      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.319",
-      "sourceId": "claude-code",
-      "tool": "claude-code",
-      "publishedAt": "2026-11-06T17:04:01.000Z",
-      "excerpt": "- Changed auto mode with telemetry or feature flags off, including behind LLM gateways: calls the server can't check are asked about or denied, with no fallback to the built-in classifier; set `CLAUDE_CODE_AUTO_MODE_SERVER=0` to keep using it (Bedrock, Vertex and Foundry are unchanged) - Changed auto mode behind an LLM gateway: `CLAUDE_CODE_AUTO_MODE_SERVER=1` turns on the server-side check even with `CLAUDE_CODE_DISABLE_EXPERIMENTAL_BETAS` set; if…",
-      "version": "2.1.319",
-      "category": "overig",
-      "score": 2,
-      "scoreReasons": [
-        "Secundaire bron (start op 3)",
-        "Patchrelease (−1)"
-      ],
-      "actionLine": null,
-      "priority": "secundair",
-      "isPatch": true,
-      "belangrijk": false,
-      "bundleKey": "claude-code:2026-11-06",
       "points": null,
       "alsoSeenAt": []
     },
