@@ -1,6 +1,119 @@
 {
-  "generatedAt": "2026-12-22T10:23:28.051Z",
+  "generatedAt": "2026-12-22T19:24:57.084Z",
   "items": [
+    {
+      "id": "bb45041cbcc5558b",
+      "title": "v2.1.356",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.356",
+      "sourceId": "claude-code",
+      "tool": "claude-code",
+      "publishedAt": "2026-12-22T18:45:18.000Z",
+      "excerpt": "• Bug fixes and reliability improvements",
+      "version": "2.1.356",
+      "category": "overig",
+      "score": 2,
+      "scoreReasons": [
+        "Secundaire bron (start op 3)",
+        "Patchrelease (−1)"
+      ],
+      "actionLine": null,
+      "priority": "secundair",
+      "isPatch": true,
+      "belangrijk": false,
+      "bundleKey": "claude-code:2026-12-22",
+      "points": null,
+      "alsoSeenAt": []
+    },
+    {
+      "id": "3923293acab2373b",
+      "title": "Ask HN: Are you going to stop using Claude at work?",
+      "url": "https://news.ycombinator.com/item?id=51010756",
+      "sourceId": "hacker-news",
+      "tool": "hacker-news",
+      "publishedAt": "2026-12-22T18:13:58.000Z",
+      "excerpt": "",
+      "version": null,
+      "category": "overig",
+      "score": 2,
+      "scoreReasons": [
+        "Communitybron (start op 2)",
+        "Community blijft maximaal 4, tenzij beveiliging, prijs of breaking change"
+      ],
+      "actionLine": null,
+      "priority": "community",
+      "isPatch": false,
+      "belangrijk": false,
+      "bundleKey": null,
+      "points": 131,
+      "alsoSeenAt": []
+    },
+    {
+      "id": "454baa5b30b09a75",
+      "title": "Secret scanning adds a detector for Confluent",
+      "url": "https://blog.github.com/changelog/2026-12-22-secret-scanning-adds-a-detector-for-confluent",
+      "sourceId": "copilot",
+      "tool": "copilot",
+      "publishedAt": "2026-12-22T17:07:53.000Z",
+      "excerpt": "This update expands secret scanning's detection coverage: • New detector: Secret scanning now alerts you when it detects Confluent Cloud API secrets in your repositories. • Push protection by default: Push protection now blocks commits that contain Confluent Cloud API secrets by default. Partner alerts notify the secret issuer when a secret is found in a public repository through the secret scanning partnership program . User alerts notify you when a…",
+      "version": null,
+      "category": "overig",
+      "score": 3,
+      "scoreReasons": [
+        "Secundaire bron (start op 3)"
+      ],
+      "actionLine": null,
+      "priority": "secundair",
+      "isPatch": false,
+      "belangrijk": false,
+      "bundleKey": null,
+      "points": null,
+      "alsoSeenAt": []
+    },
+    {
+      "id": "b7b8145ad21e8d82",
+      "title": "Public monitoring adds alerts for generic patterns",
+      "url": "https://blog.github.com/changelog/2026-12-22-public-monitoring-adds-alerts-for-generic-patterns",
+      "sourceId": "copilot",
+      "tool": "copilot",
+      "publishedAt": "2026-12-22T17:03:34.000Z",
+      "excerpt": "In your enterprise’s \"Public monitoring\" view, you can now see alerts for secrets that aren’t tied to a specific provider, such as private keys and database connection strings. If you already use public monitoring, you may see more alerts even if there haven’t been any new leaks. These alerts can include secrets detected as far back as when you enabled public monitoring. Public monitoring is available at no additional cost to GitHub Enterprise Cloud…",
+      "version": null,
+      "category": "nieuwe-functie",
+      "score": 4,
+      "scoreReasons": [
+        "Secundaire bron (start op 3)",
+        "Nieuwe functie volgens de brontekst (+1)"
+      ],
+      "actionLine": "De bron: “you can now see alerts for secrets that aren’t tied to a specific provider, such as private keys and database connection strings.”",
+      "priority": "secundair",
+      "isPatch": false,
+      "belangrijk": false,
+      "bundleKey": null,
+      "points": null,
+      "alsoSeenAt": []
+    },
+    {
+      "id": "a171e8cd2ae5c304",
+      "title": "Claude Fable 5.2 for your app's AI features",
+      "url": "https://docs.lovable.dev/changelog#dec-22-2026",
+      "sourceId": "lovable",
+      "tool": "lovable",
+      "publishedAt": "2026-12-22T11:15:05.000Z",
+      "excerpt": "Claude Fable 5.2 for your app's AI features AI features in newer TanStack Start apps can now use Claude Fable 5.2 ( anthropic/claude-fable-5-2 ), an Anthropic chat model for demanding reasoning and long-running, multi-step tasks. It costs less than Claude Fable 5.1, and you can ask for fast mode to get faster replies at a premium price. Ask Lovable to use it in your app. Your workspace settings have shorter page names, and related settings now share a…",
+      "version": null,
+      "category": "overig",
+      "score": 3,
+      "scoreReasons": [
+        "Secundaire bron (start op 3)"
+      ],
+      "actionLine": null,
+      "priority": "secundair",
+      "isPatch": false,
+      "belangrijk": false,
+      "bundleKey": null,
+      "points": null,
+      "alsoSeenAt": []
+    },
     {
       "id": "7b8f6bed15377215",
       "title": "Ask HN: Where did you move to from Claude Code",
@@ -22,7 +135,7 @@
       "isPatch": false,
       "belangrijk": false,
       "bundleKey": null,
-      "points": 344,
+      "points": 1049,
       "alsoSeenAt": []
     },
     {
@@ -46,7 +159,7 @@
       "isPatch": false,
       "belangrijk": false,
       "bundleKey": null,
-      "points": 615,
+      "points": 1549,
       "alsoSeenAt": []
     },
     {
@@ -70,6 +183,29 @@
       "belangrijk": false,
       "bundleKey": "claude-code:2026-12-22",
       "points": null,
+      "alsoSeenAt": []
+    },
+    {
+      "id": "f89f85bb9b2da748",
+      "title": "Show HN: Pi, Claude Code and OpenCode plugin that switches when you hit refusals",
+      "url": "https://github.com/day50-dev/unrefuse",
+      "sourceId": "hacker-news",
+      "tool": "hacker-news",
+      "publishedAt": "2026-12-22T03:39:25.000Z",
+      "excerpt": "",
+      "version": null,
+      "category": "overig",
+      "score": 2,
+      "scoreReasons": [
+        "Communitybron (start op 2)",
+        "Community blijft maximaal 4, tenzij beveiliging, prijs of breaking change"
+      ],
+      "actionLine": null,
+      "priority": "community",
+      "isPatch": false,
+      "belangrijk": false,
+      "bundleKey": null,
+      "points": 131,
       "alsoSeenAt": []
     },
     {
@@ -276,7 +412,7 @@
       "isPatch": false,
       "belangrijk": false,
       "bundleKey": null,
-      "points": 566,
+      "points": 568,
       "alsoSeenAt": []
     },
     {
@@ -346,7 +482,7 @@
       "isPatch": false,
       "belangrijk": false,
       "bundleKey": null,
-      "points": 847,
+      "points": 849,
       "alsoSeenAt": []
     },
     {
@@ -2407,7 +2543,7 @@
       "sourceId": "claude-code",
       "tool": "claude-code",
       "publishedAt": "2026-12-11T19:54:56.000Z",
-      "excerpt": "• Added sandbox.allowNewRepositories for macOS: with it on, sandboxed commands can clone or create git repositories inside your project • Added a warning to claude plugin uninstall and /plugin when a plugin's saved options or secrets may not have been deleted, with what to do next • Added OTEL_LOG_SYSTEM_PROMPTS , which puts custom and appended system prompts on OpenTelemetry trace spans in terminal and SDK sessions; off by default • Added error.type ,…",
+      "excerpt": "- Added `sandbox.allowNewRepositories` for macOS: with it on, sandboxed commands can clone or create git repositories inside your project - Added a warning to `claude plugin uninstall` and `/plugin` when a plugin's saved options or secrets may not have been deleted, with what to do next - Added `OTEL_LOG_SYSTEM_PROMPTS`, which puts custom and appended system prompts on OpenTelemetry trace spans in terminal and SDK sessions; off by default - Added…",
       "version": "2.1.346",
       "category": "overig",
       "score": 2,
@@ -3492,28 +3628,6 @@
         "Nieuwe functie volgens de brontekst (+1)"
       ],
       "actionLine": "De bron meldt dat dit nu beschikbaar is.",
-      "priority": "secundair",
-      "isPatch": false,
-      "belangrijk": false,
-      "bundleKey": null,
-      "points": null,
-      "alsoSeenAt": []
-    },
-    {
-      "id": "4ff93e3e5d9968b9",
-      "title": "New GitHub Apps and OAuth apps require expiring user tokens",
-      "url": "https://blog.github.com/changelog/2026-12-04-require-expiring-user-tokens-for-new-github-apps-and-oauth-apps-ga-ga",
-      "sourceId": "copilot",
-      "tool": "copilot",
-      "publishedAt": "2026-12-04T22:59:55.000Z",
-      "excerpt": "Starting January 5, 2027, newly registered GitHub Apps and OAuth apps support only expiring user access tokens. Tokens issued before then aren't affected. Expiring user tokens were already turned on by default for new apps, but you could opt out during registration and issue user tokens that never expired. A non-expiring token stays valid until it's revoked, so a leaked token can be used indefinitely. Requiring expiration limits that exposure for every…",
-      "version": null,
-      "category": "overig",
-      "score": 3,
-      "scoreReasons": [
-        "Secundaire bron (start op 3)"
-      ],
-      "actionLine": null,
       "priority": "secundair",
       "isPatch": false,
       "belangrijk": false,
@@ -4860,29 +4974,6 @@
       "alsoSeenAt": []
     },
     {
-      "id": "111a51744cb7f878",
-      "title": "Vibecoding an inference chip",
-      "url": "https://ankitg.me/blog/vibecoding-inference-chip",
-      "sourceId": "hacker-news",
-      "tool": "hacker-news",
-      "publishedAt": "2026-11-20T18:15:16.000Z",
-      "excerpt": "",
-      "version": null,
-      "category": "overig",
-      "score": 2,
-      "scoreReasons": [
-        "Communitybron (start op 2)",
-        "Community blijft maximaal 4, tenzij beveiliging, prijs of breaking change"
-      ],
-      "actionLine": null,
-      "priority": "community",
-      "isPatch": false,
-      "belangrijk": false,
-      "bundleKey": null,
-      "points": 180,
-      "alsoSeenAt": []
-    },
-    {
       "id": "62eb27d671a64f0a",
       "title": "Securely connect Replit to your private network with Tunnels",
       "url": "https://replit.com/blog/build-with-private-data-using-tunnels",
@@ -5513,30 +5604,6 @@
       "alsoSeenAt": []
     },
     {
-      "id": "9a0aa0e71b450c03",
-      "title": "How the Claude Code team thinks about verification",
-      "url": "https://claude.dev/blog/how-the-claude-code-team-thinks-about-verification",
-      "sourceId": "hacker-news",
-      "tool": "hacker-news",
-      "publishedAt": "2026-11-17T10:20:40.000Z",
-      "excerpt": "",
-      "version": null,
-      "category": "overig",
-      "score": 3,
-      "scoreReasons": [
-        "Communitybron (start op 2)",
-        "Hoge community-score, 200+ punten (+1)",
-        "Community blijft maximaal 4, tenzij beveiliging, prijs of breaking change"
-      ],
-      "actionLine": null,
-      "priority": "community",
-      "isPatch": false,
-      "belangrijk": false,
-      "bundleKey": null,
-      "points": 300,
-      "alsoSeenAt": []
-    },
-    {
       "id": "3047d7657748ea76",
       "title": "Introducing ChatGPT for Sales",
       "url": "https://openai.com/index/introducing-chatgpt-for-sales",
@@ -5893,28 +5960,6 @@
       "scoreReasons": [
         "Secundaire bron (start op 3)",
         "Nieuwe functie volgens de brontekst (+1)"
-      ],
-      "actionLine": null,
-      "priority": "secundair",
-      "isPatch": false,
-      "belangrijk": false,
-      "bundleKey": null,
-      "points": null,
-      "alsoSeenAt": []
-    },
-    {
-      "id": "e7b80eebd934fddf",
-      "title": "App + chat connectors: Deel and Retool",
-      "url": "https://docs.lovable.dev/changelog#nov-12-2026",
-      "sourceId": "lovable",
-      "tool": "lovable",
-      "publishedAt": "2026-11-13T14:18:51.000Z",
-      "excerpt": "Deel lets apps read and update your company's contracts, people, timesheets, and time off, and read its payments. Use it for team directories, timesheet approval queues, and payroll reports. Retool lets apps manage the members, groups, and permissions of your Retool organization and embed your existing Retool apps. Use it for team administration dashboards, access reviews, and portals that bring your Retool tools together. Add it from Connectors , or ask…",
-      "version": null,
-      "category": "overig",
-      "score": 3,
-      "scoreReasons": [
-        "Secundaire bron (start op 3)"
       ],
       "actionLine": null,
       "priority": "secundair",
@@ -6401,29 +6446,6 @@
       "isPatch": true,
       "belangrijk": false,
       "bundleKey": "claude-code:2026-11-10",
-      "points": null,
-      "alsoSeenAt": []
-    },
-    {
-      "id": "ace31f3b0bb1b6f0",
-      "title": "v2.1.321",
-      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.321",
-      "sourceId": "claude-code",
-      "tool": "claude-code",
-      "publishedAt": "2026-11-09T19:22:30.000Z",
-      "excerpt": "- Added Claude Fable 5.2 (`claude-fable-5-2`), now the default Fable model — 1M context, $8/$40 per Mtok with $0.20/Mtok cache reads - Added `--settings ` to `claude remote-control`, which applies a settings file to every session it starts; if the file changes, no new session starts until you restart `claude remote-control` - Fixed MCP OAuth requests sending secrets such as refresh tokens to another host when a server redirected them - Fixed a case where…",
-      "version": "2.1.321",
-      "category": "overig",
-      "score": 2,
-      "scoreReasons": [
-        "Secundaire bron (start op 3)",
-        "Patchrelease (−1)"
-      ],
-      "actionLine": null,
-      "priority": "secundair",
-      "isPatch": true,
-      "belangrijk": false,
-      "bundleKey": "claude-code:2026-11-09",
       "points": null,
       "alsoSeenAt": []
     },
