@@ -1,6 +1,28 @@
 {
-  "generatedAt": "2026-12-23T10:15:55.655Z",
+  "generatedAt": "2026-12-23T19:04:07.337Z",
   "items": [
+    {
+      "id": "6c5be4802a9f7756",
+      "title": "Secret scanning adds CrowdStrike and GoDaddy detectors",
+      "url": "https://blog.github.com/changelog/2026-12-23-secret-scanning-adds-crowdstrike-and-godaddy-detectors",
+      "sourceId": "copilot",
+      "tool": "copilot",
+      "publishedAt": "2026-12-23T18:35:45.000Z",
+      "excerpt": "This update expands secret scanning's detection coverage: • New detectors: Secret scanning now alerts you when it detects CrowdStrike CIDs, CrowdStrike Falcon tokens, and GoDaddy personal access tokens in your repositories. • Push protection by default: When push protection is enabled, it now blocks Buildkite, Cloudflare, Docker, Firebase, Flickr, GitLab, and Siemens secrets by default. Partner alerts notify the secret issuer when a secret is found in a…",
+      "version": null,
+      "category": "overig",
+      "score": 3,
+      "scoreReasons": [
+        "Secundaire bron (start op 3)"
+      ],
+      "actionLine": null,
+      "priority": "secundair",
+      "isPatch": false,
+      "belangrijk": false,
+      "bundleKey": null,
+      "points": null,
+      "alsoSeenAt": []
+    },
     {
       "id": "b29aa973c536e445",
       "title": "Reclaiming the Home-Field Advantage in Cyber Defense",
@@ -24,13 +46,13 @@
       "alsoSeenAt": []
     },
     {
-      "id": "bf0b0fed3c4178cc",
-      "title": "Tell HN: Claude Is Stopping My Everything",
-      "url": "https://news.ycombinator.com/item?id=51019938",
-      "sourceId": "hacker-news",
-      "tool": "hacker-news",
-      "publishedAt": "2026-12-23T08:07:08.000Z",
-      "excerpt": "",
+      "id": "fde318c80e4b4db0",
+      "title": "Quoting Boris Cherny",
+      "url": "https://simonwillison.net/2026/Dec/23/boris-cherny",
+      "sourceId": "simon-willison",
+      "tool": "simon-willison",
+      "publishedAt": "2026-12-23T10:29:47.000Z",
+      "excerpt": "When Claude Code launched in February 2025, Claude wrote a low single-digit percentage of the code merged at Anthropic. Fifteen months later, it wrote more than 80%. Today it’s nearly 100% , and I haven’t written a line by hand in over a year. [...] When I started the Claude Code team, we built six-month roadmaps to plot the course for where the product is going. Our first roadmap took 4-6 months to complete; the one after took 2-3 months; then one…",
       "version": null,
       "category": "overig",
       "score": 2,
@@ -43,7 +65,31 @@
       "isPatch": false,
       "belangrijk": false,
       "bundleKey": null,
-      "points": 99,
+      "points": null,
+      "alsoSeenAt": []
+    },
+    {
+      "id": "bf0b0fed3c4178cc",
+      "title": "Tell HN: Claude Is Stopping My Everything",
+      "url": "https://news.ycombinator.com/item?id=51019938",
+      "sourceId": "hacker-news",
+      "tool": "hacker-news",
+      "publishedAt": "2026-12-23T08:07:08.000Z",
+      "excerpt": "",
+      "version": null,
+      "category": "overig",
+      "score": 3,
+      "scoreReasons": [
+        "Communitybron (start op 2)",
+        "Hoge community-score, 200+ punten (+1)",
+        "Community blijft maximaal 4, tenzij beveiliging, prijs of breaking change"
+      ],
+      "actionLine": null,
+      "priority": "community",
+      "isPatch": false,
+      "belangrijk": false,
+      "bundleKey": null,
+      "points": 1515,
       "alsoSeenAt": []
     },
     {
@@ -205,7 +251,7 @@
       "isPatch": false,
       "belangrijk": false,
       "bundleKey": null,
-      "points": 507,
+      "points": 522,
       "alsoSeenAt": []
     },
     {
@@ -296,7 +342,7 @@
       "isPatch": false,
       "belangrijk": false,
       "bundleKey": null,
-      "points": 1324,
+      "points": 1352,
       "alsoSeenAt": []
     },
     {
@@ -320,7 +366,7 @@
       "isPatch": false,
       "belangrijk": false,
       "bundleKey": null,
-      "points": 1710,
+      "points": 1733,
       "alsoSeenAt": []
     },
     {
@@ -366,7 +412,7 @@
       "isPatch": false,
       "belangrijk": false,
       "bundleKey": null,
-      "points": 138,
+      "points": 140,
       "alsoSeenAt": []
     },
     {
@@ -1487,6 +1533,29 @@
       "alsoSeenAt": []
     },
     {
+      "id": "1986f8ffe7740a50",
+      "title": "Datasette Enrichments (Datasette Advent Day 16)",
+      "url": "https://simonwillison.net/2026/Dec/16/datasette-enrichments",
+      "sourceId": "simon-willison",
+      "tool": "simon-willison",
+      "publishedAt": "2026-12-16T23:54:15.000Z",
+      "excerpt": "Datasette Enrichments (Datasette Advent Day 16) Datasette Enrichments provides a way to apply row-by-row transformations to a table, for things like Geocoding or extracting data using regular expressions. The latest release adds support for Datasette Agent, so your agent can now suggest and configure enrichments for you to run against your data. •",
+      "version": null,
+      "category": "overig",
+      "score": 2,
+      "scoreReasons": [
+        "Communitybron (start op 2)",
+        "Community blijft maximaal 4, tenzij beveiliging, prijs of breaking change"
+      ],
+      "actionLine": null,
+      "priority": "community",
+      "isPatch": false,
+      "belangrijk": false,
+      "bundleKey": null,
+      "points": null,
+      "alsoSeenAt": []
+    },
+    {
       "id": "5ead5662b18e297f",
       "title": "v2.1.351",
       "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.351",
@@ -1506,29 +1575,6 @@
       "isPatch": true,
       "belangrijk": false,
       "bundleKey": "claude-code:2026-12-16",
-      "points": null,
-      "alsoSeenAt": []
-    },
-    {
-      "id": "1986f8ffe7740a50",
-      "title": "datasette-enrichments 0.7a0",
-      "url": "https://simonwillison.net/2026/Dec/16/datasette-enrichments",
-      "sourceId": "simon-willison",
-      "tool": "simon-willison",
-      "publishedAt": "2026-12-16T22:37:40.000Z",
-      "excerpt": "Datasette Enrichments provides a platform for enriching tables in Datasette - by performing actions that work against every row in a table or filtered table, such as geocoding. This new release of the base plugin upgrades enrichments for Datasette's new design, in particular by moving the enrichments interface into a modal dialog similar to how insert/update and alter table work in Datasette core. Enrichments also now integrate with Datasette Agent . You…",
-      "version": null,
-      "category": "overig",
-      "score": 2,
-      "scoreReasons": [
-        "Communitybron (start op 2)",
-        "Community blijft maximaal 4, tenzij beveiliging, prijs of breaking change"
-      ],
-      "actionLine": null,
-      "priority": "community",
-      "isPatch": false,
-      "belangrijk": false,
-      "bundleKey": null,
       "points": null,
       "alsoSeenAt": []
     },
@@ -1776,29 +1822,6 @@
       ],
       "actionLine": "De bron: “you can now schedule AI Scan for repositories to run weekly on the default branch, so you can keep scans running without manually starting each one.”",
       "priority": "secundair",
-      "isPatch": false,
-      "belangrijk": false,
-      "bundleKey": null,
-      "points": null,
-      "alsoSeenAt": []
-    },
-    {
-      "id": "603302508d064f5e",
-      "title": "datasette 1.0a49",
-      "url": "https://simonwillison.net/2026/Dec/16/datasette",
-      "sourceId": "simon-willison",
-      "tool": "simon-willison",
-      "publishedAt": "2026-12-16T05:30:37.000Z",
-      "excerpt": "I covered the biggest feature in this release in this advent video a couple of days ago: column extraction, allowing you to select one or more columns in a table and extract them out to another table, referenced by a foreign key. The release also features a new API explorer - try that out here - as well as an improved system for tracking and then debugging permission checks. Datasette tracks the 200 most recent permission checks that were performed, so…",
-      "version": null,
-      "category": "overig",
-      "score": 2,
-      "scoreReasons": [
-        "Communitybron (start op 2)",
-        "Community blijft maximaal 4, tenzij beveiliging, prijs of breaking change"
-      ],
-      "actionLine": null,
-      "priority": "community",
       "isPatch": false,
       "belangrijk": false,
       "bundleKey": null,
@@ -3346,28 +3369,6 @@
       "scoreReasons": [
         "Secundaire bron (start op 3)",
         "Nieuwe functie volgens de brontekst (+1)"
-      ],
-      "actionLine": null,
-      "priority": "secundair",
-      "isPatch": false,
-      "belangrijk": false,
-      "bundleKey": null,
-      "points": null,
-      "alsoSeenAt": []
-    },
-    {
-      "id": "433f47f5a4e54e3c",
-      "title": "New Lightfield detector, fewer Google false positives",
-      "url": "https://blog.github.com/changelog/2026-12-08-secret-scanning-adds-lightfield-cuts-google-false-positives-ga",
-      "sourceId": "copilot",
-      "tool": "copilot",
-      "publishedAt": "2026-12-08T19:32:08.000Z",
-      "excerpt": "This update expands secret scanning's detection coverage: • New detector: Lightfield secrets are now detected. • Fewer false positives: Google detectors include additional false-positive filtering. Secret scanning now automatically detects the following new secret type in your repositories. Partner secrets are automatically reported to the secret issuer when found in public repositories through the secret scanning partnership program . User secrets…",
-      "version": null,
-      "category": "overig",
-      "score": 3,
-      "scoreReasons": [
-        "Secundaire bron (start op 3)"
       ],
       "actionLine": null,
       "priority": "secundair",
