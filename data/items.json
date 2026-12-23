@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T01:27:40.843Z",
+  "generatedAt": "2026-12-23T10:15:55.655Z",
   "items": [
     {
       "id": "b29aa973c536e445",
@@ -24,13 +24,59 @@
       "alsoSeenAt": []
     },
     {
+      "id": "bf0b0fed3c4178cc",
+      "title": "Tell HN: Claude Is Stopping My Everything",
+      "url": "https://news.ycombinator.com/item?id=51019938",
+      "sourceId": "hacker-news",
+      "tool": "hacker-news",
+      "publishedAt": "2026-12-23T08:07:08.000Z",
+      "excerpt": "",
+      "version": null,
+      "category": "overig",
+      "score": 2,
+      "scoreReasons": [
+        "Communitybron (start op 2)",
+        "Community blijft maximaal 4, tenzij beveiliging, prijs of breaking change"
+      ],
+      "actionLine": null,
+      "priority": "community",
+      "isPatch": false,
+      "belangrijk": false,
+      "bundleKey": null,
+      "points": 99,
+      "alsoSeenAt": []
+    },
+    {
+      "id": "74dfb01fcec61866",
+      "title": "v2.1.357",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.357",
+      "sourceId": "claude-code",
+      "tool": "claude-code",
+      "publishedAt": "2026-12-23T03:05:04.000Z",
+      "excerpt": "• Bug fixes and reliability improvements",
+      "version": "2.1.357",
+      "category": "overig",
+      "score": 2,
+      "scoreReasons": [
+        "Secundaire bron (start op 3)",
+        "Patchrelease (−1)"
+      ],
+      "actionLine": null,
+      "priority": "secundair",
+      "isPatch": true,
+      "belangrijk": false,
+      "bundleKey": "claude-code:2026-12-23",
+      "points": null,
+      "alsoSeenAt": []
+    },
+    {
       "id": "8b68d78a2e1131b3",
-      "title": "rust-v0.180.0",
+      "title": "0.180.0",
       "url": "https://github.com/openai/codex/releases/tag/rust-v0.180.0",
       "sourceId": "codex",
       "tool": "codex",
-      "publishedAt": "2026-12-23T00:05:39.000Z",
-      "excerpt": "Release 0.180.0",
+      "publishedAt": "2026-12-23T01:47:07.000Z",
+      "excerpt": "• Set reasoning effort with --effort in codex exec and codex review . Local runs also support --verbosity and --reasoning-summary . ( #68370 , #68374 , #68378 ) • Control service tier, approval reviewer, web search, and memory reads directly from local codex exec commands. ( #68914 , #68935 , #68944 , #68947 ) • Eligible workspace-write sessions now default to automatic approval review, while respecting explicit reviewer choices and managed policies. (…",
       "version": "0.180.0",
       "category": "overig",
       "score": 4,
@@ -40,6 +86,29 @@
       ],
       "actionLine": null,
       "priority": "secundair",
+      "isPatch": false,
+      "belangrijk": false,
+      "bundleKey": null,
+      "points": null,
+      "alsoSeenAt": []
+    },
+    {
+      "id": "09e764d8e7ce7bb5",
+      "title": "Using OpenTelemetry Traces in Datasette to fix slow SQL (Datasette Advent Day 22)",
+      "url": "https://simonwillison.net/2026/Dec/22/opentelemetry-traces",
+      "sourceId": "simon-willison",
+      "tool": "simon-willison",
+      "publishedAt": "2026-12-22T23:58:27.000Z",
+      "excerpt": "Using OpenTelemetry Traces in Datasette to fix slow SQL (Datasette Advent Day 22) Alex Garcia added OpenTelemetry support to Datasette earlier this year. In today's Datasette Advent video he uses it to track down a slow SQL query in a dashboard built on 7 million flights, then fixes it with indexes. The video features these plugins, all created by Alex: • datasette-otel-viewer for debugging traces locally • datasette-otel-otlp-exporter for sending them…",
+      "version": null,
+      "category": "overig",
+      "score": 2,
+      "scoreReasons": [
+        "Communitybron (start op 2)",
+        "Community blijft maximaal 4, tenzij beveiliging, prijs of breaking change"
+      ],
+      "actionLine": null,
+      "priority": "community",
       "isPatch": false,
       "belangrijk": false,
       "bundleKey": null,
@@ -136,7 +205,7 @@
       "isPatch": false,
       "belangrijk": false,
       "bundleKey": null,
-      "points": 478,
+      "points": 507,
       "alsoSeenAt": []
     },
     {
@@ -227,7 +296,7 @@
       "isPatch": false,
       "belangrijk": false,
       "bundleKey": null,
-      "points": 1269,
+      "points": 1324,
       "alsoSeenAt": []
     },
     {
@@ -251,7 +320,7 @@
       "isPatch": false,
       "belangrijk": false,
       "bundleKey": null,
-      "points": 1679,
+      "points": 1710,
       "alsoSeenAt": []
     },
     {
@@ -297,7 +366,7 @@
       "isPatch": false,
       "belangrijk": false,
       "bundleKey": null,
-      "points": 136,
+      "points": 138,
       "alsoSeenAt": []
     },
     {
@@ -574,7 +643,7 @@
       "isPatch": false,
       "belangrijk": false,
       "bundleKey": null,
-      "points": 850,
+      "points": 851,
       "alsoSeenAt": []
     },
     {
@@ -1827,29 +1896,6 @@
       "alsoSeenAt": []
     },
     {
-      "id": "846835537df51a80",
-      "title": "Using Fly Sprites as a sandboxed code execution environment for Datasette Agent (Advent Day 15)",
-      "url": "https://simonwillison.net/2026/Dec/15/fly-sprites-datasette-agent",
-      "sourceId": "simon-willison",
-      "tool": "simon-willison",
-      "publishedAt": "2026-12-15T23:54:07.000Z",
-      "excerpt": "Using Fly Sprites as a sandboxed code execution environment for Datasette Agent (Advent Day 15) Fly.io released Sprites 2.0 today - the upgraded version of their Sprites sandboxing product, which I first wrote about back in January . I've been looking for ways to add sandboxed code execution to Datasette Agent , to support things like importing arbitrary data and running data cleanup operations that can't be expressed using just SQL queries. Today's…",
-      "version": null,
-      "category": "overig",
-      "score": 2,
-      "scoreReasons": [
-        "Communitybron (start op 2)",
-        "Community blijft maximaal 4, tenzij beveiliging, prijs of breaking change"
-      ],
-      "actionLine": null,
-      "priority": "community",
-      "isPatch": false,
-      "belangrijk": false,
-      "bundleKey": null,
-      "points": null,
-      "alsoSeenAt": []
-    },
-    {
       "id": "5b7bf61dc2b7f033",
       "title": "0.178.0",
       "url": "https://github.com/openai/codex/releases/tag/rust-v0.178.0",
@@ -2291,7 +2337,7 @@
       "sourceId": "claude-code",
       "tool": "claude-code",
       "publishedAt": "2026-12-14T19:55:28.000Z",
-      "excerpt": "• Added /eval-builder (beta on paid Claude plans) to test /code-review on your past pull requests and see if a REVIEW.md change helps • Added a prompt to allow an action that auto mode blocked, shown when Claude stops without it. For a command in the terminal, press ctrl+x y to always allow it or ctrl+x o to allow it once • Added a prompt in VS Code and background sessions before a conversation continues on a different account or organization than it…",
+      "excerpt": "- Added `/eval-builder` (beta on paid Claude plans) to test `/code-review` on your past pull requests and see if a `REVIEW.md` change helps - Added a prompt to allow an action that auto mode blocked, shown when Claude stops without it. For a command in the terminal, press `ctrl+x y` to always allow it or `ctrl+x o` to allow it once - Added a prompt in VS Code and background sessions before a conversation continues on a different account or organization…",
       "version": "2.1.347",
       "category": "overig",
       "score": 2,
@@ -4697,30 +4743,6 @@
       "alsoSeenAt": []
     },
     {
-      "id": "6e701ed04efb49f2",
-      "title": "Gemini refused to give me the lyrics to Twinkle Twinkle Little Star",
-      "url": "https://comentr.com/technology/01M88DWQ0R4NCMYR17AFEWRG1F",
-      "sourceId": "hacker-news",
-      "tool": "hacker-news",
-      "publishedAt": "2026-11-25T04:03:33.000Z",
-      "excerpt": "",
-      "version": null,
-      "category": "overig",
-      "score": 3,
-      "scoreReasons": [
-        "Communitybron (start op 2)",
-        "Hoge community-score, 200+ punten (+1)",
-        "Community blijft maximaal 4, tenzij beveiliging, prijs of breaking change"
-      ],
-      "actionLine": null,
-      "priority": "community",
-      "isPatch": false,
-      "belangrijk": false,
-      "bundleKey": null,
-      "points": 226,
-      "alsoSeenAt": []
-    },
-    {
       "id": "d1a8a8c302ae6a4a",
       "title": "v2.1.332",
       "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.332",
@@ -6469,29 +6491,6 @@
       "isPatch": false,
       "belangrijk": false,
       "bundleKey": null,
-      "points": null,
-      "alsoSeenAt": []
-    },
-    {
-      "id": "dbc58eacee5d52ba",
-      "title": "v2.1.322",
-      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.322",
-      "sourceId": "claude-code",
-      "tool": "claude-code",
-      "publishedAt": "2026-11-10T02:29:43.000Z",
-      "excerpt": "- Added fast mode on Vertex in the global, us and eu regions, falling back to standard speed if Vertex refuses it",
-      "version": "2.1.322",
-      "category": "overig",
-      "score": 2,
-      "scoreReasons": [
-        "Secundaire bron (start op 3)",
-        "Patchrelease (−1)"
-      ],
-      "actionLine": null,
-      "priority": "secundair",
-      "isPatch": true,
-      "belangrijk": false,
-      "bundleKey": "claude-code:2026-11-10",
       "points": null,
       "alsoSeenAt": []
     },
