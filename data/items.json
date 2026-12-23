@@ -1,6 +1,97 @@
 {
-  "generatedAt": "2026-12-22T19:24:57.084Z",
+  "generatedAt": "2026-12-23T01:27:40.843Z",
   "items": [
+    {
+      "id": "b29aa973c536e445",
+      "title": "Reclaiming the Home-Field Advantage in Cyber Defense",
+      "url": "https://replit.com/blog/reclaiming-home-field-advantage-cyber-defense",
+      "sourceId": "replit",
+      "tool": "replit",
+      "publishedAt": "2026-12-23T16:00:00.000Z",
+      "excerpt": "For the first time in the history of cyber conflict, the unit economics of finding and fixing vulnerabilities are beginning to outpace the cost of exploiting them. In DARPA’s AI Cyber Challenge, autonomous defensive systems audited more than 54 million lines of code and uncovered 18 previously unknown real-world flaws, patching 11 of them in an average of 45 minutes at roughly $152 per task. That inflection brings continuous, agentic wargaming, a…",
+      "version": null,
+      "category": "overig",
+      "score": 3,
+      "scoreReasons": [
+        "Secundaire bron (start op 3)"
+      ],
+      "actionLine": null,
+      "priority": "secundair",
+      "isPatch": false,
+      "belangrijk": false,
+      "bundleKey": null,
+      "points": null,
+      "alsoSeenAt": []
+    },
+    {
+      "id": "8b68d78a2e1131b3",
+      "title": "rust-v0.180.0",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.180.0",
+      "sourceId": "codex",
+      "tool": "codex",
+      "publishedAt": "2026-12-23T00:05:39.000Z",
+      "excerpt": "Release 0.180.0",
+      "version": "0.180.0",
+      "category": "overig",
+      "score": 4,
+      "scoreReasons": [
+        "Secundaire bron (start op 3)",
+        "Stabiele release, geen patch (+1)"
+      ],
+      "actionLine": null,
+      "priority": "secundair",
+      "isPatch": false,
+      "belangrijk": false,
+      "bundleKey": null,
+      "points": null,
+      "alsoSeenAt": []
+    },
+    {
+      "id": "c25c9f08a59442b5",
+      "title": "datasette-export-database 0.3a3",
+      "url": "https://simonwillison.net/2026/Dec/22/datasette-export-database",
+      "sourceId": "simon-willison",
+      "tool": "simon-willison",
+      "publishedAt": "2026-12-22T23:57:20.000Z",
+      "excerpt": "• Fixed a bug where exporting a database with a malicious filename could trigger code execution. #8 Spotted by Claude Opus 5.6 while I was integrating this plugin into another project.",
+      "version": null,
+      "category": "overig",
+      "score": 2,
+      "scoreReasons": [
+        "Communitybron (start op 2)",
+        "Community blijft maximaal 4, tenzij beveiliging, prijs of breaking change"
+      ],
+      "actionLine": null,
+      "priority": "community",
+      "isPatch": false,
+      "belangrijk": false,
+      "bundleKey": null,
+      "points": null,
+      "alsoSeenAt": []
+    },
+    {
+      "id": "50cf734ff5980a81",
+      "title": "llm-anthropic 0.32",
+      "url": "https://simonwillison.net/2026/Dec/22/llm-anthropic",
+      "sourceId": "simon-willison",
+      "tool": "simon-willison",
+      "publishedAt": "2026-12-22T23:53:09.000Z",
+      "excerpt": "• Added models claude-opus-5.6 and claude-sonnet-5.6 #110",
+      "version": null,
+      "category": "overig",
+      "score": 2,
+      "scoreReasons": [
+        "Communitybron (start op 2)",
+        "Community blijft maximaal 4, tenzij beveiliging, prijs of breaking change"
+      ],
+      "actionLine": null,
+      "priority": "community",
+      "isPatch": false,
+      "belangrijk": false,
+      "bundleKey": null,
+      "points": null,
+      "alsoSeenAt": []
+    },
     {
       "id": "bb45041cbcc5558b",
       "title": "v2.1.356",
@@ -34,9 +125,10 @@
       "excerpt": "",
       "version": null,
       "category": "overig",
-      "score": 2,
+      "score": 3,
       "scoreReasons": [
         "Communitybron (start op 2)",
+        "Hoge community-score, 200+ punten (+1)",
         "Community blijft maximaal 4, tenzij beveiliging, prijs of breaking change"
       ],
       "actionLine": null,
@@ -44,7 +136,7 @@
       "isPatch": false,
       "belangrijk": false,
       "bundleKey": null,
-      "points": 131,
+      "points": 478,
       "alsoSeenAt": []
     },
     {
@@ -135,7 +227,7 @@
       "isPatch": false,
       "belangrijk": false,
       "bundleKey": null,
-      "points": 1049,
+      "points": 1269,
       "alsoSeenAt": []
     },
     {
@@ -159,7 +251,7 @@
       "isPatch": false,
       "belangrijk": false,
       "bundleKey": null,
-      "points": 1549,
+      "points": 1679,
       "alsoSeenAt": []
     },
     {
@@ -205,7 +297,7 @@
       "isPatch": false,
       "belangrijk": false,
       "bundleKey": null,
-      "points": 131,
+      "points": 136,
       "alsoSeenAt": []
     },
     {
@@ -482,7 +574,7 @@
       "isPatch": false,
       "belangrijk": false,
       "bundleKey": null,
-      "points": 849,
+      "points": 850,
       "alsoSeenAt": []
     },
     {
@@ -1758,52 +1850,6 @@
       "alsoSeenAt": []
     },
     {
-      "id": "a7a8d60a7c5cf62b",
-      "title": "datasette-agent-sandbox-sprites 0.1a0",
-      "url": "https://simonwillison.net/2026/Dec/15/datasette-agent-sandbox-sprites",
-      "sourceId": "simon-willison",
-      "tool": "simon-willison",
-      "publishedAt": "2026-12-15T22:58:14.000Z",
-      "excerpt": "Release: datasette-agent-sandbox-sprites 0.1a0 A new plugin for Datasette Agent that lets your agent sessions execute code in a sandbox powered by Fly's new Sprites 2.0 . See today's video demo for details.",
-      "version": null,
-      "category": "overig",
-      "score": 2,
-      "scoreReasons": [
-        "Communitybron (start op 2)",
-        "Community blijft maximaal 4, tenzij beveiliging, prijs of breaking change"
-      ],
-      "actionLine": null,
-      "priority": "community",
-      "isPatch": false,
-      "belangrijk": false,
-      "bundleKey": null,
-      "points": null,
-      "alsoSeenAt": []
-    },
-    {
-      "id": "c4885579cb69c9c4",
-      "title": "datasette-secrets 0.3a1",
-      "url": "https://simonwillison.net/2026/Dec/15/datasette-secrets",
-      "sourceId": "simon-willison",
-      "tool": "simon-willison",
-      "publishedAt": "2026-12-15T22:27:05.000Z",
-      "excerpt": "This plugin allows you to manage secrets (API keys and suchlike) directly in the Datasette instance, storing them as encrypted values in your internal.db database. The new release fixes one minor bug and upgrades the UI.",
-      "version": null,
-      "category": "overig",
-      "score": 2,
-      "scoreReasons": [
-        "Communitybron (start op 2)",
-        "Community blijft maximaal 4, tenzij beveiliging, prijs of breaking change"
-      ],
-      "actionLine": null,
-      "priority": "community",
-      "isPatch": false,
-      "belangrijk": false,
-      "bundleKey": null,
-      "points": null,
-      "alsoSeenAt": []
-    },
-    {
       "id": "5b7bf61dc2b7f033",
       "title": "0.178.0",
       "url": "https://github.com/openai/codex/releases/tag/rust-v0.178.0",
@@ -2739,7 +2785,7 @@
       "isPatch": false,
       "belangrijk": false,
       "bundleKey": null,
-      "points": 546,
+      "points": 547,
       "alsoSeenAt": []
     },
     {
