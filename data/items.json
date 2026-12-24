@@ -1,6 +1,51 @@
 {
-  "generatedAt": "2026-12-23T19:04:07.337Z",
+  "generatedAt": "2026-12-24T01:31:33.049Z",
   "items": [
+    {
+      "id": "61805c940f9adc71",
+      "title": "Datasette Edit (Datasette Advent Day 23)",
+      "url": "https://simonwillison.net/2026/Dec/23/datasette-edit",
+      "sourceId": "simon-willison",
+      "tool": "simon-willison",
+      "publishedAt": "2026-12-23T23:55:15.000Z",
+      "excerpt": "Datasette Edit (at edit.datasette.io ) provides a new way to use Datasette that's designed to help create, modify, and clean SQLite database files. Datasette Edit evolved from Datasette Lite - Datasette in your browser using WebAssembly and Pyodide - but with the new goal of supporting private file manipulation using editing tools that run entirely in your browser. Datasette Edit can optionally provide AI-powered exploration and cleaning operations,…",
+      "version": null,
+      "category": "overig",
+      "score": 2,
+      "scoreReasons": [
+        "Communitybron (start op 2)",
+        "Community blijft maximaal 4, tenzij beveiliging, prijs of breaking change"
+      ],
+      "actionLine": null,
+      "priority": "community",
+      "isPatch": false,
+      "belangrijk": false,
+      "bundleKey": null,
+      "points": null,
+      "alsoSeenAt": []
+    },
+    {
+      "id": "2cb684d07bf213f3",
+      "title": "Lovable can use memory from your other projects",
+      "url": "https://docs.lovable.dev/changelog#dec-23-2026",
+      "sourceId": "lovable",
+      "tool": "lovable",
+      "publishedAt": "2026-12-23T23:02:11.000Z",
+      "excerpt": "Lovable can use memory from your other projects When you build, Lovable can now read the project memory of your other projects that you can edit in the same workspace. That way it can reuse a decision you settled in another project instead of asking you again. Lovable only reads that memory and never changes it, and it follows your cross-project sharing settings. App + chat connectors: GetResponse, Bitly, PagerDuty, Clerk, and Brandfetch Five new app +…",
+      "version": null,
+      "category": "overig",
+      "score": 3,
+      "scoreReasons": [
+        "Secundaire bron (start op 3)"
+      ],
+      "actionLine": null,
+      "priority": "secundair",
+      "isPatch": false,
+      "belangrijk": false,
+      "bundleKey": null,
+      "points": null,
+      "alsoSeenAt": []
+    },
     {
       "id": "6c5be4802a9f7756",
       "title": "Secret scanning adds CrowdStrike and GoDaddy detectors",
@@ -70,7 +115,7 @@
     },
     {
       "id": "bf0b0fed3c4178cc",
-      "title": "Tell HN: Claude Is Stopping My Everything",
+      "title": "Tell HN: Claude is stopping my everything",
       "url": "https://news.ycombinator.com/item?id=51019938",
       "sourceId": "hacker-news",
       "tool": "hacker-news",
@@ -89,7 +134,7 @@
       "isPatch": false,
       "belangrijk": false,
       "bundleKey": null,
-      "points": 1515,
+      "points": 1581,
       "alsoSeenAt": []
     },
     {
@@ -122,7 +167,7 @@
       "sourceId": "codex",
       "tool": "codex",
       "publishedAt": "2026-12-23T01:47:07.000Z",
-      "excerpt": "• Set reasoning effort with --effort in codex exec and codex review . Local runs also support --verbosity and --reasoning-summary . ( #68370 , #68374 , #68378 ) • Control service tier, approval reviewer, web search, and memory reads directly from local codex exec commands. ( #68914 , #68935 , #68944 , #68947 ) • Eligible workspace-write sessions now default to automatic approval review, while respecting explicit reviewer choices and managed policies. (…",
+      "excerpt": "- Set reasoning effort with `--effort` in `codex exec` and `codex review`. Local runs also support `--verbosity` and `--reasoning-summary`. (#68370, #68374, #68378) - Control service tier, approval reviewer, web search, and memory reads directly from local `codex exec` commands. (#68914, #68935, #68944, #68947) - Eligible `workspace-write` sessions now default to automatic approval review, while respecting explicit reviewer choices and managed policies.…",
       "version": "0.180.0",
       "category": "overig",
       "score": 4,
@@ -251,7 +296,7 @@
       "isPatch": false,
       "belangrijk": false,
       "bundleKey": null,
-      "points": 522,
+      "points": 528,
       "alsoSeenAt": []
     },
     {
@@ -301,12 +346,12 @@
     },
     {
       "id": "a171e8cd2ae5c304",
-      "title": "Claude Fable 5.2 for your app's AI features",
+      "title": "App + chat connectors: Postmark, OneSignal, Trello, Moneybird, Fatture in Cloud, and tiun",
       "url": "https://docs.lovable.dev/changelog#dec-22-2026",
       "sourceId": "lovable",
       "tool": "lovable",
       "publishedAt": "2026-12-22T11:15:05.000Z",
-      "excerpt": "Claude Fable 5.2 for your app's AI features AI features in newer TanStack Start apps can now use Claude Fable 5.2 ( anthropic/claude-fable-5-2 ), an Anthropic chat model for demanding reasoning and long-running, multi-step tasks. It costs less than Claude Fable 5.1, and you can ask for fast mode to get faster replies at a premium price. Ask Lovable to use it in your app. Your workspace settings have shorter page names, and related settings now share a…",
+      "excerpt": "App + chat connectors: Postmark, OneSignal, Trello, Moneybird, Fatture in Cloud, and tiun Six new app + chat connectors let your apps work with email and push services, Trello boards, invoicing tools, and subscription checkout. Add them from Connectors , or ask Lovable in a project to connect one. • Postmark lets apps send email, manage templates, and read bounced emails and delivery statistics. • OneSignal lets apps send push notifications, emails, and…",
       "version": null,
       "category": "overig",
       "score": 3,
@@ -342,7 +387,7 @@
       "isPatch": false,
       "belangrijk": false,
       "bundleKey": null,
-      "points": 1352,
+      "points": 1368,
       "alsoSeenAt": []
     },
     {
@@ -366,7 +411,7 @@
       "isPatch": false,
       "belangrijk": false,
       "bundleKey": null,
-      "points": 1733,
+      "points": 1742,
       "alsoSeenAt": []
     },
     {
@@ -412,7 +457,7 @@
       "isPatch": false,
       "belangrijk": false,
       "bundleKey": null,
-      "points": 140,
+      "points": 141,
       "alsoSeenAt": []
     },
     {
@@ -619,7 +664,7 @@
       "isPatch": false,
       "belangrijk": false,
       "bundleKey": null,
-      "points": 568,
+      "points": 569,
       "alsoSeenAt": []
     },
     {
@@ -689,7 +734,7 @@
       "isPatch": false,
       "belangrijk": false,
       "bundleKey": null,
-      "points": 851,
+      "points": 853,
       "alsoSeenAt": []
     },
     {
@@ -1526,29 +1571,6 @@
       ],
       "actionLine": null,
       "priority": "secundair",
-      "isPatch": false,
-      "belangrijk": false,
-      "bundleKey": null,
-      "points": null,
-      "alsoSeenAt": []
-    },
-    {
-      "id": "1986f8ffe7740a50",
-      "title": "Datasette Enrichments (Datasette Advent Day 16)",
-      "url": "https://simonwillison.net/2026/Dec/16/datasette-enrichments",
-      "sourceId": "simon-willison",
-      "tool": "simon-willison",
-      "publishedAt": "2026-12-16T23:54:15.000Z",
-      "excerpt": "Datasette Enrichments (Datasette Advent Day 16) Datasette Enrichments provides a way to apply row-by-row transformations to a table, for things like Geocoding or extracting data using regular expressions. The latest release adds support for Datasette Agent, so your agent can now suggest and configure enrichments for you to run against your data. •",
-      "version": null,
-      "category": "overig",
-      "score": 2,
-      "scoreReasons": [
-        "Communitybron (start op 2)",
-        "Community blijft maximaal 4, tenzij beveiliging, prijs of breaking change"
-      ],
-      "actionLine": null,
-      "priority": "community",
       "isPatch": false,
       "belangrijk": false,
       "bundleKey": null,
@@ -5849,28 +5871,6 @@
         "Nieuwe functie volgens de brontekst (+1)"
       ],
       "actionLine": "De bron: “you can now archive a chat in Chats to remove it from your chat list without deleting it.”",
-      "priority": "secundair",
-      "isPatch": false,
-      "belangrijk": false,
-      "bundleKey": null,
-      "points": null,
-      "alsoSeenAt": []
-    },
-    {
-      "id": "feef1bb9b367bb66",
-      "title": "Bring company workspaces into your organization",
-      "url": "https://docs.lovable.dev/changelog#nov-13-2026",
-      "sourceId": "lovable",
-      "tool": "lovable",
-      "publishedAt": "2026-11-16T10:24:24.000Z",
-      "excerpt": "Bring company workspaces into your organization On Enterprise plans, org admins can now claim workspaces whose primary owner uses one of the organization's verified domains. The primary owner gets 14 days' notice and can approve the claim sooner. When the claim completes, the workspace joins the organization and takes the organization's identity and security settings. The workspace keeps its plan and billing. Send email from the domain you bought through…",
-      "version": null,
-      "category": "overig",
-      "score": 3,
-      "scoreReasons": [
-        "Secundaire bron (start op 3)"
-      ],
-      "actionLine": null,
       "priority": "secundair",
       "isPatch": false,
       "belangrijk": false,
