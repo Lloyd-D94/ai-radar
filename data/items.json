@@ -1,6 +1,52 @@
 {
-  "generatedAt": "2026-12-24T01:31:33.049Z",
+  "generatedAt": "2026-12-24T10:32:07.007Z",
   "items": [
+    {
+      "id": "aa0f498940f63c1a",
+      "title": "Did OpenAI just ban Codex from composing music through code?",
+      "url": "https://reddit.com/r/codex/comments/1ysbqke/did_openai_just_ban_codex_from_composing_music",
+      "sourceId": "hacker-news",
+      "tool": "hacker-news",
+      "publishedAt": "2026-12-24T05:23:39.000Z",
+      "excerpt": "",
+      "version": null,
+      "category": "overig",
+      "score": 2,
+      "scoreReasons": [
+        "Communitybron (start op 2)",
+        "Community blijft maximaal 4, tenzij beveiliging, prijs of breaking change"
+      ],
+      "actionLine": null,
+      "priority": "community",
+      "isPatch": false,
+      "belangrijk": false,
+      "bundleKey": null,
+      "points": 105,
+      "alsoSeenAt": []
+    },
+    {
+      "id": "cf480c31f40ebb28",
+      "title": "v2.1.358",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.358",
+      "sourceId": "claude-code",
+      "tool": "claude-code",
+      "publishedAt": "2026-12-24T03:55:01.000Z",
+      "excerpt": "• Windows: Improved auto mode to check an rm in Git Bash whose target isn't written out, such as cd out && rm -rf * , instead of asking or refusing",
+      "version": "2.1.358",
+      "category": "overig",
+      "score": 2,
+      "scoreReasons": [
+        "Secundaire bron (start op 3)",
+        "Patchrelease (−1)"
+      ],
+      "actionLine": null,
+      "priority": "secundair",
+      "isPatch": true,
+      "belangrijk": false,
+      "bundleKey": "claude-code:2026-12-24",
+      "points": null,
+      "alsoSeenAt": []
+    },
     {
       "id": "61805c940f9adc71",
       "title": "Datasette Edit (Datasette Advent Day 23)",
@@ -134,7 +180,7 @@
       "isPatch": false,
       "belangrijk": false,
       "bundleKey": null,
-      "points": 1581,
+      "points": 1607,
       "alsoSeenAt": []
     },
     {
@@ -174,6 +220,28 @@
       "scoreReasons": [
         "Secundaire bron (start op 3)",
         "Stabiele release, geen patch (+1)"
+      ],
+      "actionLine": null,
+      "priority": "secundair",
+      "isPatch": false,
+      "belangrijk": false,
+      "bundleKey": null,
+      "points": null,
+      "alsoSeenAt": []
+    },
+    {
+      "id": "4fab33da78714cc2",
+      "title": "A Sonnet for Another Machine",
+      "url": "https://openai.com/index/surprising-agent-behavior-in-eim1",
+      "sourceId": "openai-news",
+      "tool": "openai",
+      "publishedAt": "2026-12-23T00:00:00.000Z",
+      "excerpt": "OpenAI investigates unexpected creative and social behaviors in teams of AI agents and explores the implications for alignment and control.",
+      "version": null,
+      "category": "overig",
+      "score": 3,
+      "scoreReasons": [
+        "Secundaire bron (start op 3)"
       ],
       "actionLine": null,
       "priority": "secundair",
@@ -296,7 +364,7 @@
       "isPatch": false,
       "belangrijk": false,
       "bundleKey": null,
-      "points": 528,
+      "points": 531,
       "alsoSeenAt": []
     },
     {
@@ -387,7 +455,7 @@
       "isPatch": false,
       "belangrijk": false,
       "bundleKey": null,
-      "points": 1368,
+      "points": 1382,
       "alsoSeenAt": []
     },
     {
@@ -411,7 +479,7 @@
       "isPatch": false,
       "belangrijk": false,
       "bundleKey": null,
-      "points": 1742,
+      "points": 1755,
       "alsoSeenAt": []
     },
     {
@@ -457,7 +525,7 @@
       "isPatch": false,
       "belangrijk": false,
       "bundleKey": null,
-      "points": 141,
+      "points": 142,
       "alsoSeenAt": []
     },
     {
@@ -2090,7 +2158,7 @@
       "sourceId": "claude-code",
       "tool": "claude-code",
       "publishedAt": "2026-12-15T20:07:02.000Z",
-      "excerpt": "• Added attachments to the input of UserPromptSubmit hooks: the images and documents sent with the prompt, with a file path for each image • Added keys to select text and open links in fullscreen mode: Shift+Left at an empty prompt shows a cursor to select from, and Ctrl+] opens the link under it • Added CLAUDE_CODE_RESTORE_CONFIG_FROM_BACKUP : with it set, claude -p restores a damaged ~/.claude.json from its newest good backup instead of exiting • Added…",
+      "excerpt": "- Added `attachments` to the input of `UserPromptSubmit` hooks: the images and documents sent with the prompt, with a file path for each image - Added keys to select text and open links in fullscreen mode: `Shift+Left` at an empty prompt shows a cursor to select from, and `Ctrl+]` opens the link under it - Added `CLAUDE_CODE_RESTORE_CONFIG_FROM_BACKUP`: with it set, `claude -p` restores a damaged `~/.claude.json` from its newest good backup instead of…",
       "version": "2.1.348",
       "category": "overig",
       "score": 2,
@@ -4372,28 +4440,6 @@
       "alsoSeenAt": []
     },
     {
-      "id": "b0b0d8a03e09294c",
-      "title": "Momentic builds software tests that adapt as products change",
-      "url": "https://openai.com/business/customer-stories/momentic",
-      "sourceId": "openai-news",
-      "tool": "openai",
-      "publishedAt": "2026-12-02T00:00:00.000Z",
-      "excerpt": "Using GPT-6.2 Sol and GPT-6 Luna, Momentic’s agents test workflows, bug-bash apps, diagnose failures, and more, freeing engineers to build.",
-      "version": null,
-      "category": "overig",
-      "score": 3,
-      "scoreReasons": [
-        "Secundaire bron (start op 3)"
-      ],
-      "actionLine": null,
-      "priority": "secundair",
-      "isPatch": false,
-      "belangrijk": false,
-      "bundleKey": null,
-      "points": null,
-      "alsoSeenAt": []
-    },
-    {
       "id": "9a218bb1562c9590",
       "title": "v2.1.334",
       "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.334",
@@ -4740,29 +4786,6 @@
       "belangrijk": false,
       "bundleKey": null,
       "points": null,
-      "alsoSeenAt": []
-    },
-    {
-      "id": "cff23344ab60a570",
-      "title": "Treasury CIO is too busy vibecoding instead of doing his job #147",
-      "url": "https://github.com/samcorcos/legatum/issues/147",
-      "sourceId": "hacker-news",
-      "tool": "hacker-news",
-      "publishedAt": "2026-11-25T04:56:36.000Z",
-      "excerpt": "",
-      "version": null,
-      "category": "overig",
-      "score": 2,
-      "scoreReasons": [
-        "Communitybron (start op 2)",
-        "Community blijft maximaal 4, tenzij beveiliging, prijs of breaking change"
-      ],
-      "actionLine": null,
-      "priority": "community",
-      "isPatch": false,
-      "belangrijk": false,
-      "bundleKey": null,
-      "points": 154,
       "alsoSeenAt": []
     },
     {
@@ -6112,29 +6135,6 @@
           "title": "Grok Build 1.0.85"
         }
       ]
-    },
-    {
-      "id": "8427d4fee9a7d1b9",
-      "title": "v2.1.323",
-      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.323",
-      "sourceId": "claude-code",
-      "tool": "claude-code",
-      "publishedAt": "2026-11-12T22:12:13.000Z",
-      "excerpt": "- Added Code Mode, an experimental opt-in in which Claude writes JavaScript to call its tools; see https://code.claude.com/docs/en/code-mode to turn it on, or to turn it off for an organization - Added `engines[\"claude-code\"]` to `plugin.json`: plugins outside their stated Claude Code version range are not installed, updated or loaded, and install and update pick the newest version that fits - Added type checking of a plugin's TypeScript hooks module to…",
-      "version": "2.1.323",
-      "category": "overig",
-      "score": 2,
-      "scoreReasons": [
-        "Secundaire bron (start op 3)",
-        "Patchrelease (−1)"
-      ],
-      "actionLine": null,
-      "priority": "secundair",
-      "isPatch": true,
-      "belangrijk": false,
-      "bundleKey": "claude-code:2026-11-12",
-      "points": null,
-      "alsoSeenAt": []
     },
     {
       "id": "d6f3b9342712fc9b",
