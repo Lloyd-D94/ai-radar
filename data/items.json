@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T18:46:26.080Z",
+  "generatedAt": "2026-12-26T01:16:07.091Z",
   "items": [
     {
       "id": "6808078777b57734",
@@ -34,9 +34,10 @@
       "excerpt": "",
       "version": null,
       "category": "overig",
-      "score": 2,
+      "score": 3,
       "scoreReasons": [
         "Communitybron (start op 2)",
+        "Hoge community-score, 200+ punten (+1)",
         "Community blijft maximaal 4, tenzij beveiliging, prijs of breaking change"
       ],
       "actionLine": null,
@@ -44,7 +45,7 @@
       "isPatch": false,
       "belangrijk": false,
       "bundleKey": null,
-      "points": 142,
+      "points": 252,
       "alsoSeenAt": []
     },
     {
@@ -114,7 +115,7 @@
       "isPatch": false,
       "belangrijk": false,
       "bundleKey": null,
-      "points": 508,
+      "points": 516,
       "alsoSeenAt": []
     },
     {
@@ -160,7 +161,7 @@
       "isPatch": false,
       "belangrijk": false,
       "bundleKey": null,
-      "points": 350,
+      "points": 354,
       "alsoSeenAt": []
     },
     {
@@ -343,7 +344,7 @@
       "isPatch": false,
       "belangrijk": false,
       "bundleKey": null,
-      "points": 1642,
+      "points": 1644,
       "alsoSeenAt": []
     },
     {
@@ -527,7 +528,7 @@
       "isPatch": false,
       "belangrijk": false,
       "bundleKey": null,
-      "points": 536,
+      "points": 537,
       "alsoSeenAt": []
     },
     {
@@ -642,7 +643,7 @@
       "isPatch": false,
       "belangrijk": false,
       "bundleKey": null,
-      "points": 1764,
+      "points": 1766,
       "alsoSeenAt": []
     },
     {
