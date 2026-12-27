@@ -1,6 +1,29 @@
 {
-  "generatedAt": "2026-12-27T05:54:30.084Z",
+  "generatedAt": "2026-12-27T13:28:52.664Z",
   "items": [
+    {
+      "id": "57aa2403c8e75b79",
+      "title": "You Can't Force People to Fix Things: An Interview with Colin Percival",
+      "url": "https://simonwillison.net/2026/Dec/27/hn-51072289",
+      "sourceId": "simon-willison",
+      "tool": "simon-willison",
+      "publishedAt": "2026-12-27T10:05:56.000Z",
+      "excerpt": "My comment on You Can't Force People to Fix Things: An Interview with Colin Percival &mdash; Hacker News. Since I started leaning hard into coding agents, I have noticed that my tolerance for technical debt has gone WAY down. It used to be that taking on technical debt was a development time trade off: the whole point of accumulating it was for a short term advantage in exchange for paying it down later on. Now, telling an agent to \"restructure that…",
+      "version": null,
+      "category": "overig",
+      "score": 2,
+      "scoreReasons": [
+        "Communitybron (start op 2)",
+        "Community blijft maximaal 4, tenzij beveiliging, prijs of breaking change"
+      ],
+      "actionLine": null,
+      "priority": "community",
+      "isPatch": false,
+      "belangrijk": false,
+      "bundleKey": null,
+      "points": null,
+      "alsoSeenAt": []
+    },
     {
       "id": "62e920ebbe98320e",
       "title": "Secret scanning adds Anthropic and Baseten detectors",
@@ -183,7 +206,7 @@
       "isPatch": false,
       "belangrijk": false,
       "bundleKey": null,
-      "points": 528,
+      "points": 529,
       "alsoSeenAt": []
     },
     {
@@ -687,7 +710,7 @@
       "isPatch": false,
       "belangrijk": false,
       "bundleKey": null,
-      "points": 1412,
+      "points": 1414,
       "alsoSeenAt": []
     },
     {
@@ -711,7 +734,7 @@
       "isPatch": false,
       "belangrijk": false,
       "bundleKey": null,
-      "points": 1771,
+      "points": 1773,
       "alsoSeenAt": []
     },
     {
@@ -1259,29 +1282,6 @@
       ],
       "actionLine": null,
       "priority": "secundair",
-      "isPatch": false,
-      "belangrijk": false,
-      "bundleKey": null,
-      "points": null,
-      "alsoSeenAt": []
-    },
-    {
-      "id": "7d7402a027ce7cb3",
-      "title": "ijson-pyodide 3.6.0.post1",
-      "url": "https://simonwillison.net/2026/Dec/18/ijson-pyodide",
-      "sourceId": "simon-willison",
-      "tool": "simon-willison",
-      "publishedAt": "2026-12-18T17:30:39.000Z",
-      "excerpt": "See alse re2-pyodide the other day - the ijson Python streaming JSON parser library doesn't yet have a WebAssembly/Pyodide wheel on PyPI, so I've published this one as a stop-gap until they have their own. You can use it in pyproject.toml like this: \"ijson-pyodide; sys_platform == 'emscripten'\", Now that Datasette plugins work in Datasette Lite I keep finding dependencies like this that need a Pyodide wheel.",
-      "version": "3.6.0.post1",
-      "category": "overig",
-      "score": 2,
-      "scoreReasons": [
-        "Communitybron (start op 2)",
-        "Community blijft maximaal 4, tenzij beveiliging, prijs of breaking change"
-      ],
-      "actionLine": null,
-      "priority": "community",
       "isPatch": false,
       "belangrijk": false,
       "bundleKey": null,
