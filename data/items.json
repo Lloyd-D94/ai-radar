@@ -1,6 +1,52 @@
 {
-  "generatedAt": "2026-12-29T17:20:53.141Z",
+  "generatedAt": "2026-12-29T23:44:36.499Z",
   "items": [
+    {
+      "id": "b43fb694a8894f07",
+      "title": "Datasette video advent calendar retrospective",
+      "url": "https://simonwillison.net/2026/Dec/29/advent-calendar-retrospective",
+      "sourceId": "simon-willison",
+      "tool": "simon-willison",
+      "publishedAt": "2026-12-29T20:24:35.000Z",
+      "excerpt": "From December 1st to 25th I published a short daily video illustrating one of the features that we added to the Datasette ecosystem of tools over the course of 2026. I recorded 22 of these videos and Alex Garcia made the other 3. Here's a retrospective on the Datasette advent calendar project. • Project goals • Big feature launches • Alex Garcia's video contributions • Recording and editing the videos",
+      "version": null,
+      "category": "overig",
+      "score": 2,
+      "scoreReasons": [
+        "Communitybron (start op 2)",
+        "Community blijft maximaal 4, tenzij beveiliging, prijs of breaking change"
+      ],
+      "actionLine": null,
+      "priority": "community",
+      "isPatch": false,
+      "belangrijk": false,
+      "bundleKey": null,
+      "points": null,
+      "alsoSeenAt": []
+    },
+    {
+      "id": "0a866dc188fb5d38",
+      "title": "Grok Build 2.0.31",
+      "url": "https://grok.com/product/build/changelog#v2.0.31",
+      "sourceId": "grok-build",
+      "tool": "grok-build",
+      "publishedAt": "2026-12-29T00:00:00.000Z",
+      "excerpt": "• Turns wait out temporary model capacity errors automatically like rate limits instead of failing early • Skills in [skills] paths and ~/.agents/skills stay available when a disabled or filtered .claude/skills or .cursor/skills folder also links to them",
+      "version": "2.0.31",
+      "category": "overig",
+      "score": 3,
+      "scoreReasons": [
+        "Prioriteitsbron (start op 4)",
+        "Patchrelease (−1)"
+      ],
+      "actionLine": null,
+      "priority": "primair",
+      "isPatch": true,
+      "belangrijk": false,
+      "bundleKey": "grok-build:2026-12-29",
+      "points": null,
+      "alsoSeenAt": []
+    },
     {
       "id": "e973ec2ca6e58553",
       "title": "Grok Build 2.0.30",
@@ -136,7 +182,7 @@
       "isPatch": false,
       "belangrijk": false,
       "bundleKey": null,
-      "points": 350,
+      "points": 352,
       "alsoSeenAt": []
     },
     {
@@ -755,7 +801,7 @@
       "isPatch": false,
       "belangrijk": false,
       "bundleKey": null,
-      "points": 1419,
+      "points": 1420,
       "alsoSeenAt": []
     },
     {
@@ -1249,29 +1295,6 @@
       "tool": "simon-willison",
       "publishedAt": "2026-12-18T19:58:31.000Z",
       "excerpt": "The other of the two new plugins demonstrated in today's advent video .",
-      "version": null,
-      "category": "overig",
-      "score": 2,
-      "scoreReasons": [
-        "Communitybron (start op 2)",
-        "Community blijft maximaal 4, tenzij beveiliging, prijs of breaking change"
-      ],
-      "actionLine": null,
-      "priority": "community",
-      "isPatch": false,
-      "belangrijk": false,
-      "bundleKey": null,
-      "points": null,
-      "alsoSeenAt": []
-    },
-    {
-      "id": "59056a2989d41c4a",
-      "title": "datasette-open-data-search 0.1a0",
-      "url": "https://simonwillison.net/2026/Dec/18/datasette-open-data-search",
-      "sourceId": "simon-willison",
-      "tool": "simon-willison",
-      "publishedAt": "2026-12-18T19:54:46.000Z",
-      "excerpt": "Release: datasette-open-data-search 0.1a0 One of the two new plugins demonstrated in today's advent video .",
       "version": null,
       "category": "overig",
       "score": 2,
@@ -6865,35 +6888,6 @@
       "bundleKey": null,
       "points": null,
       "alsoSeenAt": []
-    },
-    {
-      "id": "974eed63f6003b54",
-      "title": "Grok Build 1.0.78",
-      "url": "https://x.ai/changelog/build#v1.0.78-2026-11-06",
-      "sourceId": "grok-build",
-      "tool": "grok-build",
-      "publishedAt": "2026-11-06T00:00:00.000Z",
-      "excerpt": "• @ file chips can now be edited in place; typed @~/ paths resolve to the home folder • Dragging in the transcript now selects and copies colored text across message blocks instead of whole blocks • @ mentions now support :N line suffixes and @!hidden files • Always-approve help text now correctly says the setting is saved to config • Dropped-image notice no longer appears inside the user's own message in transcripts or history",
-      "version": "1.0.78",
-      "category": "overig",
-      "score": 3,
-      "scoreReasons": [
-        "Prioriteitsbron (start op 4)",
-        "Patchrelease (−1)"
-      ],
-      "actionLine": null,
-      "priority": "primair",
-      "isPatch": true,
-      "belangrijk": false,
-      "bundleKey": "grok-build:2026-11-06",
-      "points": null,
-      "alsoSeenAt": [
-        {
-          "sourceId": "grok-build",
-          "url": "https://grok.com/product/build/changelog#v1.0.78",
-          "title": "Grok Build 1.0.78"
-        }
-      ]
     },
     {
       "id": "c9e260814e66b368",
