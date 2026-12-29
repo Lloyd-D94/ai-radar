@@ -1,6 +1,29 @@
 {
-  "generatedAt": "2026-12-28T22:35:28.756Z",
+  "generatedAt": "2026-12-29T07:17:13.907Z",
   "items": [
+    {
+      "id": "e973ec2ca6e58553",
+      "title": "Grok Build 2.0.30",
+      "url": "https://grok.com/product/build/changelog#v2.0.30",
+      "sourceId": "grok-build",
+      "tool": "grok-build",
+      "publishedAt": "2026-12-28T00:00:00.000Z",
+      "excerpt": "• Nested subagents show their messages and tool calls live in their own view, with approval prompts appearing in the right view and heading • Effort and mode can be set together (such as /effort high cost ) on models that support both, --effort accepts model modes without overwriting an earlier selection, and modes can be selected after Speed or by name • Pull request links in chat show a status-colored icon for open, draft, merged, and closed pull…",
+      "version": "2.0.30",
+      "category": "overig",
+      "score": 3,
+      "scoreReasons": [
+        "Prioriteitsbron (start op 4)",
+        "Patchrelease (−1)"
+      ],
+      "actionLine": null,
+      "priority": "primair",
+      "isPatch": true,
+      "belangrijk": false,
+      "bundleKey": "grok-build:2026-12-28",
+      "points": null,
+      "alsoSeenAt": []
+    },
     {
       "id": "57aa2403c8e75b79",
       "title": "You Can't Force People to Fix Things: An Interview with Colin Percival",
@@ -113,7 +136,7 @@
       "isPatch": false,
       "belangrijk": false,
       "bundleKey": null,
-      "points": 349,
+      "points": 350,
       "alsoSeenAt": []
     },
     {
@@ -435,7 +458,7 @@
       "isPatch": false,
       "belangrijk": false,
       "bundleKey": null,
-      "points": 1650,
+      "points": 1651,
       "alsoSeenAt": []
     },
     {
@@ -478,6 +501,28 @@
       ],
       "actionLine": null,
       "priority": "secundair",
+      "isPatch": false,
+      "belangrijk": false,
+      "bundleKey": null,
+      "points": null,
+      "alsoSeenAt": []
+    },
+    {
+      "id": "3fd7afbc5002dff3",
+      "title": "Computer Use on Windows, Slack channels in chat, and five new languages (Grok Build Desktop 3.36)",
+      "url": "https://grok.com/product/build/changelog#desktop-v3.36",
+      "sourceId": "grok-build",
+      "tool": "grok-build",
+      "publishedAt": "2026-12-23T00:00:00.000Z",
+      "excerpt": "• Computer Use works on Windows in your chats, not only in the editor. Agents can see and control your Windows apps as they do on macOS, typing text in one go, clicking without waiting for the pointer, and sending shortcuts through an app's menus even when it's in the background. In a cloud chat or Project, type @ to mention Computer Use when the cloud desktop can be controlled. • Type # in the message box to mention a Slack channel. The menu finds…",
+      "version": null,
+      "category": "overig",
+      "score": 4,
+      "scoreReasons": [
+        "Prioriteitsbron (start op 4)"
+      ],
+      "actionLine": null,
+      "priority": "primair",
       "isPatch": false,
       "belangrijk": false,
       "bundleKey": null,
@@ -710,7 +755,7 @@
       "isPatch": false,
       "belangrijk": false,
       "bundleKey": null,
-      "points": 1417,
+      "points": 1418,
       "alsoSeenAt": []
     },
     {
@@ -734,7 +779,7 @@
       "isPatch": false,
       "belangrijk": false,
       "bundleKey": null,
-      "points": 1775,
+      "points": 1777,
       "alsoSeenAt": []
     },
     {
@@ -1421,6 +1466,29 @@
       "isPatch": false,
       "belangrijk": false,
       "bundleKey": null,
+      "points": null,
+      "alsoSeenAt": []
+    },
+    {
+      "id": "48aa662b75b13a47",
+      "title": "Grok Build 2.0.25",
+      "url": "https://grok.com/product/build/changelog#v2.0.25",
+      "sourceId": "grok-build",
+      "tool": "grok-build",
+      "publishedAt": "2026-12-18T00:00:00.000Z",
+      "excerpt": "• grok --fork starts a new session forked from an existing one without stopping the original • Subagent start hooks can add context to a subagent before its first request without blocking it on a non-zero exit • Quit confirmation appears on Ctrl+D in the line viewer, inside centered modals such as the command palette and Settings, and over image or video viewers and cancel cards • /session-info shows how the sandbox profile handles network access and…",
+      "version": "2.0.25",
+      "category": "overig",
+      "score": 3,
+      "scoreReasons": [
+        "Prioriteitsbron (start op 4)",
+        "Patchrelease (−1)"
+      ],
+      "actionLine": null,
+      "priority": "primair",
+      "isPatch": true,
+      "belangrijk": false,
+      "bundleKey": "grok-build:2026-12-18",
       "points": null,
       "alsoSeenAt": []
     },
@@ -2830,6 +2898,29 @@
       "alsoSeenAt": []
     },
     {
+      "id": "aae2c9fbe0c11b7a",
+      "title": "Grok Build 2.0.21",
+      "url": "https://grok.com/product/build/changelog#v2.0.21",
+      "sourceId": "grok-build",
+      "tool": "grok-build",
+      "publishedAt": "2026-12-12T00:00:00.000Z",
+      "excerpt": "• Sign-in shows a team picker when your account belongs to more than one team, and grok team switch and /team switch teams without signing in again • Trusted projects can enable bundled plugins from .grok/config.toml , and subdirectory plugin installs download only that folder • /session-info , grok whoami , grok about , and /team show the active team and note when a stored team pick is no longer usable • /rc and /remote-control open the Remote Control…",
+      "version": "2.0.21",
+      "category": "overig",
+      "score": 3,
+      "scoreReasons": [
+        "Prioriteitsbron (start op 4)",
+        "Patchrelease (−1)"
+      ],
+      "actionLine": null,
+      "priority": "primair",
+      "isPatch": true,
+      "belangrijk": false,
+      "bundleKey": "grok-build:2026-12-12",
+      "points": null,
+      "alsoSeenAt": []
+    },
+    {
       "id": "b60e189355bbb40e",
       "title": "0.177.3",
       "url": "https://github.com/openai/codex/releases/tag/rust-v0.177.3",
@@ -3790,6 +3881,29 @@
       "isPatch": true,
       "belangrijk": false,
       "bundleKey": "gemini-cli:2026-12-07",
+      "points": null,
+      "alsoSeenAt": []
+    },
+    {
+      "id": "0b3ecf1333b4be2f",
+      "title": "Grok Build 2.0.15",
+      "url": "https://grok.com/product/build/changelog#v2.0.15",
+      "sourceId": "grok-build",
+      "tool": "grok-build",
+      "publishedAt": "2026-12-07T00:00:00.000Z",
+      "excerpt": "• Shift+Tab into Plan mode restores your previous permission mode when you approve or leave the plan • /loop runs when you are signed in with an API key or custom model endpoint, and gork works as a command alias for grok • Repeated searches of session contents are faster for sessions you have not opened • Long turns on third-party models compact before the context window fills, so the turn can continue • Requests retry over HTTP/1.1 when a proxy does…",
+      "version": "2.0.15",
+      "category": "overig",
+      "score": 3,
+      "scoreReasons": [
+        "Prioriteitsbron (start op 4)",
+        "Patchrelease (−1)"
+      ],
+      "actionLine": null,
+      "priority": "primair",
+      "isPatch": true,
+      "belangrijk": false,
+      "bundleKey": "grok-build:2026-12-07",
       "points": null,
       "alsoSeenAt": []
     },
@@ -6207,6 +6321,28 @@
       ]
     },
     {
+      "id": "8a71a3107be9fa78",
+      "title": "Web rebuilt to be faster and feature complete (Grok Build web, Nov 12)",
+      "url": "https://grok.com/product/build/changelog#web-v2026-11-12-announcement",
+      "sourceId": "grok-build",
+      "tool": "grok-build",
+      "publishedAt": "2026-11-12T00:00:00.000Z",
+      "excerpt": "• Cloud agents on the web load up to 2x faster and switch between chats 6x faster, and chats are more reliable • Cloud agents on the web now have feature parity with the desktop app, so you can start, steer, and review them from any browser with nothing to install • Projects are on the web: create a Project, direct its coordinator as it plans the work and hands it to agents, and follow its tasks and shared Context, as the Projects guide explains • Team…",
+      "version": null,
+      "category": "overig",
+      "score": 4,
+      "scoreReasons": [
+        "Prioriteitsbron (start op 4)"
+      ],
+      "actionLine": null,
+      "priority": "primair",
+      "isPatch": false,
+      "belangrijk": false,
+      "bundleKey": null,
+      "points": null,
+      "alsoSeenAt": []
+    },
+    {
       "id": "917e81f74d6a6479",
       "title": "0.167.2",
       "url": "https://github.com/openai/codex/releases/tag/rust-v0.167.2",
@@ -6920,64 +7056,6 @@
       "alsoSeenAt": []
     },
     {
-      "id": "a796e7e59a60dd2d",
-      "title": "Grok Build 1.0.76",
-      "url": "https://x.ai/changelog/build#v1.0.76-2026-11-04",
-      "sourceId": "grok-build",
-      "tool": "grok-build",
-      "publishedAt": "2026-11-04T00:00:00.000Z",
-      "excerpt": "• Ctrl+L redraws the screen after a terminal clear without flashing • Shell commands correctly handle startup functions containing special characters",
-      "version": "1.0.76",
-      "category": "overig",
-      "score": 3,
-      "scoreReasons": [
-        "Prioriteitsbron (start op 4)",
-        "Patchrelease (−1)"
-      ],
-      "actionLine": null,
-      "priority": "primair",
-      "isPatch": true,
-      "belangrijk": false,
-      "bundleKey": "grok-build:2026-11-04",
-      "points": null,
-      "alsoSeenAt": [
-        {
-          "sourceId": "grok-build",
-          "url": "https://grok.com/product/build/changelog#v1.0.76",
-          "title": "Grok Build 1.0.76"
-        }
-      ]
-    },
-    {
-      "id": "d5fe14b7b77af79b",
-      "title": "Grok Build 1.0.75",
-      "url": "https://x.ai/changelog/build#v1.0.75-2026-11-04",
-      "sourceId": "grok-build",
-      "tool": "grok-build",
-      "publishedAt": "2026-11-04T00:00:00.000Z",
-      "excerpt": "• Permission rules that do not load, such as a rule that does not parse or a .claude/settings.json that is not valid JSON, show a warning when a session opens instead of being skipped silently • Cmd+Up / Cmd+Down and Ctrl+Home / Ctrl+End move the cursor to the start or end of the whole prompt, and with Shift they select to there • Send now shows as Enter Enter in the footer where Ctrl+Enter arrives as plain Enter , such as inside tmux with its default…",
-      "version": "1.0.75",
-      "category": "overig",
-      "score": 3,
-      "scoreReasons": [
-        "Prioriteitsbron (start op 4)",
-        "Patchrelease (−1)"
-      ],
-      "actionLine": null,
-      "priority": "primair",
-      "isPatch": true,
-      "belangrijk": false,
-      "bundleKey": "grok-build:2026-11-04",
-      "points": null,
-      "alsoSeenAt": [
-        {
-          "sourceId": "grok-build",
-          "url": "https://grok.com/product/build/changelog#v1.0.75",
-          "title": "Grok Build 1.0.75"
-        }
-      ]
-    },
-    {
       "id": "0eec722f11509f67",
       "title": "llm 0.37.1",
       "url": "https://simonwillison.net/2026/Nov/3/llm",
@@ -7229,35 +7307,6 @@
       "alsoSeenAt": []
     },
     {
-      "id": "fc3b92ca54b15e29",
-      "title": "Grok Build 1.0.73",
-      "url": "https://x.ai/changelog/build#v1.0.73-2026-10-28",
-      "sourceId": "grok-build",
-      "tool": "grok-build",
-      "publishedAt": "2026-10-28T00:00:00.000Z",
-      "excerpt": "• Page Up / Page Down , Home and End move the selection in /skills and other pickers • Automatic updates stop retrying a new version that fails to start on this machine until a newer version is out, and each launch says to run grok update to see why • Gruvbox dark theme ( gruvbox-dark-hard ), selectable with /theme • Start in multiline in /settings ( [ui] multiline_default ) starts new sessions and the dashboard in multiline mode, where Enter inserts a…",
-      "version": "1.0.73",
-      "category": "overig",
-      "score": 3,
-      "scoreReasons": [
-        "Prioriteitsbron (start op 4)",
-        "Patchrelease (−1)"
-      ],
-      "actionLine": null,
-      "priority": "primair",
-      "isPatch": true,
-      "belangrijk": false,
-      "bundleKey": "grok-build:2026-10-28",
-      "points": null,
-      "alsoSeenAt": [
-        {
-          "sourceId": "grok-build",
-          "url": "https://grok.com/product/build/changelog#v1.0.73",
-          "title": "Grok Build 1.0.73"
-        }
-      ]
-    },
-    {
       "id": "451b839194f1d8cc",
       "title": "Release v0.66.0",
       "url": "https://github.com/google-gemini/gemini-cli/releases/tag/v0.66.0",
@@ -7370,35 +7419,6 @@
       "bundleKey": null,
       "points": null,
       "alsoSeenAt": []
-    },
-    {
-      "id": "eb1904f1e381a7b9",
-      "title": "Grok Build 1.0.72",
-      "url": "https://x.ai/changelog/build#v1.0.72-2026-10-27",
-      "sourceId": "grok-build",
-      "tool": "grok-build",
-      "publishedAt": "2026-10-27T00:00:00.000Z",
-      "excerpt": "• Relative file paths in the agent's output, such as src/app/main.rs , open on click when the file exists under the session's folder, as absolute paths already do • Subagent and background task ids mentioned in the transcript open that subagent's view or the task's output on click • Pull-request numbers such as #123 in the agent's replies open that pull request on the session repository's forge • Subagents named in a reply show as the subagent's label…",
-      "version": "1.0.72",
-      "category": "overig",
-      "score": 3,
-      "scoreReasons": [
-        "Prioriteitsbron (start op 4)",
-        "Patchrelease (−1)"
-      ],
-      "actionLine": null,
-      "priority": "primair",
-      "isPatch": true,
-      "belangrijk": false,
-      "bundleKey": "grok-build:2026-10-27",
-      "points": null,
-      "alsoSeenAt": [
-        {
-          "sourceId": "grok-build",
-          "url": "https://grok.com/product/build/changelog#v1.0.72",
-          "title": "Grok Build 1.0.72"
-        }
-      ]
     },
     {
       "id": "a9c488820a62ac4a",
