@@ -1,6 +1,29 @@
 {
-  "generatedAt": "2026-12-30T06:40:54.286Z",
+  "generatedAt": "2026-12-30T20:36:51.905Z",
   "items": [
+    {
+      "id": "a9672faeed382c7e",
+      "title": "Quoting Helen Toner",
+      "url": "https://simonwillison.net/2026/Dec/30/helen-toner",
+      "sourceId": "simon-willison",
+      "tool": "simon-willison",
+      "publishedAt": "2026-12-30T12:44:22.000Z",
+      "excerpt": "If Google's model weights were not stolen, they should make that crystal clear immediately. The current announcement makes it sound like the weights might indeed have been taken, which would be the first known case of this happening to a leading AI company. &mdash; Helen Toner , responding to Google's frustratingly vague announcement Unauthorized exfiltration from a testing environment",
+      "version": null,
+      "category": "overig",
+      "score": 2,
+      "scoreReasons": [
+        "Communitybron (start op 2)",
+        "Community blijft maximaal 4, tenzij beveiliging, prijs of breaking change"
+      ],
+      "actionLine": null,
+      "priority": "community",
+      "isPatch": false,
+      "belangrijk": false,
+      "bundleKey": null,
+      "points": null,
+      "alsoSeenAt": []
+    },
     {
       "id": "b43fb694a8894f07",
       "title": "Datasette video advent calendar retrospective",
@@ -824,7 +847,7 @@
       "isPatch": false,
       "belangrijk": false,
       "bundleKey": null,
-      "points": 1420,
+      "points": 1421,
       "alsoSeenAt": []
     },
     {
@@ -1307,29 +1330,6 @@
       "isPatch": true,
       "belangrijk": false,
       "bundleKey": "claude-code:2026-12-18",
-      "points": null,
-      "alsoSeenAt": []
-    },
-    {
-      "id": "25836cce9a584c55",
-      "title": "datasette-import-from-url 0.1a1",
-      "url": "https://simonwillison.net/2026/Dec/18/datasette-import-from-url",
-      "sourceId": "simon-willison",
-      "tool": "simon-willison",
-      "publishedAt": "2026-12-18T19:58:31.000Z",
-      "excerpt": "The other of the two new plugins demonstrated in today's advent video .",
-      "version": null,
-      "category": "overig",
-      "score": 2,
-      "scoreReasons": [
-        "Communitybron (start op 2)",
-        "Community blijft maximaal 4, tenzij beveiliging, prijs of breaking change"
-      ],
-      "actionLine": null,
-      "priority": "community",
-      "isPatch": false,
-      "belangrijk": false,
-      "bundleKey": null,
       "points": null,
       "alsoSeenAt": []
     },
