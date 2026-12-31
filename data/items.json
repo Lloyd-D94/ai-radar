@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T06:36:30.416Z",
+  "generatedAt": "2026-12-31T17:17:23.784Z",
   "items": [
     {
       "id": "a9672faeed382c7e",
@@ -2844,13 +2844,7 @@
       "belangrijk": false,
       "bundleKey": "grok-build:2026-12-13",
       "points": null,
-      "alsoSeenAt": [
-        {
-          "sourceId": "grok-build",
-          "url": "https://grok.com/product/build/changelog#v2.0.13",
-          "title": "Grok Build 2.0.13"
-        }
-      ]
+      "alsoSeenAt": []
     },
     {
       "id": "5beae0da5c6e3869",
@@ -3807,13 +3801,7 @@
       "belangrijk": false,
       "bundleKey": "grok-build:2026-12-08",
       "points": null,
-      "alsoSeenAt": [
-        {
-          "sourceId": "grok-build",
-          "url": "https://grok.com/product/build/changelog#v2.0.9",
-          "title": "Grok Build 2.0.9"
-        }
-      ]
+      "alsoSeenAt": []
     },
     {
       "id": "2973301badf44309",
@@ -4227,13 +4215,7 @@
       "belangrijk": false,
       "bundleKey": "grok-build:2026-12-04",
       "points": null,
-      "alsoSeenAt": [
-        {
-          "sourceId": "grok-build",
-          "url": "https://grok.com/product/build/changelog#v2.0.7",
-          "title": "Grok Build 2.0.7"
-        }
-      ]
+      "alsoSeenAt": []
     },
     {
       "id": "74c56d75c5af59f2",
@@ -4256,13 +4238,7 @@
       "belangrijk": false,
       "bundleKey": "grok-build:2026-12-04",
       "points": null,
-      "alsoSeenAt": [
-        {
-          "sourceId": "grok-build",
-          "url": "https://grok.com/product/build/changelog#v2.0.6",
-          "title": "Grok Build 2.0.6"
-        }
-      ]
+      "alsoSeenAt": []
     },
     {
       "id": "d5586bff1aad9fb6",
@@ -4399,13 +4375,7 @@
       "belangrijk": false,
       "bundleKey": "grok-build:2026-12-03",
       "points": null,
-      "alsoSeenAt": [
-        {
-          "sourceId": "grok-build",
-          "url": "https://grok.com/product/build/changelog#v1.0.94",
-          "title": "Grok Build 1.0.94"
-        }
-      ]
+      "alsoSeenAt": []
     },
     {
       "id": "fd35e68fa451ce90",
@@ -4428,13 +4398,7 @@
       "belangrijk": false,
       "bundleKey": "grok-build:2026-12-03",
       "points": null,
-      "alsoSeenAt": [
-        {
-          "sourceId": "grok-build",
-          "url": "https://grok.com/product/build/changelog#v1.0.93",
-          "title": "Grok Build 1.0.93"
-        }
-      ]
+      "alsoSeenAt": []
     },
     {
       "id": "49abbdc1c6e300e0",
@@ -4889,13 +4853,7 @@
       "belangrijk": false,
       "bundleKey": "grok-build:2026-11-26",
       "points": null,
-      "alsoSeenAt": [
-        {
-          "sourceId": "grok-build",
-          "url": "https://grok.com/product/build/changelog#v1.0.90",
-          "title": "Grok Build 1.0.90"
-        }
-      ]
+      "alsoSeenAt": []
     },
     {
       "id": "1a47d7fab1609a43",
@@ -4963,13 +4921,7 @@
       "belangrijk": false,
       "bundleKey": "grok-build:2026-11-25",
       "points": null,
-      "alsoSeenAt": [
-        {
-          "sourceId": "grok-build",
-          "url": "https://grok.com/product/build/changelog#v1.0.91",
-          "title": "Grok Build 1.0.91"
-        }
-      ]
+      "alsoSeenAt": []
     },
     {
       "id": "8e6e6b07208cb309",
@@ -4992,13 +4944,7 @@
       "belangrijk": false,
       "bundleKey": "grok-build:2026-11-25",
       "points": null,
-      "alsoSeenAt": [
-        {
-          "sourceId": "grok-build",
-          "url": "https://grok.com/product/build/changelog#v1.0.92",
-          "title": "Grok Build 1.0.92"
-        }
-      ]
+      "alsoSeenAt": []
     },
     {
       "id": "29350d7ef0932c55",
@@ -5158,13 +5104,7 @@
       "belangrijk": false,
       "bundleKey": "grok-build:2026-11-22",
       "points": null,
-      "alsoSeenAt": [
-        {
-          "sourceId": "grok-build",
-          "url": "https://grok.com/product/build/changelog#v1.0.88",
-          "title": "Grok Build 1.0.88"
-        }
-      ]
+      "alsoSeenAt": []
     },
     {
       "id": "2ff577efb5c630ab",
@@ -5187,13 +5127,7 @@
       "belangrijk": false,
       "bundleKey": "grok-build:2026-11-21",
       "points": null,
-      "alsoSeenAt": [
-        {
-          "sourceId": "grok-build",
-          "url": "https://grok.com/product/build/changelog#v1.0.89",
-          "title": "Grok Build 1.0.89"
-        }
-      ]
+      "alsoSeenAt": []
     },
     {
       "id": "fdc4cffb6fa79465",
@@ -5650,13 +5584,7 @@
       "belangrijk": false,
       "bundleKey": "grok-build:2026-11-18",
       "points": null,
-      "alsoSeenAt": [
-        {
-          "sourceId": "grok-build",
-          "url": "https://grok.com/product/build/changelog#v1.0.86",
-          "title": "Grok Build 1.0.86"
-        }
-      ]
+      "alsoSeenAt": []
     },
     {
       "id": "a0bc540afecc5b6f",
@@ -5679,13 +5607,7 @@
       "belangrijk": false,
       "bundleKey": "grok-build:2026-11-18",
       "points": null,
-      "alsoSeenAt": [
-        {
-          "sourceId": "grok-build",
-          "url": "https://grok.com/product/build/changelog#v1.0.87",
-          "title": "Grok Build 1.0.87"
-        }
-      ]
+      "alsoSeenAt": []
     },
     {
       "id": "8f7a055a1b360233",
@@ -6259,13 +6181,7 @@
       "belangrijk": false,
       "bundleKey": "grok-build:2026-11-13",
       "points": null,
-      "alsoSeenAt": [
-        {
-          "sourceId": "grok-build",
-          "url": "https://grok.com/product/build/changelog#v1.0.85",
-          "title": "Grok Build 1.0.85"
-        }
-      ]
+      "alsoSeenAt": []
     },
     {
       "id": "d6f3b9342712fc9b",
@@ -6334,13 +6250,7 @@
       "belangrijk": false,
       "bundleKey": "grok-build:2026-11-12",
       "points": null,
-      "alsoSeenAt": [
-        {
-          "sourceId": "grok-build",
-          "url": "https://grok.com/product/build/changelog#v1.0.84",
-          "title": "Grok Build 1.0.84"
-        }
-      ]
+      "alsoSeenAt": []
     },
     {
       "id": "8a71a3107be9fa78",
@@ -6432,13 +6342,7 @@
       "belangrijk": false,
       "bundleKey": "grok-build:2026-11-11",
       "points": null,
-      "alsoSeenAt": [
-        {
-          "sourceId": "grok-build",
-          "url": "https://grok.com/product/build/changelog#v1.0.77",
-          "title": "Grok Build 1.0.77"
-        }
-      ]
+      "alsoSeenAt": []
     },
     {
       "id": "8605b9f00a5a12cb",
@@ -6461,13 +6365,7 @@
       "belangrijk": false,
       "bundleKey": "grok-build:2026-11-11",
       "points": null,
-      "alsoSeenAt": [
-        {
-          "sourceId": "grok-build",
-          "url": "https://grok.com/product/build/changelog#v1.0.82",
-          "title": "Grok Build 1.0.82"
-        }
-      ]
+      "alsoSeenAt": []
     },
     {
       "id": "da505c2f8ce64719",
@@ -6490,13 +6388,7 @@
       "belangrijk": false,
       "bundleKey": "grok-build:2026-11-11",
       "points": null,
-      "alsoSeenAt": [
-        {
-          "sourceId": "grok-build",
-          "url": "https://grok.com/product/build/changelog#v1.0.81",
-          "title": "Grok Build 1.0.81"
-        }
-      ]
+      "alsoSeenAt": []
     },
     {
       "id": "e31c17dbbe3f7930",
@@ -6542,13 +6434,7 @@
       "belangrijk": false,
       "bundleKey": "grok-build:2026-11-11",
       "points": null,
-      "alsoSeenAt": [
-        {
-          "sourceId": "grok-build",
-          "url": "https://grok.com/product/build/changelog#v1.0.83",
-          "title": "Grok Build 1.0.83"
-        }
-      ]
+      "alsoSeenAt": []
     },
     {
       "id": "ee2d4da213dcacbe",
@@ -6571,13 +6457,7 @@
       "belangrijk": false,
       "bundleKey": "grok-build:2026-11-11",
       "points": null,
-      "alsoSeenAt": [
-        {
-          "sourceId": "grok-build",
-          "url": "https://grok.com/product/build/changelog#v1.0.74",
-          "title": "Grok Build 1.0.74"
-        }
-      ]
+      "alsoSeenAt": []
     },
     {
       "id": "3d3fe24ae54746b9",
@@ -6692,13 +6572,7 @@
       "belangrijk": false,
       "bundleKey": "grok-build:2026-11-09",
       "points": null,
-      "alsoSeenAt": [
-        {
-          "sourceId": "grok-build",
-          "url": "https://grok.com/product/build/changelog#v1.0.80",
-          "title": "Grok Build 1.0.80"
-        }
-      ]
+      "alsoSeenAt": []
     },
     {
       "id": "7279450e0751bdd2",
@@ -6788,13 +6662,7 @@
       "belangrijk": false,
       "bundleKey": "grok-build:2026-11-08",
       "points": null,
-      "alsoSeenAt": [
-        {
-          "sourceId": "grok-build",
-          "url": "https://grok.com/product/build/changelog#v1.0.79",
-          "title": "Grok Build 1.0.79"
-        }
-      ]
+      "alsoSeenAt": []
     },
     {
       "id": "c7d54ca29ffdbfac",
