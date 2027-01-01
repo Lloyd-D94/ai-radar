@@ -5,12 +5,16 @@
       "etag": null,
       "urls": [
         {
-          "loc": "https://spacexsi.com/news/grok-4-7",
-          "lastmod": "2026-09-21T00:00:00.000Z"
+          "loc": "https://spacexsi.com/news/grok-5",
+          "lastmod": "2026-12-31T00:00:00.000Z"
         },
         {
           "loc": "https://spacexsi.com/news/partnernetworkannouncement",
           "lastmod": "2026-10-22T00:00:00.000Z"
+        },
+        {
+          "loc": "https://spacexsi.com/news/grok-4-7",
+          "lastmod": "2026-09-21T00:00:00.000Z"
         },
         {
           "loc": "https://spacexsi.com/news/biosafety-at-the-frontier",
@@ -157,7 +161,7 @@
   },
   "pages": {
     "https://docs.x.ai/docs/release-notes": {
-      "hash": "7ba59efea3c569d94f7b11ef2e3e0553a0086fb45d581f73253f80b891df6b9e",
+      "hash": "be040942dea9901317dad107d4ab25badeaa0f08f4e586c1b4eedee7aa268d3b",
       "etag": null
     }
   },
@@ -681,6 +685,10 @@
     "https://spacexsi.com/news/grok": {
       "lastmod": "2023-11-03T00:00:00.000Z",
       "fetchedAt": "2026-12-04T22:34:06.413Z"
+    },
+    "https://spacexsi.com/news/grok-5": {
+      "lastmod": "2026-12-31T00:00:00.000Z",
+      "fetchedAt": "2027-01-01T07:04:31.887Z"
     }
   }
 }

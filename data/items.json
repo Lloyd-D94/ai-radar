@@ -1,6 +1,77 @@
 {
-  "generatedAt": "2026-12-31T23:41:07.895Z",
+  "generatedAt": "2027-01-01T07:04:29.583Z",
   "items": [
+    {
+      "id": "1ccd002b76f4572a",
+      "title": "Grok 5 and River-1-Base",
+      "url": "https://simonwillison.net/2026/Dec/31/grok-5-river-1",
+      "sourceId": "simon-willison",
+      "tool": "simon-willison",
+      "publishedAt": "2026-12-31T23:33:36.000Z",
+      "excerpt": "It's the last day of 2026 and two separate labs are rushing out one last model. SpaceX Super Intelligence (they embraced the \"SI\" embarrassment by renaming from SpaceXSI earlier this year - the name switched in their Terms of Service on October 12th ) just announced Grok 5 . Their internal benchmarks rank it highly: On real world SpaceX and Tesla engineering benchmarks, Grok 5 exceeds all publicly available models. Artificial Analysis score it equal to…",
+      "version": null,
+      "category": "model",
+      "score": 3,
+      "scoreReasons": [
+        "Communitybron (start op 2)",
+        "Model in de titel (+1)",
+        "Community blijft maximaal 4, tenzij beveiliging, prijs of breaking change"
+      ],
+      "actionLine": null,
+      "priority": "community",
+      "isPatch": false,
+      "belangrijk": false,
+      "bundleKey": null,
+      "points": null,
+      "alsoSeenAt": []
+    },
+    {
+      "id": "47bc13f02e6a31c3",
+      "title": "Ask HN: Good alternatives to Claude?",
+      "url": "https://news.ycombinator.com/item?id=51139409",
+      "sourceId": "hacker-news",
+      "tool": "hacker-news",
+      "publishedAt": "2026-12-31T22:05:00.000Z",
+      "excerpt": "",
+      "version": null,
+      "category": "overig",
+      "score": 3,
+      "scoreReasons": [
+        "Communitybron (start op 2)",
+        "Hoge community-score, 200+ punten (+1)",
+        "Community blijft maximaal 4, tenzij beveiliging, prijs of breaking change"
+      ],
+      "actionLine": null,
+      "priority": "community",
+      "isPatch": false,
+      "belangrijk": false,
+      "bundleKey": null,
+      "points": 276,
+      "alsoSeenAt": []
+    },
+    {
+      "id": "a9bb8718d103af4c",
+      "title": "Introducing Grok 5",
+      "url": "https://spacexsi.com/news/grok-5",
+      "sourceId": "xai-news",
+      "tool": "xai",
+      "publishedAt": "2026-12-31T00:00:00.000Z",
+      "excerpt": "Our new frontier model for coding and knowledge work.",
+      "version": null,
+      "category": "model",
+      "score": 4,
+      "scoreReasons": [
+        "Secundaire bron (start op 3)",
+        "Model in de titel (+1)"
+      ],
+      "actionLine": null,
+      "priority": "secundair",
+      "isPatch": false,
+      "belangrijk": false,
+      "bundleKey": null,
+      "points": null,
+      "alsoSeenAt": []
+    },
     {
       "id": "a9672faeed382c7e",
       "title": "Quoting Helen Toner",
@@ -1250,29 +1321,6 @@
       "tool": "simon-willison",
       "publishedAt": "2026-12-19T21:53:24.000Z",
       "excerpt": "There was a sharp divide between participants who used AI coding assistants in their work, and those who had only interacted with them in text. Anyone who wrote code or massaged data with AI help was completely persuaded that AI was a transformative technology, while participants in the humanities and social sciences were more inclined to dismiss AI as an overhyped engine for turning mass copyright violations into bad student writing. It was hard to…",
-      "version": null,
-      "category": "overig",
-      "score": 2,
-      "scoreReasons": [
-        "Communitybron (start op 2)",
-        "Community blijft maximaal 4, tenzij beveiliging, prijs of breaking change"
-      ],
-      "actionLine": null,
-      "priority": "community",
-      "isPatch": false,
-      "belangrijk": false,
-      "bundleKey": null,
-      "points": null,
-      "alsoSeenAt": []
-    },
-    {
-      "id": "29cedc996d6b2041",
-      "title": "Search open data portals and import data into Datasette (Datasette Advent Day 18)",
-      "url": "https://simonwillison.net/2026/Dec/18/search-open-data-portals",
-      "sourceId": "simon-willison",
-      "tool": "simon-willison",
-      "publishedAt": "2026-12-18T21:31:00.000Z",
-      "excerpt": "Search open data portals and import data into Datasette (Datasette Advent Day 18) Two new plugins for Datasette Advent today: • datasette-import-from-url provides a UI for pasting in a URL to CSV, TSV, and JSON data to import into a table • datasette-open-data-search searches Socrata government open data portals for URLs to data, then pre-populates the import-from-url form to kick off those imports. You can try them out directly in Datasette Lite in your…",
       "version": null,
       "category": "overig",
       "score": 2,
@@ -2844,7 +2892,13 @@
       "belangrijk": false,
       "bundleKey": "grok-build:2026-12-13",
       "points": null,
-      "alsoSeenAt": []
+      "alsoSeenAt": [
+        {
+          "sourceId": "grok-build",
+          "url": "https://grok.com/product/build/changelog#v2.0.13",
+          "title": "Grok Build 2.0.13"
+        }
+      ]
     },
     {
       "id": "5beae0da5c6e3869",
@@ -3801,7 +3855,13 @@
       "belangrijk": false,
       "bundleKey": "grok-build:2026-12-08",
       "points": null,
-      "alsoSeenAt": []
+      "alsoSeenAt": [
+        {
+          "sourceId": "grok-build",
+          "url": "https://grok.com/product/build/changelog#v2.0.9",
+          "title": "Grok Build 2.0.9"
+        }
+      ]
     },
     {
       "id": "2973301badf44309",
@@ -3984,30 +4044,6 @@
       "belangrijk": false,
       "bundleKey": null,
       "points": 134,
-      "alsoSeenAt": []
-    },
-    {
-      "id": "415333925118b1a8",
-      "title": "Mistral Vibe: The coding agent for chonky codebases",
-      "url": "https://mistral.ai/products/vibe",
-      "sourceId": "hacker-news",
-      "tool": "hacker-news",
-      "publishedAt": "2026-12-05T15:38:36.000Z",
-      "excerpt": "",
-      "version": null,
-      "category": "overig",
-      "score": 3,
-      "scoreReasons": [
-        "Communitybron (start op 2)",
-        "Hoge community-score, 200+ punten (+1)",
-        "Community blijft maximaal 4, tenzij beveiliging, prijs of breaking change"
-      ],
-      "actionLine": null,
-      "priority": "community",
-      "isPatch": false,
-      "belangrijk": false,
-      "bundleKey": null,
-      "points": 490,
       "alsoSeenAt": []
     },
     {
@@ -4215,7 +4251,13 @@
       "belangrijk": false,
       "bundleKey": "grok-build:2026-12-04",
       "points": null,
-      "alsoSeenAt": []
+      "alsoSeenAt": [
+        {
+          "sourceId": "grok-build",
+          "url": "https://grok.com/product/build/changelog#v2.0.7",
+          "title": "Grok Build 2.0.7"
+        }
+      ]
     },
     {
       "id": "74c56d75c5af59f2",
@@ -4238,7 +4280,13 @@
       "belangrijk": false,
       "bundleKey": "grok-build:2026-12-04",
       "points": null,
-      "alsoSeenAt": []
+      "alsoSeenAt": [
+        {
+          "sourceId": "grok-build",
+          "url": "https://grok.com/product/build/changelog#v2.0.6",
+          "title": "Grok Build 2.0.6"
+        }
+      ]
     },
     {
       "id": "d5586bff1aad9fb6",
@@ -4375,7 +4423,13 @@
       "belangrijk": false,
       "bundleKey": "grok-build:2026-12-03",
       "points": null,
-      "alsoSeenAt": []
+      "alsoSeenAt": [
+        {
+          "sourceId": "grok-build",
+          "url": "https://grok.com/product/build/changelog#v1.0.94",
+          "title": "Grok Build 1.0.94"
+        }
+      ]
     },
     {
       "id": "fd35e68fa451ce90",
@@ -4398,7 +4452,13 @@
       "belangrijk": false,
       "bundleKey": "grok-build:2026-12-03",
       "points": null,
-      "alsoSeenAt": []
+      "alsoSeenAt": [
+        {
+          "sourceId": "grok-build",
+          "url": "https://grok.com/product/build/changelog#v1.0.93",
+          "title": "Grok Build 1.0.93"
+        }
+      ]
     },
     {
       "id": "49abbdc1c6e300e0",
@@ -4853,7 +4913,13 @@
       "belangrijk": false,
       "bundleKey": "grok-build:2026-11-26",
       "points": null,
-      "alsoSeenAt": []
+      "alsoSeenAt": [
+        {
+          "sourceId": "grok-build",
+          "url": "https://grok.com/product/build/changelog#v1.0.90",
+          "title": "Grok Build 1.0.90"
+        }
+      ]
     },
     {
       "id": "1a47d7fab1609a43",
@@ -4921,7 +4987,13 @@
       "belangrijk": false,
       "bundleKey": "grok-build:2026-11-25",
       "points": null,
-      "alsoSeenAt": []
+      "alsoSeenAt": [
+        {
+          "sourceId": "grok-build",
+          "url": "https://grok.com/product/build/changelog#v1.0.91",
+          "title": "Grok Build 1.0.91"
+        }
+      ]
     },
     {
       "id": "8e6e6b07208cb309",
@@ -4944,7 +5016,13 @@
       "belangrijk": false,
       "bundleKey": "grok-build:2026-11-25",
       "points": null,
-      "alsoSeenAt": []
+      "alsoSeenAt": [
+        {
+          "sourceId": "grok-build",
+          "url": "https://grok.com/product/build/changelog#v1.0.92",
+          "title": "Grok Build 1.0.92"
+        }
+      ]
     },
     {
       "id": "29350d7ef0932c55",
@@ -5104,7 +5182,13 @@
       "belangrijk": false,
       "bundleKey": "grok-build:2026-11-22",
       "points": null,
-      "alsoSeenAt": []
+      "alsoSeenAt": [
+        {
+          "sourceId": "grok-build",
+          "url": "https://grok.com/product/build/changelog#v1.0.88",
+          "title": "Grok Build 1.0.88"
+        }
+      ]
     },
     {
       "id": "2ff577efb5c630ab",
@@ -5127,7 +5211,13 @@
       "belangrijk": false,
       "bundleKey": "grok-build:2026-11-21",
       "points": null,
-      "alsoSeenAt": []
+      "alsoSeenAt": [
+        {
+          "sourceId": "grok-build",
+          "url": "https://grok.com/product/build/changelog#v1.0.89",
+          "title": "Grok Build 1.0.89"
+        }
+      ]
     },
     {
       "id": "fdc4cffb6fa79465",
@@ -5584,7 +5674,13 @@
       "belangrijk": false,
       "bundleKey": "grok-build:2026-11-18",
       "points": null,
-      "alsoSeenAt": []
+      "alsoSeenAt": [
+        {
+          "sourceId": "grok-build",
+          "url": "https://grok.com/product/build/changelog#v1.0.86",
+          "title": "Grok Build 1.0.86"
+        }
+      ]
     },
     {
       "id": "a0bc540afecc5b6f",
@@ -5607,7 +5703,13 @@
       "belangrijk": false,
       "bundleKey": "grok-build:2026-11-18",
       "points": null,
-      "alsoSeenAt": []
+      "alsoSeenAt": [
+        {
+          "sourceId": "grok-build",
+          "url": "https://grok.com/product/build/changelog#v1.0.87",
+          "title": "Grok Build 1.0.87"
+        }
+      ]
     },
     {
       "id": "8f7a055a1b360233",
@@ -6181,7 +6283,13 @@
       "belangrijk": false,
       "bundleKey": "grok-build:2026-11-13",
       "points": null,
-      "alsoSeenAt": []
+      "alsoSeenAt": [
+        {
+          "sourceId": "grok-build",
+          "url": "https://grok.com/product/build/changelog#v1.0.85",
+          "title": "Grok Build 1.0.85"
+        }
+      ]
     },
     {
       "id": "d6f3b9342712fc9b",
@@ -6250,7 +6358,13 @@
       "belangrijk": false,
       "bundleKey": "grok-build:2026-11-12",
       "points": null,
-      "alsoSeenAt": []
+      "alsoSeenAt": [
+        {
+          "sourceId": "grok-build",
+          "url": "https://grok.com/product/build/changelog#v1.0.84",
+          "title": "Grok Build 1.0.84"
+        }
+      ]
     },
     {
       "id": "8a71a3107be9fa78",
@@ -6342,7 +6456,13 @@
       "belangrijk": false,
       "bundleKey": "grok-build:2026-11-11",
       "points": null,
-      "alsoSeenAt": []
+      "alsoSeenAt": [
+        {
+          "sourceId": "grok-build",
+          "url": "https://grok.com/product/build/changelog#v1.0.77",
+          "title": "Grok Build 1.0.77"
+        }
+      ]
     },
     {
       "id": "8605b9f00a5a12cb",
@@ -6365,7 +6485,13 @@
       "belangrijk": false,
       "bundleKey": "grok-build:2026-11-11",
       "points": null,
-      "alsoSeenAt": []
+      "alsoSeenAt": [
+        {
+          "sourceId": "grok-build",
+          "url": "https://grok.com/product/build/changelog#v1.0.82",
+          "title": "Grok Build 1.0.82"
+        }
+      ]
     },
     {
       "id": "da505c2f8ce64719",
@@ -6388,7 +6514,13 @@
       "belangrijk": false,
       "bundleKey": "grok-build:2026-11-11",
       "points": null,
-      "alsoSeenAt": []
+      "alsoSeenAt": [
+        {
+          "sourceId": "grok-build",
+          "url": "https://grok.com/product/build/changelog#v1.0.81",
+          "title": "Grok Build 1.0.81"
+        }
+      ]
     },
     {
       "id": "e31c17dbbe3f7930",
@@ -6434,7 +6566,13 @@
       "belangrijk": false,
       "bundleKey": "grok-build:2026-11-11",
       "points": null,
-      "alsoSeenAt": []
+      "alsoSeenAt": [
+        {
+          "sourceId": "grok-build",
+          "url": "https://grok.com/product/build/changelog#v1.0.83",
+          "title": "Grok Build 1.0.83"
+        }
+      ]
     },
     {
       "id": "ee2d4da213dcacbe",
@@ -6457,7 +6595,13 @@
       "belangrijk": false,
       "bundleKey": "grok-build:2026-11-11",
       "points": null,
-      "alsoSeenAt": []
+      "alsoSeenAt": [
+        {
+          "sourceId": "grok-build",
+          "url": "https://grok.com/product/build/changelog#v1.0.74",
+          "title": "Grok Build 1.0.74"
+        }
+      ]
     },
     {
       "id": "3d3fe24ae54746b9",
@@ -6572,7 +6716,13 @@
       "belangrijk": false,
       "bundleKey": "grok-build:2026-11-09",
       "points": null,
-      "alsoSeenAt": []
+      "alsoSeenAt": [
+        {
+          "sourceId": "grok-build",
+          "url": "https://grok.com/product/build/changelog#v1.0.80",
+          "title": "Grok Build 1.0.80"
+        }
+      ]
     },
     {
       "id": "7279450e0751bdd2",
@@ -6662,7 +6812,13 @@
       "belangrijk": false,
       "bundleKey": "grok-build:2026-11-08",
       "points": null,
-      "alsoSeenAt": []
+      "alsoSeenAt": [
+        {
+          "sourceId": "grok-build",
+          "url": "https://grok.com/product/build/changelog#v1.0.79",
+          "title": "Grok Build 1.0.79"
+        }
+      ]
     },
     {
       "id": "c7d54ca29ffdbfac",
