@@ -1,6 +1,30 @@
 {
-  "generatedAt": "2027-01-01T17:31:33.300Z",
+  "generatedAt": "2027-01-01T23:47:27.733Z",
   "items": [
+    {
+      "id": "d727b30d1596791c",
+      "title": "Newer Claude seems more willing to implement user tracking",
+      "url": "https://lesswrong.com/posts/3YpwxujY8wJmrtRgo/newer-claude-seems-more-willing-to-implement-user-tracking",
+      "sourceId": "hacker-news",
+      "tool": "hacker-news",
+      "publishedAt": "2027-01-01T16:38:30.000Z",
+      "excerpt": "",
+      "version": null,
+      "category": "overig",
+      "score": 3,
+      "scoreReasons": [
+        "Communitybron (start op 2)",
+        "Hoge community-score, 200+ punten (+1)",
+        "Community blijft maximaal 4, tenzij beveiliging, prijs of breaking change"
+      ],
+      "actionLine": null,
+      "priority": "community",
+      "isPatch": false,
+      "belangrijk": false,
+      "bundleKey": null,
+      "points": 237,
+      "alsoSeenAt": []
+    },
     {
       "id": "845a16820c0914c7",
       "title": "Codex Desktop sends raw Git diffs to analytics with analytics disabled",
@@ -22,7 +46,7 @@
       "isPatch": false,
       "belangrijk": false,
       "bundleKey": null,
-      "points": 952,
+      "points": 969,
       "alsoSeenAt": []
     },
     {
@@ -70,7 +94,7 @@
       "isPatch": false,
       "belangrijk": false,
       "bundleKey": null,
-      "points": 506,
+      "points": 533,
       "alsoSeenAt": []
     },
     {
@@ -3953,30 +3977,6 @@
       "belangrijk": false,
       "bundleKey": null,
       "points": null,
-      "alsoSeenAt": []
-    },
-    {
-      "id": "15943c5b5710cd4b",
-      "title": "They are vibecoding in the field",
-      "url": "https://fig.blue/posts/they-are-vibecoding-in-the-field",
-      "sourceId": "hacker-news",
-      "tool": "hacker-news",
-      "publishedAt": "2026-12-07T17:00:54.000Z",
-      "excerpt": "",
-      "version": null,
-      "category": "overig",
-      "score": 3,
-      "scoreReasons": [
-        "Communitybron (start op 2)",
-        "Hoge community-score, 200+ punten (+1)",
-        "Community blijft maximaal 4, tenzij beveiliging, prijs of breaking change"
-      ],
-      "actionLine": null,
-      "priority": "community",
-      "isPatch": false,
-      "belangrijk": false,
-      "bundleKey": null,
-      "points": 696,
       "alsoSeenAt": []
     },
     {
