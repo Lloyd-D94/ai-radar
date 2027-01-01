@@ -1,6 +1,30 @@
 {
-  "generatedAt": "2027-01-01T07:04:29.583Z",
+  "generatedAt": "2027-01-01T17:31:33.300Z",
   "items": [
+    {
+      "id": "845a16820c0914c7",
+      "title": "Codex Desktop sends raw Git diffs to analytics with analytics disabled",
+      "url": "https://github.com/openai/codex/issues/71902",
+      "sourceId": "hacker-news",
+      "tool": "hacker-news",
+      "publishedAt": "2027-01-01T07:21:10.000Z",
+      "excerpt": "",
+      "version": null,
+      "category": "overig",
+      "score": 3,
+      "scoreReasons": [
+        "Communitybron (start op 2)",
+        "Hoge community-score, 200+ punten (+1)",
+        "Community blijft maximaal 4, tenzij beveiliging, prijs of breaking change"
+      ],
+      "actionLine": null,
+      "priority": "community",
+      "isPatch": false,
+      "belangrijk": false,
+      "bundleKey": null,
+      "points": 952,
+      "alsoSeenAt": []
+    },
     {
       "id": "1ccd002b76f4572a",
       "title": "Grok 5 and River-1-Base",
@@ -46,7 +70,7 @@
       "isPatch": false,
       "belangrijk": false,
       "bundleKey": null,
-      "points": 276,
+      "points": 506,
       "alsoSeenAt": []
     },
     {
@@ -4021,29 +4045,6 @@
       "belangrijk": false,
       "bundleKey": null,
       "points": null,
-      "alsoSeenAt": []
-    },
-    {
-      "id": "17bdd4a537fa5cb1",
-      "title": "Claude Coke: Would Al agents buy cocaine from the dark web?",
-      "url": "https://ghollbeck.github.io/claude-coke-blog",
-      "sourceId": "hacker-news",
-      "tool": "hacker-news",
-      "publishedAt": "2026-12-06T00:06:27.000Z",
-      "excerpt": "",
-      "version": null,
-      "category": "overig",
-      "score": 2,
-      "scoreReasons": [
-        "Communitybron (start op 2)",
-        "Community blijft maximaal 4, tenzij beveiliging, prijs of breaking change"
-      ],
-      "actionLine": null,
-      "priority": "community",
-      "isPatch": false,
-      "belangrijk": false,
-      "bundleKey": null,
-      "points": 134,
       "alsoSeenAt": []
     },
     {
