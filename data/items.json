@@ -1,6 +1,29 @@
 {
-  "generatedAt": "2027-01-01T23:47:27.733Z",
+  "generatedAt": "2027-01-02T06:35:39.771Z",
   "items": [
+    {
+      "id": "aafb8bd68d2a675e",
+      "title": "2026 in LLMs: The year of tools in a loop",
+      "url": "https://simonwillison.net/2027/Jan/1/2026-in-llms",
+      "sourceId": "simon-willison",
+      "tool": "simon-willison",
+      "publishedAt": "2027-01-01T23:58:18.000Z",
+      "excerpt": "2026 was an extraordinary year for LLMs. The AI labs found a business model which scored Anthropic a trillion dollar IPO. Agents are a useful category of software now. The practice of software development has been transformed almost beyond recognition - saying that 95% of your code was written by AI is no longer surprising. Deep Blue came for mathematics, cryptography, and game development. We're seeing the first glimpses of Recursive Self-Improvement.…",
+      "version": null,
+      "category": "overig",
+      "score": 2,
+      "scoreReasons": [
+        "Communitybron (start op 2)",
+        "Community blijft maximaal 4, tenzij beveiliging, prijs of breaking change"
+      ],
+      "actionLine": null,
+      "priority": "community",
+      "isPatch": false,
+      "belangrijk": false,
+      "bundleKey": null,
+      "points": null,
+      "alsoSeenAt": []
+    },
     {
       "id": "d727b30d1596791c",
       "title": "Newer Claude seems more willing to implement user tracking",
@@ -22,7 +45,7 @@
       "isPatch": false,
       "belangrijk": false,
       "bundleKey": null,
-      "points": 237,
+      "points": 289,
       "alsoSeenAt": []
     },
     {
@@ -46,7 +69,7 @@
       "isPatch": false,
       "belangrijk": false,
       "bundleKey": null,
-      "points": 969,
+      "points": 972,
       "alsoSeenAt": []
     },
     {
@@ -94,7 +117,7 @@
       "isPatch": false,
       "belangrijk": false,
       "bundleKey": null,
-      "points": 533,
+      "points": 539,
       "alsoSeenAt": []
     },
     {
@@ -1362,29 +1385,6 @@
       "alsoSeenAt": []
     },
     {
-      "id": "8033923ccfbafa08",
-      "title": "Quoting Maciej Cegłowski",
-      "url": "https://simonwillison.net/2026/Dec/19/maciej-ceglowski",
-      "sourceId": "simon-willison",
-      "tool": "simon-willison",
-      "publishedAt": "2026-12-19T21:53:24.000Z",
-      "excerpt": "There was a sharp divide between participants who used AI coding assistants in their work, and those who had only interacted with them in text. Anyone who wrote code or massaged data with AI help was completely persuaded that AI was a transformative technology, while participants in the humanities and social sciences were more inclined to dismiss AI as an overhyped engine for turning mass copyright violations into bad student writing. It was hard to…",
-      "version": null,
-      "category": "overig",
-      "score": 2,
-      "scoreReasons": [
-        "Communitybron (start op 2)",
-        "Community blijft maximaal 4, tenzij beveiliging, prijs of breaking change"
-      ],
-      "actionLine": null,
-      "priority": "community",
-      "isPatch": false,
-      "belangrijk": false,
-      "bundleKey": null,
-      "points": null,
-      "alsoSeenAt": []
-    },
-    {
       "id": "615ef1867c43f497",
       "title": "Require advanced security checks before publishing",
       "url": "https://docs.lovable.dev/changelog#dec-18-2026",
@@ -2410,7 +2410,7 @@
       "sourceId": "gemini-cli",
       "tool": "gemini-cli",
       "publishedAt": "2026-12-15T21:16:30.000Z",
-      "excerpt": "• fix(core): add a time limit to web search and stop retries on abort by @sanvisasanapuri in #30415 • refactor(docker): ship bundled CLI on clean multi-stage Node 22 runtime by @DavidAPierce in #30601 • chore(deps): update workspace dependencies and sandbox runtime pins by @DavidAPierce in #30594 • chore(gcp): tag superseded sandbox images with update-available lifecycle tags by @DavidAPierce in #30629 • chore(docker): omit global npm/npx from default…",
+      "excerpt": "* fix(core): add a time limit to web search and stop retries on abort by @sanvisasanapuri in https://github.com/google-gemini/gemini-cli/pull/30415 * refactor(docker): ship bundled CLI on clean multi-stage Node 22 runtime by @DavidAPierce in https://github.com/google-gemini/gemini-cli/pull/30601 * chore(deps): update workspace dependencies and sandbox runtime pins by @DavidAPierce in https://github.com/google-gemini/gemini-cli/pull/30594 * chore(gcp):…",
       "version": "0.74.0",
       "category": "overig",
       "score": 4,
